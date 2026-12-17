@@ -5,7 +5,66 @@ categories:
 weight: 8
 tags:
     - mid-term-2
-summary: "இந்த அலகு வகைக்கெழு கருத்துகளை பல மாறிகளின் சார்புகளுக்கு விரிவுபடுத்துகிறது, பகுதி வகைக்கெழுக்களை அறிமுகப்படுத்துகிறது, அவை மற்ற மாறிகளை மாறிலியாக வைத்துக்கொண்டு ஒரு மாறியைப் பொறுத்து சார்பின் மாறுபாட்டு வீதத்தை அளவிடுகின்றன. இது முதல் மற்றும் உயர் வரிசை பகுதி வகைக்கெழுக்களின் கணக்கீடு, பல்மாறிச் சார்புகளுக்கான சங்கிலி விதி, மற்றும் சார்புகளில் ஏற்படும் மாற்றங்களை தோராயமாக மதிப்பிடுவதற்கான வகையீடுகள் பற்றிய கருத்து ஆகியவற்றை உள்ளடக்குகிறது. மேலும், ஒருபடிச் சார்புகளுக்கான ஆய்லரின் தேற்றம், முழுமையான வகையீடு, மற்றும் தொடுநிலைத் தளங்கள் கண்டறிதல், நேரியல் தோராயமாக்கல், மற்றும் வெப்ப இயக்கவியல் மற்றும் பொருளாதாரத்தில் உள்ள சிக்கல்களைத் தீர்ப்பது போன்ற பயன்பாடுகள் பற்றியும் இந்த அலகு விவாதிக்கிறது."
+summary: "ஒரு மாறிச் சார்புகளுக்கான நேரியல் தோராய மதிப்பு, வகையீடுகள் மற்றும் பிழை பகுப்பாய்வு (தனிப்பிழை, சார்பிழை, சதவீதப் பிழை) ஆகியவற்றை இந்த அலகு விளக்குகிறது. மேலும், பல மாறிகளைக் கொண்ட சார்புகளின் எல்லை மற்றும் தொடர்ச்சித் தன்மை, பகுதி வகைக்கெழுக்கள், பல மாறிச் சார்புகளின் முழு வகையீடு, சார்பின் சார்பு விதி (சங்கிலி விதி) மற்றும் சமபடித்தான சார்புகளுக்கான ஆய்லரின் தேற்றம் ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "நேரியல் தோராய மதிப்பு"
+        desc: "நேரியல் தோராய மதிப்பு மற்றும் வகையீடுகள் > நேரியல் தோராய மதிப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/228d05e0-ca3c-11ee-a924-89f9e5f6c7e4.mp4"
+    - custom:
+        title: "பிழைகள் : தனிப்பிழை, சார்பிழை, மற்றும் சதவீத பிழை"
+        desc: "நேரியல் தோராய மதிப்பு மற்றும் வகையீடுகள் > பிழைகள் : தனிப்பிழை, சார்பிழை, மற்றும் சதவீத பிழை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74d18a70-bbbc-11ef-9ca9-ff9ef692fe6d.mp4"
+    - custom:
+        title: "வகையீடுகள்"
+        desc: "நேரியல் தோராய மதிப்பு மற்றும் வகையீடுகள் > வகையீடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21f64310-d25e-11ee-88bf-2ba7b655c80f.mp4"
+    - custom:
+        title: "பல மாறிகளைக் கொண்ட சார்புகள்"
+        desc: "பல மாறிகளைக் கொண்ட சார்புகள் > ஒரு மாறியில் அமைந்த சார்புகளின் எல்லை மற்றும் தொடர்ச்சித் தன்மையின் மீள்பார்வை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c476de80-5e29-11f0-90d6-a9de95fd3e95.mp4"
+    - custom:
+        title: "வகையீடுகள் மற்றும் பகுதி வகைக்கெழுக்கள்"
+        desc: "இரு மாறிகள் உடைய சார்புகளின் எல்லை மற்றும் தொடர்ச்சித் தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/114ee2e3-00e0-49ed-b8d0-299e1e3b6410.mp4"
+    - custom:
+        title: "பகுதி வகைக்கெழுக்கள்"
+        desc: "பகுதி வகைக்கெழுக்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1d407140-b08b-11ef-a066-773dbd9c8333.mp4"
+    - custom:
+        title: "பகுதி வகைக்கெழுக்களின் அறிமுகம்"
+        desc: "பகுதி வகைக்கெழுக்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2fe31680-19d7-11f0-8afa-190c7e3a592e.mp4"
+    - custom:
+        title: "சமபடித்தான சார்புகள்"
+        desc: "பல மாறிகள் கொண்ட சார்பின் நேரியல் தோராய மதிப்பு மற்றும் வகையீடு > சமபடித்தான சார்புகள் மற்றும் ஆய்லரின் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7f48c2e-72a2-4869-9511-5ce836e70ef0.mp4"
+    - youtube: C5RI5eLzVfo
+    - youtube: vRw4ovZK1CQ
+    - youtube: AXqhWeUEtQU
+    - youtube: wqtr4Udz8AY
+  links:
+    - "[பிழைகள் மற்றும் வகையீடுகள் ஊடாடும் உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/fna5h6mj)"
+    - "[பகுதி வகைக்கெழு வரைபடக் காட்சிப்படுத்தி - GeoGebra](https://www.geogebra.org/m/mt4basdu)"
+    - "[தொடுகோட்டுத் தோராயமாக்கல் ஊடாடும் செயலி - MIT Mathlets](https://mathlets.org/mathlets/tangent-approximation/)"
+    - "[முப்பரிமாண மேற்பரப்பு வரைபடக் கணிப்பான் - Desmos](https://www.desmos.com/3d)"
+  books:
+    - b1:
+        title: "Calculus Volume 3 — Chapter 4: Differentiation of Functions of Several Variables"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-3/pages/4-introduction"
+    - b2:
+        title: "CLP-3 Multivariable Calculus"
+        authors:
+          - "Joel Feldman"
+          - "Andrew Rechnitzer"
+          - "Elyse Yeager"
+        publisher: "University of British Columbia"
+        url: "https://www.math.ubc.ca/~CLP/"
 ---
 
 ### 8.1 அறிமுகம்

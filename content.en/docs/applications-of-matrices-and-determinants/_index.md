@@ -6,7 +6,146 @@ weight: 1
 tags:
     - mid-term-1
     - quarterly
-summary: "This chapter explains the basics of relations and functions. It covers different types of relations (reflexive, symmetric, and transitive) and functions (one-one and onto). It also teaches how to combine two functions, find the reverse (inverse) of a function, and understand simple binary operations."   
+summary: "Covers the inverse of non-singular square matrices via adjoints and their properties, applications to geometry and cryptography, elementary row and column transformations, row-echelon form, matrix rank, and the Gauss-Jordan method. Also covers solving systems of linear equations using matrix inversion, Cramer's rule, and Gaussian elimination, and testing consistency of non-homogeneous and homogeneous linear systems by the rank method."
+references:
+  videos:
+    - custom:
+        title: "Matrices & Determinants Part 1"
+        desc: "Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d718950-24bf-11ef-b2b7-8b0d22706ed5.mp4"
+    - custom:
+        title: "Minor and cofactor of a square matrix"
+        desc: "Introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3e633581-f574-4d65-bfc8-02da7af8708d.mp4"
+    - custom:
+        title: "Inverse of a non-singular matrix"
+        desc: "Inverse of a Non-singular Matrix > Adjoint of a Square Matrix"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12cce700-f97d-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 2"
+        desc: "Inverse of a Non-singular Matrix > Adjoint of a Square Matrix"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9321f420-1da5-11ef-9c97-cd45dc24dae4.mp4"
+    - custom:
+        title: "Adjoint of square matrix I"
+        desc: "Inverse of a Non-singular Matrix > Adjoint of a Square Matrix"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ccd011d7-6f4b-4817-ab63-bd22bc236b91.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 3"
+        desc: "Inverse of a Non-singular Matrix > Adjoint of a Square Matrix > Theorem-1.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/42fe2030-26ed-11ef-b4b6-3dbc8978c86a.mp4"
+    - custom:
+        title: "Adjoint of square matrix II"
+        desc: "Inverse of a Non-singular Matrix > Adjoint of a Square Matrix > Theorem-1.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdff2c91-b431-42bd-b845-ee4159399d98.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 4"
+        desc: "Inverse of a Non-singular Matrix > Inverse matrix of a Square Matix"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d5dfccc0-0c47-11ef-a9de-11e9ceb91a33.mp4"
+    - custom:
+        title: "Inverse of a square matrix I"
+        desc: "Inverse of a Non-singular Matrix > Inverse matrix of a Square Matix > Theorem-1.3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/47156c45-4fae-440e-85c2-5965471e73ac.mp4"
+    - custom:
+        title: "Properties of Inverses of Matrices"
+        desc: "Inverse of a Non-singular Matrix > Properties of Inverse of Matrices > Theorem-1.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbf73f00-f97d-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 5"
+        desc: "Inverse of a Non-singular Matrix > Properties of Inverse of Matrices > Theorem-1.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4cbd2ea0-0c48-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "Properties of inverse matrices I"
+        desc: "Inverse of a Non-singular Matrix > Properties of Inverse of Matrices > Theorem-1.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c8059c5-b30f-4061-a14d-d66ce9ea5dfd.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 6"
+        desc: "Inverse of a Non-singular Matrix > Properties of Inverse of Matrices > Left Cancellation Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7839c40-0c48-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "Cancellation laws"
+        desc: "Inverse of a Non-singular Matrix > Properties of Inverse of Matrices > Right Cancellation Law"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/77c7ac64-e34a-449a-9681-e1e887e6efad.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 7"
+        desc: "Inverse of a Non-singular Matrix > Applications of Matrices to Geometry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ca30c30-0c49-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "Applications of Matrices to Geometry"
+        desc: "Inverse of a Non-singular Matrix > Applications of Matrices to Geometry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27f0d770-b7ba-11ef-ba14-87f2a73df089.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 8"
+        desc: "Inverse of a Non-singular Matrix > Applications of Matrices to Geometry > Orthogonal Matrix"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54489c60-0c4b-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "Applications of Matrices to Cryptography"
+        desc: "Inverse of a Non-singular Matrix > Applications of Matrices to Cryptography > Cryptography"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1cd7b930-05f9-11ef-8f49-15e4de544abe.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 9"
+        desc: "Inverse of a Non-singular Matrix > Applications of Matrices to Cryptography > Cryptography"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db79fc60-0c4b-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "Matrices & Determinants Part 10"
+        desc: "Inverse of a Non-singular Matrix > Applications of Matrices to Cryptography > Encryption and Decryption"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2132b0c0-0c4d-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "Elementary Transformations of a Matrix"
+        desc: "Elementary Transformations of a Matrix > Row-Echelon Form > Row-Echelon form and Method to reduce a matrix to a row-echelon form"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a5b98230-c7f0-11ed-b625-5509d2b9239d.mp4"
+    - custom:
+        title: "Rank of a matrix"
+        desc: "Elementary Transformations of a Matrix > Rank of a Matrix > Zero Rowa and Non-zero Rows, Rand of a Zero Matrix, Rank of a Matrix"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2ae3364c-e41c-4a57-ba4f-0c2dc2d80b0a.mp4"
+    - custom:
+        title: "Gauss-Jordan Method"
+        desc: "Elementary Transformations of a Matrix > Gauss-Jordan Method"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/abda32b2-df5d-4979-9a65-faf4c3243b1d.mp4"
+    - custom:
+        title: "System of Linear Equations in Matrix Form"
+        desc: "Applications of Matrices: Solving System of Linear Equations > System of Linear Equations in Matrix Form"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/221e4550-acd7-11ef-be27-abf14b2aac8e.mp4"
+    - custom:
+        title: "Solution to a System of Linear Equations"
+        desc: "Applications of Matrices: Solving System of Linear Equations > Solution to a System of Linear Equations > Unique Solution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2edd41e0-61f8-11ee-a055-a177d4fb7df5.mp4"
+    - custom:
+        title: "Cramer’s rule"
+        desc: "Applications of Matrices: Solving System of Linear Equations > Cramers Rule"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/03e665d7-45f0-431c-aede-ec663c02377c.mp4"
+    - custom:
+        title: "Gauss Elimination Method"
+        desc: "Applications of Matrices: Solving System of Linear Equations > Gaussian Elimination Method > Method of Back Substitution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8298b80-3db2-11ef-859b-4d2d3d93a1f2.mp4"
+    - custom:
+        title: "Solving Linear Equations by Rank Method"
+        desc: "Applications of Matrices: Consistency of system of linear equations by rank method > Non-homogeneous Linear Equations > Rouche-Capelli Theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/69236b00-53f0-11ef-9d71-278ae97dfe81.mp4"
+    - youtube: Ip3X9LOh2dk
+    - youtube: uQhTuRlWMxw
+    - youtube: eDb6iugi6Uk
+    - youtube: Ot87qLTODdQ
+  links:
+    - "[Applications of Matrices and Determinants Interactive - GeoGebra](https://www.geogebra.org/m/bsup3ahb)"
+    - "[Gaussian Method of Elimination Interactive - GeoGebra](https://www.geogebra.org/m/xu2ddbyx)"
+    - "[Matrix Vector Transformation Explorer - MIT Mathlets](https://mathlets.org/mathlets/matrix-vector/)"
+    - "[Interactive Matrix Calculator - Desmos](https://www.desmos.com/matrix)"
+    - "[Immersive Linear Algebra: Gaussian Elimination - Interactive](https://immersivemath.com/ila/ch05_gausselim/ch05.html)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Chapter 9: Systems of Equations and Inequalities (Matrices & Determinants)"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/9-5-matrices-and-matrix-operations"
+    - b2:
+        title: "Linear Algebra"
+        authors:
+          - "Jim Hefferon"
+        publisher: "Orthogonal Publishing"
+        edition: "4th Edition"
+        url: "https://hefferon.net/linearalgebra/"
 ---
 
 # Chapter 1: Applications of Matrices and Determinants

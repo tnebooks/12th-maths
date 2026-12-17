@@ -5,7 +5,90 @@ categories:
 weight: 5
 tags:
     - quarterly
-summary: "This chapter builds upon the fundamentals of analytical geometry, focusing on the study of conic sections—parabola, ellipse, hyperbola—and their standard equations, properties, and geometric interpretations. It covers the concepts of focus, directrix, eccentricity, latus rectum, and axes of symmetry, along with the derivation of equations of tangents and normals to these conics. The chapter also discusses the general equation of a conic, the conditions for representing different types of conics, and applications in solving problems involving loci and geometric transformations."
+summary: "Covers standard and diameter forms of circles, position of a point relative to a circle, and equations of tangents and normals. Introduces conic sections—parabola, ellipse, and hyperbola—via focus, directrix, eccentricity, standard and parametric equations, general second-degree conic classification, tangents and normals to conics, and real-life applications."
+references:
+  videos:
+    - custom:
+        title: "Circle"
+        desc: "Circle"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0fea5b0-e3ad-11ee-9fb5-f154e7f2df3a.mp4"
+    - custom:
+        title: "Theorem 5.1"
+        desc: "Circle > Standard equation of circle > Theorem 5.1: The circle passing through the points of intersection of the line lx+my+n=0 and the circle x^2+y^2+2gx+2fy+c=0 is the circle of the form x^2+y^2+2gx+2fy+c+𝜆(lx+my+c)=0"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eff03e80-fdb2-11ef-add6-83f44d938fc4.mp4"
+    - custom:
+        title: "Theorem 5.2"
+        desc: "Circle > Standard equation of circle > Theorem 5.2: The equation of circle with (x1,y1) and (x2,y2) as extremities of one of the diameters of the circle (x-x1)(x-x2)+(y-y1)(y-y2)=0."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c66d5c70-0486-11f0-8a2e-9bc63eeeb434.2 480"
+    - custom:
+        title: "Position of a point with respect to a circle in a plane"
+        desc: "Circle > Standard equation of circle > Theorem 5.3: The position of a point P(x1,y1) with respect to a given circle x^2+y^2+2gx+2fy+c=0 in the plane containing the circle is outside or on or inside the circle."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/383dc7f8-45d7-4876-90fc-ccc17a6e4767.mp4"
+    - custom:
+        title: "Equations of tangent and normal at a point P on a given circle"
+        desc: "Circle > Equations of tangent and normal at a point P on a given circle"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/537cd816-faa4-4107-9fc4-167fe1ba80a8.mp4"
+    - custom:
+        title: "Condition for the line y = mx + c to be a tangent to the circle x² + y² = a² and finding the point of contact"
+        desc: "Circle > Condition for the line y=mx+c to be a tangent to the circle and finding the point of contact"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/94100a2a-4d5d-42d7-ace5-31f71f22ffb7.mp4"
+    - custom:
+        title: "Parabola"
+        desc: "Conics > Parabola"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b9636750-c020-11ee-a6b8-015ad5bfcf6b.mp4"
+    - custom:
+        title: "Ellipse"
+        desc: "Conics > Ellipse"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e3460a0-bf6d-11ee-b934-e95df8bbea39.mp4"
+    - custom:
+        title: "Hyperbola"
+        desc: "Conics > Hyperbola"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fedbb230-edd2-11ee-8cb2-8b6ecabe9716.mp4"
+    - custom:
+        title: "Conic Sections - Geometric Description and General form of Equation"
+        desc: "Conic sections > Geometric description of conic section"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0139ef13-1c8a-4aef-8eb8-03f1cea07152.mp4"
+    - custom:
+        title: "Parametric Form Of Conics"
+        desc: "Parametric form of Conics > Parametric equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d19f5d0-be69-11ee-874e-4d46124ed5fc.mp4"
+    - custom:
+        title: "Equation of tangent and normal to the parabola"
+        desc: "Tangents and Normals to Conics > Equation of tangent and normal to the parabola"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d9e9d75-f5e4-439a-b8d1-d084594a7327.mp4"
+    - custom:
+        title: "Equations of tangent and normal to Ellipse and hyperbola"
+        desc: "Tangents and Normals to Conics > Equation of tangent and normal to Ellipse and hyperbola"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/555a5702-21cc-490e-b294-4b8269dcd0bb.mp4"
+    - custom:
+        title: "Condition for the line y= mx +c to be a tangent to the conic sections"
+        desc: "Tangents and Normals to Conics > Condition for the line y=mx+c to be a tangent to the conic sections"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ff375232-bca3-4851-bc60-3520672998bb.mp4"
+    - youtube: 0A7RR0oy2ho
+    - youtube: vSw9VAM8hfY
+    - youtube: KYgmOTLbuqE
+    - youtube: Iu-4-fizlD4
+  links:
+    - "[Conic Tracing Interactive Simulation - GeoGebra](https://www.geogebra.org/m/wgqpjawj)"
+    - "[Parabola Reflection & Focus Explorer - GeoGebra](https://www.geogebra.org/m/jgyjj45a)"
+    - "[Ellipse Geometric Property Interactive - GeoGebra](https://www.geogebra.org/m/vtvmnxvc)"
+    - "[Hyperbola Geometric Property Interactive - GeoGebra](https://www.geogebra.org/m/pshcrxwy)"
+    - "[Conic Sections Interactive Exploration - Mathigon](https://mathigon.org/course/circles/conic-sections)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Chapter 10: Analytic Geometry (Conic Sections)"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/10-introduction-to-analytic-geometry"
+    - b2:
+        title: "Algebra and Trigonometry 2e — Chapter 12: Analytic Geometry"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/12-1-the-ellipse"
 ---
 
 # Chapter 5: Two Dimensional Analytical Geometry-II

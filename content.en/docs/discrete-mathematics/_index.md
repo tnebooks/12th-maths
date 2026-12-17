@@ -3,7 +3,72 @@ title: "Discrete Mathematics"
 categories:
   - discrete-mathematics
 weight: 12
-summary: "This chapter introduces the fundamental concepts of discrete mathematics, which deals with structures that are fundamentally discrete rather than continuous, including topics such as mathematical logic, set theory, and number theory. It covers propositional logic, truth tables, logical equivalences, and quantifiers, along with the principles of mathematical induction and recurrence relations for solving counting problems and sequences. The chapter also discusses graph theory, including basic terminology, types of graphs, Euler and Hamiltonian paths, and trees, along with their applications in computer science and network analysis."
+summary: "Covers binary operations on non-empty sets and their algebraic properties (closure, commutativity, associativity, identity, and inverse), join and meet operations on Boolean matrices, and modular arithmetic. Introduces mathematical logic, including statements and truth values, compound statements, logical connectives (negation, conjunction, disjunction, conditional, biconditional, exclusive OR), truth tables, tautology, contradiction, contingency, principle of duality, and logical equivalence."
+references:
+  videos:
+    - custom:
+        title: "MC22_Discrete mathematics"
+        desc: "Introduction > Discrete mathematics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dd3678bd-039e-42a5-8214-07c2a0548670.mp4"
+    - custom:
+        title: "MC21_Binary Operations"
+        desc: "Binary Operations > Definitions > Binary operations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a120ac5-20e4-40ad-9d50-374dbe4f2820.mp4"
+    - custom:
+        title: "Binary Operations"
+        desc: "Binary Operations > Some more properties of a binary operation > Some more properties of a binary operation-commutative property"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8cabcd0-0d47-11ef-b433-f38e92781602.mp4"
+    - custom:
+        title: "Modular Arithmetic"
+        desc: "Binary Operations > Modular arithmetic > Modular arithmetic and binary operations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/34ffd170-eccf-11ee-9234-139e0204f298.mp4"
+    - custom:
+        title: "History of mathematical logic"
+        desc: "Mathematical Logic > Statement and its truth value > Statement and its truth value-table introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/159aec77-8b02-46ee-888d-de06c3fc7c4f.mp4"
+    - custom:
+        title: "Statement and its truth value"
+        desc: "Mathematical Logic > Statement and its truth value > Statement and its truth value-table introduction"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d419ceb-31a2-46a3-80f3-d4eaac1b70eb.mp4"
+    - custom:
+        title: "Compound statements , logical connectives and truth tables"
+        desc: "Mathematical Logic > Compound statements ,logical connectives and truth tables > Compound statements ,logical connectives and truth tables-and,or,not,xor"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb648c42-8058-42e8-be77-6cfd058786fe.mp4"
+    - custom:
+        title: "Tautology and Contradiction"
+        desc: "Mathematical Logic > Tautology,contradiction and contigency"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7ab63d0-b7ef-4467-97fa-baa77ead9820.mp4"
+    - custom:
+        title: "Contingency"
+        desc: "Mathematical Logic > Tautology,contradiction and contigency"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ebf9844c-0943-44de-8514-8fb07c378752.mp4"
+    - custom:
+        title: "Logical Equivalence"
+        desc: "Mathematical Logic > Logical equivalence > Logical equivalence- proof by constructing table"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb8ef8bb-c412-4400-8991-67da0d58f9eb.mp4"
+    - youtube: VzsAehzmjrU
+    - youtube: M42uDLGRSpI
+    - youtube: JQBRzsPhw2w
+    - youtube: UiGu57JzLkE
+  links:
+    - "[Logic Gates & Truth Table Simulator - Logic.ly](https://logic.ly/demo/)"
+    - "[Truth Table Interactive Explorer - GeoGebra](https://www.geogebra.org/m/dhc32dx8)"
+    - "[Conditional and Biconditional Logic Explorer - GeoGebra](https://www.geogebra.org/m/ync55bws)"
+    - "[Logic and Paradoxes Interactive Course - Mathigon](https://mathigon.org/world/Logic_and_Paradoxes)"
+  books:
+    - b1:
+        title: "Discrete Mathematics: An Open Introduction — Chapter 1: Logic and Proofs"
+        authors:
+          - "Oscar Levin"
+        publisher: "Open Math Books"
+        edition: "4th Edition"
+        url: "https://discrete.openmathbooks.org/dmoi4/ch_logic.html"
+    - b2:
+        title: "Contemporary Mathematics — Chapter 2: Logic & Section 3.7: Clock Arithmetic"
+        authors:
+          - "Donna Kirk"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/contemporary-mathematics/pages/2-introduction"
 ---
 
 # Chapter 12: Discrete Mathematics

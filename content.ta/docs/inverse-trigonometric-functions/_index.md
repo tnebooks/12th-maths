@@ -5,7 +5,53 @@ categories:
 weight: 4
 tags:
     - quarterly
-summary: "இந்த அலகு முக்கோணவியல் சார்புகளின் நேர்மாறு செயல்பாடுகளாக நேர்மாறு முக்கோணவியல் சார்புகளை அறிமுகப்படுத்துகிறது, இவை கொடுக்கப்பட்ட முக்கோணவியல் மதிப்புகளுடன் தொடர்புடைய கோணங்களைக் கண்டறியப் பயன்படுகின்றன, மேலும் அவற்றின் ஆட்களங்கள், வீச்சுகள் மற்றும் முதன்மை மதிப்புக் கிளைகள் பற்றி விவாதிக்கிறது. இது நேர்மாறு முக்கோணவியல் சார்புகளின் பண்புகள் மற்றும் முற்றொருமைகள், வெவ்வேறு நேர்மாறு சார்புகளுக்கிடையேயான தொடர்புகள் மற்றும் அவற்றின் சேர்க்கைகள், மற்றும் நேர்மாறு முக்கோணவியல் உறுப்புகளைக் கொண்ட கோவைகளை எளிமையாக்குதல் ஆகியவற்றை உள்ளடக்குகிறது. மேலும், நேர்மாறு முக்கோணவியல் சார்புகளின் வகைக்கெழுக்கள் மற்றும் சமன்பாடுகளைத் தீர்ப்பதிலும் தொகையீடுகளை மதிப்பிடுவதிலும் அவற்றின் பயன்பாடுகள் பற்றியும் இந்த அலகு கூறுகிறது, இது மேம்பட்ட கணிதம் மற்றும் இயற்பியலுக்கு அத்தியாவசிய கருவிகளை வழங்குகிறது."
+summary: "முக்கோணவியல் சார்புகளின் காலம், வீச்சு, சார்பகம் மற்றும் வீச்சகம் ஆகியவற்றை மீள்பார்வையிட்டு, ஆறு நேர்மாறு முக்கோணவியல் சார்புகளையும் அவற்றின் வரைபடங்கள் மற்றும் முதன்மை மதிப்புக் கிளைகளையும் இந்த அலகு அறிமுகப்படுத்துகிறது. மேலும், நேர்மாறு முக்கோணவியல் சார்புகளின் முக்கியப் பண்புகள், முற்றொருமைகள் மற்றும் கோவைகளை எளிமையாக்குதலில் அவற்றின் பயன்பாடுகள் ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "வரைபடத்தின் காலம்"
+        desc: "சில அடிப்படைக் கருத்துகள் > வரைபடத்தின் வீச்சு மற்றும் காலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/79bd8350-435c-11ef-929a-25f9a7f0babb.mp4"
+    - custom:
+        title: "சைன் சார்பு மற்றும் நேர்மாறு சைன் சார்பு"
+        desc: "சைன் சார்பு மற்றும் நேர்மாறு சைன் சார்பு > சைன் சார்பின் வரைபடம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/09fd2f10-0d26-11ee-9f5c-71c255fde5e8.mp4"
+    - custom:
+        title: "கொசைன் சார்பு மற்றும் நேர்மாறு கொசைன் சார்பு"
+        desc: "கொசைன் சார்பு மற்றும் நேர்மாறு கொசைன் சார்பு > கொசைன் சார்பின் வரைபடம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/846df880-61f7-11ee-a055-a177d4fb7df5.mp4"
+    - custom:
+        title: "தொடுகோட்டுச் சார்பு மற்றும் நேர்மாறு தொடுகோட்டுச் சார்பு"
+        desc: "தொடுகோட்டுச் சார்பு மற்றும் நேர்மாறு தொடுகோட்டுச் சார்பு > தொடுகோட்டுச் சார்பின் வரைபடம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c76bb720-beb4-11ee-9a3f-877910d0179c.mp4"
+    - custom:
+        title: "நேர்மாறு முக்கோணவியல் சார்புகளின் முதன்மை மதிப்பு"
+        desc: "நேர்மாறு முக்கோணவியல் சார்புகளின் முதன்மை மதிப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df43c950-12bb-11ee-bccb-f3d4b2bec882.mp4"
+    - youtube: cxUcpe7neSY
+    - youtube: mVOdFVsn8HA
+    - youtube: jt7p-mCC0ng
+    - youtube: Tkgx-D38R5w
+  links:
+    - "[நேர்மாறு முக்கோணவியல் சார்புகளின் வரைபடங்கள் - GeoGebra](https://www.geogebra.org/m/enfewwzx)"
+    - "[arcsin(x) + arccos(x) முற்றொருமை உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/dkaqmb23)"
+    - "[முக்கோணவியல் அலகு வட்டம் மற்றும் வரைபடங்கள் - PhET](https://phet.colorado.edu/en/simulations/trig-tour)"
+    - "[முக்கோணவியல் முற்றொருமை காட்சிப்படுத்தி - MIT Mathlets](https://mathlets.org/mathlets/trigonometric-id/)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Section 6.3: Inverse Trigonometric Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/6-3-inverse-trigonometric-functions"
+    - b2:
+        title: "Algebra and Trigonometry 2e — Section 8.3: Inverse Trigonometric Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-3-inverse-trigonometric-functions"
 ---
 
 
