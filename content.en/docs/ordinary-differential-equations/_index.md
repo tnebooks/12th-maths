@@ -3,7 +3,80 @@ title: "Ordinary Differential Equations"
 categories:
   - ordinary-differential-equations
 weight: 10
-summary: "This chapter introduces ordinary differential equations (ODEs), which involve derivatives of a function with respect to a single independent variable, and covers their classification by order and degree along with methods for solving various types. It discusses solution techniques for first-order ODEs such as separable variables, homogeneous equations, linear equations, and exact differential equations, as well as applications in solving real-world problems. The chapter also covers higher-order linear differential equations with constant coefficients, including complementary functions and particular integrals, along with the method of undetermined coefficients and variation of parameters."
+summary: "Introduces ordinary differential equations (ODEs), their order, degree, classification, and formation from physical and geometrical situations. Covers solution techniques for first-order, first-degree ODEs—variables separable, substitution, homogeneous equations, and first-order linear differential equations—along with real-world applications including population growth, radioactive decay, Newton's law of cooling/warming, and mixture problems."
+references:
+  videos:
+    - custom:
+        title: "Differential Equation, Order and Degree"
+        desc: "Differential Equation, Order, and Degree"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/af6841c0-0ef0-11ef-92ca-21bf44277a86.mp4"
+    - custom:
+        title: "Classification of Differential Equations"
+        desc: "Classification of Differential Equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d08a8e18-5597-4813-8a18-739bd68333e1.mp4"
+    - custom:
+        title: "Formation of Differential Equations from physical situations: Exponential and Logistic Growth Models"
+        desc: "Formation of Differential Equations > Formation of Differential equations from Physical Situations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/494b90f0-dd61-11ef-be0a-11cb96653d40.mp4"
+    - custom:
+        title: "Formation of Differential equations from Physical Situations: Newton’s Law"
+        desc: "Formation of Differential Equations > Formation of Differential equations from Physical Situations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1278adf0-e3b1-11ef-84c5-b12d7df4831e.mp4"
+    - custom:
+        title: "Formation of differential equation from physical situations - Population growth model"
+        desc: "Formation of Differential Equations > Formation of Differential equations from Physical Situations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9f66dd70-e7aa-11ef-85a8-bf6edb0d9697.mp4"
+    - custom:
+        title: "Formation of Differential Equations from Geometrical Problems"
+        desc: "Formation of Differential Equations > Formation of Differential Equations from Geometrical Problems"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cede1930-ce67-11ef-bbbb-f75e0f858dd6.mp4"
+    - custom:
+        title: "Solution of Ordinary Differential Equations"
+        desc: "Solution of Ordinary Differential Equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3918cb30-ecc6-11ee-a288-531c803f468a.mp4"
+    - custom:
+        title: "Solution of First Order and First Degree Diffferential Equations- Variable Separable Method and Substitution Method"
+        desc: "Solution of First Order and First Degree Differential Equations > Variables Separable Method"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0ef8fa20-e526-11ee-ace6-5b49a8816503.mp4"
+    - custom:
+        title: "Homogeneous Form or Homogeneous Differential Equation"
+        desc: "Solution of First Order and First Degree Differential Equations > Homogeneous Form or Homogeneous Differential Equation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dd70aa90-2047-11ef-ac4c-b75bff863c2a.mp4"
+    - custom:
+        title: "First Order Linear Differential Equations"
+        desc: "First Order Linear Differential Equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8ff89e10-e525-11ee-ab2b-27ba375311c6.mp4"
+    - custom:
+        title: "Applications of First Orde.r Ordinary Differential Equations: Newton’s Law of cooling/warming"
+        desc: "Applications of First Order Ordinary Differential Equations > Newton’s Law of cooling/warming"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b3b371c0-8559-11ef-a965-0331a762fcad.mp4"
+    - custom:
+        title: "Mixture problems"
+        desc: "Applications of First Order Ordinary Differential Equations > Mixture problems"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a8710a40-8e25-11f0-9c8d-ffc983a4e978.mp4"
+    - youtube: p_di4Zn4wz4
+    - youtube: C7nuJcJriWM
+    - youtube: gd1FYn86P0c
+    - youtube: IICR-w1jYcA
+  links:
+    - "[Slope Field & Differential Equations Explorer - GeoGebra](https://www.geogebra.org/m/dbCt5pZP)"
+    - "[Isoclines & Direction Fields Interactive - MIT Mathlets](https://mathlets.org/mathlets/isoclines/)"
+    - "[Euler's Method ODE Visualizer - MIT Mathlets](https://mathlets.org/mathlets/eulers-method/)"
+    - "[Differential Equation Interactive Exploration - GeoGebra](https://www.geogebra.org/m/aan7mt6z)"
+  books:
+    - b1:
+        title: "Calculus Volume 2 — Chapter 4: Introduction to Differential Equations"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-2/pages/4-introduction"
+    - b2:
+        title: "Notes on Diffy Qs: Differential Equations for Engineers — Chapter 1: First-Order Equations"
+        authors:
+          - "Jiří Lebl"
+        publisher: "Oklahoma State University"
+        url: "https://www.jirka.org/diffyqs/html/fo_chapter.html"
 ---
 
 # Chapter 10: Ordinary Differential Equations

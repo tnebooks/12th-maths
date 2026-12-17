@@ -5,7 +5,79 @@ categories:
 weight: 9
 tags:
     - mid-term-2
-summary: "This chapter demonstrates the practical applications of definite integrals in computing various geometric and physical quantities, including areas bounded by curves, volumes of solids of revolution, and lengths of plane curves. It covers methods such as the disk method, washer method, and shell method for finding volumes, along with the computation of surface areas of revolution and centroids of plane regions. The chapter also discusses applications in physics, such as finding work done by variable forces, center of mass, hydrostatic pressure, and moments of inertia, providing essential tools for solving real-world problems."
+summary: "Introduces definite integrals as limits of Riemann sums and applies the First and Second Fundamental Theorems of Integral Calculus and properties of definite integrals. Covers Bernoulli's integration formula, improper integrals, reduction formulae, the Gamma integral, evaluating bounded plane areas between curves and coordinate axes, and computing volumes of solids of revolution."
+references:
+  videos:
+    - custom:
+        title: "Functions and their anti-derivative formulae"
+        desc: "Introduction > Some functions and its anti-derivatives Formulae"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f0212d00-9796-11f0-96ff-d5697a4e1983.mp4"
+    - custom:
+        title: "Definite Integral as The Limit of A Sum"
+        desc: "Definite Integral as the Limit of a Sum > Riemann Integral"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc094490-e3af-11ee-9770-7f283160cdd7.mp4"
+    - custom:
+        title: "Definite Integral as The Limit of A Sum 2"
+        desc: "Definite Integral as the Limit of a Sum > Riemann Integral"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c367cb60-e3b1-11ee-9770-7f283160cdd7.mp4"
+    - custom:
+        title: "Fundamentals theorem of Integral calculus and their applications - Part 1"
+        desc: "Fundamental Theorems of Integral Calculus and their Applications > First Fundamental Theorem of Integral Calculus"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0598520-ecfa-11ee-8e0c-3743fa8d2a87.mp4"
+    - custom:
+        title: "Fundamental theorems of Integral Calculus and their applications - Part II"
+        desc: "Fundamental Theorems of Integral Calculus and their Applications > First Fundamental Theorem of Integral Calculus"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aefe3fd0-f74b-11ee-92f4-a3bba96d2d9c.mp4"
+    - custom:
+        title: "Bernoulli’s Formula"
+        desc: "Bernoulli’s Formula"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e046b53f-3ab0-478b-b5e5-dcfbb94cc1ed.mp4"
+    - custom:
+        title: "Reduction Formulae"
+        desc: "Reduction Formulae"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fdd39333-49a1-4be5-b6e3-42e046b6f1f3.mp4"
+    - custom:
+        title: "Gamma Integral"
+        desc: "Gamma Integral"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c3ccf05-bf54-4158-9023-f63922aff03b.mp4"
+    - custom:
+        title: "Area of the region bounded between two curves- Part 1"
+        desc: "Evaluation of a Bounded Plane Area by Integration > Area of the region bounded between two curves > Area of the region bounded by two curves f(x), g(x), x=a, x=b"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/486dcb60-7206-11ef-b302-43d30d727a01.mp4"
+    - custom:
+        title: "Area of the region bounded between two curves- Part 2"
+        desc: "Evaluation of a Bounded Plane Area by Integration > Area of the region bounded between two curves > Area of the region bounded by two curves f(y), g(y), y=c, y=d"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2a155fc0-782d-11ef-b2d3-6982263e9345.mp4"
+    - custom:
+        title: "Volume of a solid obtained by revolving area about an axis"
+        desc: "Volume of a solid obtained by revolving area about an axis"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96243c42-4e72-4228-b3ad-962a855284a4.mp4"
+    - youtube: rfG8ce4nNh0
+    - youtube: YTKQswb60Pw
+    - youtube: kgg5Rspf1Js
+    - youtube: SAHSVg7Jw_A
+  links:
+    - "[Riemann Sums Interactive Applet - MIT Mathlets](https://mathlets.org/mathlets/riemann-sums/)"
+    - "[Riemann Sums Interactive Visualizer - GeoGebra](https://www.geogebra.org/m/cwwrfrap)"
+    - "[Solids of Revolution 3D Visualizer - GeoGebra](https://www.geogebra.org/m/zqnc8csy)"
+    - "[Understanding Volume Generation by Revolution - GeoGebra](https://www.geogebra.org/m/nrc6pzme)"
+    - "[Calculus Grapher Integral Accumulation - PhET](https://phet.colorado.edu/en/simulations/calculus-grapher)"
+  books:
+    - b1:
+        title: "Calculus Volume 2 — Chapter 2: Applications of Integration"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-2/pages/2-introduction"
+    - b2:
+        title: "CLP-2 Integral Calculus"
+        authors:
+          - "Joel Feldman"
+          - "Andrew Rechnitzer"
+          - "Elyse Yeager"
+        publisher: "University of British Columbia"
+        url: "https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic.html"
 ---
 
 # Chapter 9: Applications of Integration

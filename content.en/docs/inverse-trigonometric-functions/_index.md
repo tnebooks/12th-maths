@@ -5,7 +5,53 @@ categories:
 weight: 4
 tags:
     - quarterly
-summary: "This chapter introduces inverse trigonometric functions as the inverse operations of trigonometric functions, which are used to find angles corresponding to given trigonometric values, and covers their domains, ranges, and principal value branches. It discusses the properties and identities of inverse trigonometric functions, including relationships between different inverse functions and their combinations, along with simplification of expressions involving inverse trigonometric terms. The chapter also covers the derivatives of inverse trigonometric functions and their applications in solving equations and evaluating integrals, providing essential tools for advanced mathematics and physics."
+summary: "Covers periodicity, amplitude, domains, and restricted ranges of trigonometric functions, and defines the six inverse trigonometric functions along with their graphs and principal value branches. Also explores key properties, identities, and conversions among inverse trigonometric functions and their use in simplifying expressions and solving equations."
+references:
+  videos:
+    - custom:
+        title: "Period of a Graph"
+        desc: "Amplitude and Period of a graph"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/79bd8350-435c-11ef-929a-25f9a7f0babb.mp4"
+    - custom:
+        title: "Sine Function and Inverse Sine Function"
+        desc: "Sine Function and Inverse Sine Function > The graph of sine function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/09fd2f10-0d26-11ee-9f5c-71c255fde5e8.mp4"
+    - custom:
+        title: "The Cosine Function and Inverse Cosine Function"
+        desc: "The Cosine Function and Inverse Cosine Function > Graph of cosine function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/846df880-61f7-11ee-a055-a177d4fb7df5.mp4"
+    - custom:
+        title: "The Tangent Function And Inverse Tangent Function"
+        desc: "The Tangent Function and the Inverse Tangent Function > The graph of tangent function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c76bb720-beb4-11ee-9a3f-877910d0179c.mp4"
+    - custom:
+        title: "Principal Value Of Inverse Trigonometric Functions"
+        desc: "Principal Value of Inverse Trigonometric Functions > Principle value of inverse trignometric functions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/df43c950-12bb-11ee-bccb-f3d4b2bec882.mp4"
+    - youtube: cxUcpe7neSY
+    - youtube: mVOdFVsn8HA
+    - youtube: jt7p-mCC0ng
+    - youtube: Tkgx-D38R5w
+  links:
+    - "[Graphs of Inverse Trigonometric Functions - GeoGebra](https://www.geogebra.org/m/enfewwzx)"
+    - "[Inverse Sine and Cosine Identity Explorer - GeoGebra](https://www.geogebra.org/m/dkaqmb23)"
+    - "[Trig Tour Interactive Unit Circle & Graphs - PhET](https://phet.colorado.edu/en/simulations/trig-tour)"
+    - "[Trigonometric Identity Visualizer - MIT Mathlets](https://mathlets.org/mathlets/trigonometric-id/)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Section 6.3: Inverse Trigonometric Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/6-3-inverse-trigonometric-functions"
+    - b2:
+        title: "Algebra and Trigonometry 2e — Section 8.3: Inverse Trigonometric Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-3-inverse-trigonometric-functions"
 ---
 
 

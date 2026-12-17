@@ -5,7 +5,90 @@ categories:
 weight: 5
 tags:
     - quarterly
-summary: "இந்த அலகு பகுப்பாய்வு வடிவவியலின் அடிப்படைகளை மேம்படுத்தி, கூம்பு வெட்டுமுகங்கள்—பரவளைவு, நீள்வட்டம், அதிபரவளைவு—மற்றும் அவற்றின் நிலையான சமன்பாடுகள், பண்புகள், மற்றும் வடிவியல் விளக்கங்கள் பற்றிய ஆய்வில் கவனம் செலுத்துகிறது. இது குவியம், இயக்குவரை, மையத்தொலைத்தகவு, நெட்டாங்கு மற்றும் சமச்சீர் அச்சுகள் போன்ற கருத்துகளையும், இந்த கூம்பு வெட்டுமுகங்களுக்கான தொடுகோடுகள் மற்றும் செங்குத்துகோடுகளின் சமன்பாடுகளை வருவித்தலையும் உள்ளடக்குகிறது. மேலும், ஒரு கூம்பு வெட்டுமுகத்தின் பொதுச் சமன்பாடு, வெவ்வேறு வகையான கூம்பு வெட்டுமுகங்களைக் குறிப்பதற்கான நிபந்தனைகள், மற்றும் இருப்புப்பாதைகள் மற்றும் வடிவியல் உருமாற்றங்கள் சம்பந்தப்பட்ட சிக்கல்களைத் தீர்ப்பதில் உள்ள பயன்பாடுகள் பற்றியும் இந்த அலகு விவாதிக்கிறது."
+summary: "வட்டத்தின் திட்ட மற்றும் விட்டச் சமன்பாடுகள், ஒரு வட்டத்தைப் பொறுத்து ஒரு புள்ளியின் நிலை, தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள் ஆகியவற்றை இந்த அலகு விளக்குகிறது. மேலும், பரவளையம், நீள்வட்டம் மற்றும் அதிபரவளையம் ஆகிய கூம்பு வெட்டுமுகங்களின் குவியம், இயக்குவரை, மையத்தொலைத்தகவு, துணையலகுச் சமன்பாடுகள், தொடுகோடுகள், செங்கோடுகள் மற்றும் நடைமுறைப் பயன்பாடுகள் ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "வட்டம்"
+        desc: "வட்டம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0fea5b0-e3ad-11ee-9fb5-f154e7f2df3a.mp4"
+    - custom:
+        title: "தேற்றம் 5.1"
+        desc: "வட்டம் > வட்டச் சமன்பாட்டின் திட்டவடிவம் > தேற்றம் 5.1: lx+my+n=0 என்ற நேர்கோடும் x^2+y^2+2gx+2fy+c=0 என்ற வட்டமும் வெட்டிக்கொள்ளும் புள்ளிகள் வழியே செல்லும் வட்டத்தின் சமன்பாடு x^2+y^2+2gx+2fy+c+𝜆(lx+my+c)=0"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/eff03e80-fdb2-11ef-add6-83f44d938fc4.mp4"
+    - custom:
+        title: "தேற்றம் 5.2"
+        desc: "வட்டம் > வட்டச் சமன்பாட்டின் திட்டவடிவம் > தேற்றம் 5.2: ஒரு வட்டத்தின் விட்டத்தின் முனைப்புள்ளிகள் (x1,y1) மற்றும் (x2,y2) எனில் அந்த வட்டத்தின் சமன்பாடு (x-x1)(x-x2)+(y-y1)(y-y2)=0 ஆகும்."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c66d5c70-0486-11f0-8a2e-9bc63eeeb434.2 480"
+    - custom:
+        title: "ஒரு தளத்தில் ஒரு வட்டத்தைப் பொறுத்து ஒரு புள்ளியின் நிலை"
+        desc: "வட்டம் > வட்டச் சமன்பாட்டின் திட்டவடிவம் > தேற்றம் 5.3: x^2+y^2+2gx+2fy+c=0 என்ற வட்டத்தைப் பொறுத்து P(x1,y1) என்ற புள்ளியின் நிலை வட்டத்தின் வெளியே, வட்டத்தின் மேல் அல்லது வட்டத்தின் உள் அமையும்."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/383dc7f8-45d7-4876-90fc-ccc17a6e4767.mp4"
+    - custom:
+        title: "வட்டத்தின் மீதமைந்த P என்ற புள்ளியில் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்"
+        desc: "வட்டம் > வட்டத்தின் மீதமைந்த P என்ற புள்ளியில் தொடுகொடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/537cd816-faa4-4107-9fc4-167fe1ba80a8.mp4"
+    - custom:
+        title: "y = mx + c என்ற நேர்க்கோடு x² + y² = a² என்ற வட்டத்தின் தொடுகோடாக இருக்க கட்டுப்பாடு மற்றும் தொடும் புள்ளி காணல்"
+        desc: "வட்டம் > y=mx+c என்ற நேர்க்கோடு என்ற வட்டத்தின் தொடுகோடாக இருக்க கட்டுப்பாடு மற்றும் தொடும் புள்ளி காணல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/94100a2a-4d5d-42d7-ace5-31f71f22ffb7.mp4"
+    - custom:
+        title: "பரவளையம்"
+        desc: "கூம்பு வளைவுகள் > பரவளையம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b9636750-c020-11ee-a6b8-015ad5bfcf6b.mp4"
+    - custom:
+        title: "நீள்வட்டம்"
+        desc: "கூம்பு வளைவுகள் > நீள்வட்டம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4e3460a0-bf6d-11ee-b934-e95df8bbea39.mp4"
+    - custom:
+        title: "அதிபரவளையம்"
+        desc: "கூம்பு வளைவுகள் > அதிபரவளையம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fedbb230-edd2-11ee-8cb2-8b6ecabe9716.mp4"
+    - custom:
+        title: "கூம்பு வெட்டு முகங்கள் - வடிவியல் விளக்கம் மற்றும் சமன்பாட்டின் பொது வடிவம்"
+        desc: "கூம்பு வெட்டு முகங்கள் > கூம்பு வெட்டு முகங்களின் வடிவியல் விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0139ef13-1c8a-4aef-8eb8-03f1cea07152.mp4"
+    - custom:
+        title: "துணையலகுச் சமன்பாடுகள்"
+        desc: "கூம்பு வடிவின் துணையலகு வடிவம் > துணையலகுச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d19f5d0-be69-11ee-874e-4d46124ed5fc.mp4"
+    - custom:
+        title: "பரவளையத்தின் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடு"
+        desc: "கூம்பு வளைவரையின் தொடுகோடுகள் மற்றும் செங்கோடுகள் > என்ற பரவளையத்தின் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0d9e9d75-f5e4-439a-b8d1-d084594a7327.mp4"
+    - custom:
+        title: "நீள்வட்டம் மற்றும் அதிபர வளையங்களின் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்"
+        desc: "கூம்பு வளைவரையின் தொடுகோடுகள் மற்றும் செங்கோடுகள் > நீள்வட்டம் மற்றும் அதிபரவளையங்களின் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/555a5702-21cc-490e-b294-4b8269dcd0bb.mp4"
+    - custom:
+        title: "நேர்க்கோடு y = mx+c கூம்பு வெட்டுமுக வளைவரைகளின் தொடுகோடாக இருக்க நிபந்தனை"
+        desc: "கூம்பு வளைவரையின் தொடுகோடுகள் மற்றும் செங்கோடுகள் > நேர்க்கோடு கூம்பு வெட்டுமுக வளைவரைகளின் தொடுகோடாக இருக்க நிபந்தனை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ff375232-bca3-4851-bc60-3520672998bb.mp4"
+    - youtube: 0A7RR0oy2ho
+    - youtube: vSw9VAM8hfY
+    - youtube: KYgmOTLbuqE
+    - youtube: Iu-4-fizlD4
+  links:
+    - "[கூம்பு வெட்டுமுக வரைதல் ஊடாடும் உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/wgqpjawj)"
+    - "[பரவளையத்தின் குவியப் பண்பு உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/jgyjj45a)"
+    - "[நீள்வட்டத்தின் வடிவியல் பண்பு உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/vtvmnxvc)"
+    - "[அதிபரவளையத்தின் வடிவியல் பண்பு உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/pshcrxwy)"
+    - "[கூம்பு வெட்டுமுகங்கள் ஊடாடும் பாடம் - Mathigon](https://mathigon.org/course/circles/conic-sections)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Chapter 10: Analytic Geometry (Conic Sections)"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/10-introduction-to-analytic-geometry"
+    - b2:
+        title: "Algebra and Trigonometry 2e — Chapter 12: Analytic Geometry"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/12-1-the-ellipse"
 ---
 
 ### 5.1 அறிமுகம் (Introduction)

@@ -3,7 +3,83 @@ title: "Probability Distributions"
 categories:
   - probability-distributions
 weight: 11
-summary: "This chapter introduces the concept of probability distributions, which describe how probabilities are assigned to different possible values of a random variable, and covers both discrete and continuous probability distributions. It discusses important discrete distributions such as binomial and Poisson distributions, along with their properties, mean, variance, and applications in real-world scenarios. The chapter also covers the continuous normal distribution, its standard form, the empirical rule, and the use of standard normal tables for finding probabilities, providing essential tools for statistical inference and decision-making."
+summary: "Introduces random variables and distinguishes between discrete and continuous probability distributions. Covers probability mass functions (PMF), probability density functions (PDF), cumulative distribution functions (CDF) and their conversions, mathematical expectation (mean and variance and their properties), and theoretical discrete distributions including one-point, two-point, Bernoulli, and binomial distributions."
+references:
+  videos:
+    - custom:
+        title: "Random variable"
+        desc: "Random Variable"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31b40b70-ee88-11ee-abb7-b32fb5931f95.mp4"
+    - custom:
+        title: "MC12_Probability mass function and cumulative distribution function"
+        desc: "Types of Random Variable > Probability Mass Function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e963d030-a371-11f0-8cb4-3973da07baf2.mp4"
+    - custom:
+        title: "Cumulative Distribution Function from Probability Mass function"
+        desc: "Types of Random Variable > Cumulative Distribution Function from Probability Mass function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f515251-f46a-4a3a-87e8-95bcf7f6f536.mp4"
+    - custom:
+        title: "Probability Mass Function from Cumulative Distribution Function-I"
+        desc: "Types of Random Variable > Probability Mass Function from Cumulative Distribution Function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/807ed85a-0d1b-4c4f-92bc-2da5e5d0c512.mp4"
+    - custom:
+        title: "Continuous random variable"
+        desc: "Types of Random Variable > Continuous random variable"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b190ef0-b08d-11ef-a58f-e9b73ed95bb2.mp4"
+    - custom:
+        title: "MC26_Probability density function and Distribution function (Cumulative distribution function)"
+        desc: "Types of Random Variable > Probability density function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71795d4e-facc-4079-9e0a-34a80932f120.mp4"
+    - custom:
+        title: "MC24_Distribution function from Probability density function"
+        desc: "Types of Random Variable > Distribution function from Probability density function"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/52d8db04-ff68-4dc7-9332-8b384c3b057b.mp4"
+    - custom:
+        title: "Probability density function from Probability distribution function"
+        desc: "Types of Random Variable > Probability density function from Probability distribution function."
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3dc0af6d-903d-4800-a429-cbc7807909f4.mp4"
+    - custom:
+        title: "MC25_Mathematical Expectation or Mean and Variance"
+        desc: "Mathematical Expectation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/460d88e0-14f6-49cd-9484-a38cf241604d.mp4"
+    - custom:
+        title: "The One point distribution"
+        desc: "Theoretical Distributions: Some Special Discrete Distributions > The One point distribution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d05bd64-f355-406d-9cde-d91ec9897b16.mp4"
+    - custom:
+        title: "Bernoulli Distribution"
+        desc: "Theoretical Distributions: Some Special Discrete Distributions > The Bernoulli distribution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5e661590-e29f-11ee-84d2-b39bfadce779.mp4"
+    - custom:
+        title: "Binomial Distribution"
+        desc: "Theoretical Distributions: Some Special Discrete Distributions > The Binomial Distribution"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/05962430-0718-11ef-af1b-07906627d720.mp4"
+    - youtube: 3v9w79NhsfI
+    - youtube: QKA4HNEw3aY
+    - youtube: qafPcWNUiM8
+    - youtube: 3PWKQiLK41M
+  links:
+    - "[Seeing Theory: Probability Distributions Interactive - Brown University](https://seeing-theory.brown.edu/probability-distributions/index.html)"
+    - "[Seeing Theory: Basic Probability, Expectation & Variance - Brown University](https://seeing-theory.brown.edu/basic-probability/index.html)"
+    - "[Plinko Probability & Binomial Distribution Simulator - PhET](https://phet.colorado.edu/en/simulations/plinko-probability)"
+    - "[Binomial Distribution Interactive Applet - GeoGebra](https://www.geogebra.org/m/n4zpkfgm)"
+    - "[Probability Distributions Interactive - MIT Mathlets](https://mathlets.org/mathlets/probability-distributions/)"
+  books:
+    - b1:
+        title: "Introductory Statistics 2e — Chapter 4: Discrete Random Variables"
+        authors:
+          - "Barbara Illowsky"
+          - "Susan Dean"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/introductory-statistics-2e/pages/4-introduction"
+    - b2:
+        title: "Introduction to Probability"
+        authors:
+          - "Charles M. Grinstead"
+          - "J. Laurie Snell"
+        publisher: "LibreTexts"
+        url: "https://stats.libretexts.org/Bookshelves/Probability_Theory/Introductory_Probability_(Grinstead_and_Snell)"
 ---
 
 # Chapter 11: Probability Distributions

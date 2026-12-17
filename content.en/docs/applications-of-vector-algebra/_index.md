@@ -5,7 +5,98 @@ categories:
 weight: 6
 tags:
     - quarterly
-summary: "This chapter extends vector algebra to solve practical problems in geometry and physics, focusing on the application of vectors in three-dimensional space to find equations of lines and planes, as well as distances and angles between them. It covers vector and Cartesian equations of straight lines, coplanarity of lines, and the shortest distance between skew lines, along with equations of planes in various forms such as normal, intercept, and parametric forms. The chapter also discusses applications of vector products in computing areas and volumes, and uses vectors to solve problems involving forces, work, and torque in physical systems."
+summary: "Covers geometric properties of dot and cross products with applications in trigonometry, geometry, and physics (work and torque), along with scalar and vector triple products and Jacobi's and Lagrange's identities. Applies vectors to three-dimensional geometry, including vector and Cartesian equations of lines and planes, skew lines and shortest distance, coplanarity, angles, distances, image of a point in a plane, and line-plane intersections."
+references:
+  videos:
+    - custom:
+        title: "Geometric Introduction to Vectors"
+        desc: "Introduction > Introduction-Applications of vectors"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/6025db059e834bd4a143fe6c734d02ad.mp4"
+    - custom:
+        title: "Scalar Products"
+        desc: "Scalar Product and Vector Product > Geometrical interpretation > Geometrical interpretation- dot and cross product"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/085298f0-d9ba-11ef-97d7-bb4c6b3d09c1.mp4"
+    - custom:
+        title: "Vector Product"
+        desc: "Scalar Product and Vector Product > Application of dot and cross products in plane Trigonometry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/75293fc0-b1e8-11ed-907e-67b84ab874e7.mp4"
+    - custom:
+        title: "Application of dot and cross products in geometry"
+        desc: "Scalar Product and Vector Product > Applications of dot and cross products in Geometry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2478e331-476e-437e-9778-f33e1d7b98f9.mp4"
+    - custom:
+        title: "Applications of dot product in Physics"
+        desc: "Scalar Product and Vector Product > Applications of dot and cross product in Physics"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9808d420-a673-11ef-900f-b1e451b87c3d.mp4"
+    - custom:
+        title: "Scalar Triple Product"
+        desc: "Scalar triple product > Geomrtric interpretation of scalar triple product"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dbf81680-ea47-11ed-8414-f9a525f5cfab.mp4"
+    - custom:
+        title: "Vector Triple Product"
+        desc: "Vector triple product > Vector triple product theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912160421_V1_1080.mp4"
+    - custom:
+        title: "A point on the straight line and the direction of the straight line are given - I"
+        desc: "Application of Vectors to 3-Dimensional Geometry > A point on the straight line and the direction of the straight line are given > Straight line passing through a point on the straight line and the direction of the straight line are given"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bae77bcb-d64b-4858-bd6f-44b70ddfa002.mp4"
+    - custom:
+        title: "A point on the straight line and the direction of the straight line are given - Part-II"
+        desc: "Application of Vectors to 3-Dimensional Geometry > A point on the straight line and the direction of the straight line are given > Straight line passing through a point on the straight line and the direction of the straight line are given"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f7c71a77-0845-497c-910f-1d85bf506349.mp4"
+    - custom:
+        title: "Straight Line passing through two given points"
+        desc: "Application of Vectors to 3-Dimensional Geometry > Straight Line passing through two given points"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/563e7c31-1560-44da-a181-4980b5254c4f.mp4"
+    - custom:
+        title: "Angle between two straight lines - I"
+        desc: "Application of Vectors to 3-Dimensional Geometry > Angle between two straight lines"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c4a5dcf4-e947-46db-aeca-c2bb93dac40f.mp4"
+    - custom:
+        title: "Different forms of equations of a plane"
+        desc: "Different forms of Equation of a plane > Equation of a plane when a normal to the plane and the distance of the plane from the origin are given"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2e4d9130-2007-11ef-8e70-dfe963136e13.mp4"
+    - custom:
+        title: "Angle between two planes"
+        desc: "Different forms of Equation of a plane > Angle between two planes"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c9b9a8c0-4757-11f0-90b4-5d46f8f8da4f.mp4"
+    - custom:
+        title: "Angle between line & plane"
+        desc: "Different forms of Equation of a plane > Angle between a line and a plane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a543c890-a341-11f0-9506-39e9ccfbcca7.mp4"
+    - custom:
+        title: "Image of a point in a plane"
+        desc: "Image of a Point in a Plane > The coordinates of the image of a point in a plane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dfc76510-7f2c-11ef-be6c-e3fe9ad03255.mp4"
+    - custom:
+        title: "MC45_Meeting Point of a Line and a Plane"
+        desc: "Meeting Point of a Line and a Plane"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1bcbc21e-c45d-4f23-9008-a1b5f3485590.mp4"
+    - youtube: LyGKycYT2v0
+    - youtube: BaM7OCEm3G0
+    - youtube: pWbOisq1MJU
+    - youtube: 2sZKZHyaQJ8
+  links:
+    - "[Vector Addition Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/vector-addition)"
+    - "[3D Dot and Cross Product Visualizer - GeoGebra](https://www.geogebra.org/m/htw3e4kq)"
+    - "[3D Vectors, Points, and Planes Explorer - GeoGebra](https://www.geogebra.org/m/mqGpuMUf)"
+    - "[Scalar Triple Product Volume Visualizer - GeoGebra](https://www.geogebra.org/m/knjdnrnw)"
+    - "[3D Graphing & Vector Explorer - Desmos](https://www.desmos.com/3d)"
+  books:
+    - b1:
+        title: "Calculus Volume 3 — Chapter 2: Vectors in Space"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-3/pages/2-introduction"
+    - b2:
+        title: "Interactive Linear Algebra"
+        authors:
+          - "Dan Margalit"
+          - "Joseph Rabinoff"
+        publisher: "LibreTexts"
+        url: "https://math.libretexts.org/Bookshelves/Linear_Algebra/Interactive_Linear_Algebra_(Margalit_and_Rabinoff)"
 ---
 
 # Chapter 6: Applications of Vector Algebra
