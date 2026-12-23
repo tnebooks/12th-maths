@@ -3,7 +3,72 @@ title: 'தனிநிலைக் கணிதம'
 categories:
     - discrete-mathematics
 weight: 12
-summary: "இந்த அலகு தனிநிலைக் கணிதத்தின் அடிப்படைக் கருத்துகளை அறிமுகப்படுத்துகிறது, இது தொடர்ச்சியானதை விட அடிப்படையில் தனித்துவமான கட்டமைப்புகளைக் கையாள்கிறது, கணித ஏரணம், கணக் கோட்பாடு, மற்றும் எண் கோட்பாடு போன்ற தலைப்புகள் அடங்கும். இது முன்மொழிவு ஏரணம், உண்மை அட்டவணைகள், ஏரணச் சமநிலைகள், மற்றும் அளவுச் சுட்டிகள், மற்றும் எண்ணும் சிக்கல்கள் மற்றும் தொடர்களைத் தீர்ப்பதற்கான கணிதத் தொகுத்தறிதல் மற்றும் மீள்வரு உறவுகளின் தத்துவங்களை உள்ளடக்குகிறது. மேலும், வரைபடக் கோட்பாடு பற்றியும் இந்த அலகு விவாதிக்கிறது, அடிப்படைச் சொல்லியல், வரைபடங்களின் வகைகள், யூலர் மற்றும் ஹாமில்டோனியன் பாதைகள், மற்றும் மரங்கள், மற்றும் கணினி அறிவியல் மற்றும் வலையமைப்புப் பகுப்பாய்வில் அவற்றின் பயன்பாடுகள் உட்பட."
+summary: "வெற்றற்ற கணங்களின் மீதான ஈருறுப்புச் செயலிகள் மற்றும் அவற்றின் பண்புகள் (அடைவு, பரிமாற்று, சேர்ப்பு, சமனி, நேர்மாறு), பூலியன் அணிகளின் மீதான செயலிகள் மற்றும் மட்டு எண்கணிதம் ஆகியவற்றை இந்த அலகு விளக்குகிறது. மேலும், கணிதத் தர்க்கவியலில் கூற்றுகள், மெய் மதிப்புகள், கூட்டுக் கூற்றுகள், தர்க்க இணைப்புகள், மெய் அட்டவணைகள், மெய்மம், முரண்பாடு, நிச்சயமின்மை, இருமைத் தத்துவம் மற்றும் தர்க்க சமானத்தன்மை ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "MC22_தனிநிலைக் கணிதம்"
+        desc: "அறிமுகம் > தனிநிலைக் கணிதம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dd3678bd-039e-42a5-8214-07c2a0548670.mp4"
+    - custom:
+        title: "MC21_ஈருறுப்புச் செயலிகள்"
+        desc: "ஈருறுப்புச் செயலிகள் > வரையறைகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9a120ac5-20e4-40ad-9d50-374dbe4f2820.mp4"
+    - custom:
+        title: "ஈருறுப்புச் செயலிகள்"
+        desc: "ஈருறுப்புச் செயலிகள் > ஈருறுப்புச் செயலியின் மேலும் சில பண்புகள் > ஈருறுப்புச் செயலியின் மேலும் சில பண்புகள்-பரிமாற்று பண்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8cabcd0-0d47-11ef-b433-f38e92781602.mp4"
+    - custom:
+        title: "மட்டு எண் கணிதம்"
+        desc: "ஈருறுப்புச் செயலிகள் > மட்டு எண் கணிதம் > மட்டு எண்கணிதம் மற்றும் ஈருறுப்பு செயலிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/34ffd170-eccf-11ee-9234-139e0204f298.mp4"
+    - custom:
+        title: "கணித தர்க்கவியலின் வரலாறு"
+        desc: "கணித தர்க்கவியல் > கூற்று மற்றும் அதன் மெய் மதிப்பு > கூற்று மற்றும் அதன் மெய் மதிப்பு-அட்டவணை அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/159aec77-8b02-46ee-888d-de06c3fc7c4f.mp4"
+    - custom:
+        title: "கூற்று மற்றும் அதன் மெய் மதிப்பு"
+        desc: "கணித தர்க்கவியல் > கூற்று மற்றும் அதன் மெய் மதிப்பு > கூற்று மற்றும் அதன் மெய் மதிப்பு-அட்டவணை அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2d419ceb-31a2-46a3-80f3-d4eaac1b70eb.mp4"
+    - custom:
+        title: "கூட்டுக் கூற்றுகள், தர்க்க இணைப்புகள் மற்றும் மெய் அட்டவணைகள்"
+        desc: "கணித தர்க்கவியல் > கூட்டுக் கூற்றுகள், தர்க்க இணைப்புகள் மற்றும் மெய் அட்டவணைகள் > கூட்டுக் கூற்றுகள், தர்க்க இணைப்புகள் மற்றும் மெய் அட்டவணைகள்- AND,OR,NOT,XOR"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cb648c42-8058-42e8-be77-6cfd058786fe.mp4"
+    - custom:
+        title: "மெய்மம் மற்றும் முரண்பாடு"
+        desc: "கணித தர்க்கவியல் > மெய்மம், முரண்பாடு மற்றும் நிச்சயமின்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7ab63d0-b7ef-4467-97fa-baa77ead9820.mp4"
+    - custom:
+        title: "நிச்சயமின்மை"
+        desc: "கணித தர்க்கவியல் > மெய்மம், முரண்பாடு மற்றும் நிச்சயமின்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ebf9844c-0943-44de-8514-8fb07c378752.mp4"
+    - custom:
+        title: "தர்க்க சமானத்தன்மை"
+        desc: "கணித தர்க்கவியல் > தர்க்க சமானத் தன்மை > தர்க்க சமானத் தன்மை மெய் அட்டவணை மூலம் நிறுவுதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb8ef8bb-c412-4400-8991-67da0d58f9eb.mp4"
+    - youtube: VzsAehzmjrU
+    - youtube: M42uDLGRSpI
+    - youtube: JQBRzsPhw2w
+    - youtube: UiGu57JzLkE
+  links:
+    - "[தர்க்க வாயில்கள் மற்றும் மெய் அட்டவணை உருவகப்படுத்துதல் - Logic.ly](https://logic.ly/demo/)"
+    - "[மெய் அட்டவணை ஊடாடும் செயலி - GeoGebra](https://www.geogebra.org/m/dhc32dx8)"
+    - "[நிபந்தனை மற்றும் இருநிபந்தனைக் கூற்றுகள் - GeoGebra](https://www.geogebra.org/m/ync55bws)"
+    - "[தர்க்கம் மற்றும் முரண்பாடுகள் ஊடாடும் பாடம் - Mathigon](https://mathigon.org/world/Logic_and_Paradoxes)"
+  books:
+    - b1:
+        title: "Discrete Mathematics: An Open Introduction — Chapter 1: Logic and Proofs"
+        authors:
+          - "Oscar Levin"
+        publisher: "Open Math Books"
+        edition: "4th Edition"
+        url: "https://discrete.openmathbooks.org/dmoi4/ch_logic.html"
+    - b2:
+        title: "Contemporary Mathematics — Chapter 2: Logic & Section 3.7: Clock Arithmetic"
+        authors:
+          - "Donna Kirk"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/contemporary-mathematics/pages/2-introduction"
 ---
 
 

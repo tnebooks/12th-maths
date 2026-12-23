@@ -3,7 +3,83 @@ title: 'ிகழ்தகவு பரவல்கள'
 categories:
     - probability-distributions
 weight: 11
-summary: "இந்த அலகு நிகழ்தகவுப் பரவல்கள் பற்றிய கருத்தை அறிமுகப்படுத்துகிறது, இவை ஒரு சமவாய்ப்பு மாறியின் வெவ்வேறு சாத்தியமான மதிப்புகளுக்கு நிகழ்தகவுகள் எவ்வாறு ஒதுக்கப்படுகின்றன என்பதை விவரிக்கின்றன, மேலும் தனிநிலை மற்றும் தொடர்ச்சியான நிகழ்தகவுப் பரவல்கள் இரண்டையும் உள்ளடக்குகிறது. இது ஈருறுப்புப் பரவல் மற்றும் பாய்சான் பரவல் போன்ற முக்கியமான தனிநிலைப் பரவல்கள், அவற்றின் பண்புகள், சராசரி, மாறுபாடு, மற்றும் நடைமுறைச் சூழ்நிலைகளில் உள்ள பயன்பாடுகள் பற்றி விவாதிக்கிறது. மேலும், தொடர்ச்சியான இயற்கணிதப் பரவல், அதன் நிலையான வடிவம், அனுபவ விதி, மற்றும் நிகழ்தகவுகளைக் கண்டறிய நிலையான இயற்கணித அட்டவணைகளின் பயன்பாடு பற்றியும் இந்த அலகு கூறுகிறது, இது புள்ளியியல் உய்த்தறிதல் மற்றும் முடிவெடுப்பதற்கு அத்தியாவசிய கருவிகளை வழங்குகிறது."
+summary: "சமவாய்ப்பு மாறிகள் மற்றும் தனிநிலை, தொடர்ச்சியான நிகழ்தகவுப் பரவல்களை இந்த அலகு அறிமுகப்படுத்துகிறது. மேலும், நிகழ்தகவு நிறைச் சார்பு (PMF), நிகழ்தகவு அடர்த்திச் சார்பு (PDF), குவிவுப் பரவல் சார்பு (CDF), கணித எதிர்பார்ப்பு (சராசரி மற்றும் பரவற்படி) மற்றும் ஒரு புள்ளி, இரு புள்ளி, பெர்னோலி, ஈருறுப்புப் பரவல் போன்ற சிறப்பு தனிநிலைப் பரவல்கள் ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "சமவாய்ப்பு மாறி"
+        desc: "சமவாய்ப்பு மாறி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/31b40b70-ee88-11ee-abb7-b32fb5931f95.mp4"
+    - custom:
+        title: "MC12_நிகழ்தகவு நிறைச் சார்பு மற்றும் குவிவு பரவல் சார்பு"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > நிகழ்தகவு நிறைச் சார்பு (தனிநிலை) > நிகழ்தகவு நிறைச் சார்பு(தனிநிலை)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e963d030-a371-11f0-8cb4-3973da07baf2.mp4"
+    - custom:
+        title: "நிகழ்தகவு நிறைச் சார்பிலிருந்து குவிவு பரவல் சார்பு"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > நிகழ்தகவு நிறை சார்பிலிருந்து குவிவு பரவல் சார்பு(தனிநிலை)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0f515251-f46a-4a3a-87e8-95bcf7f6f536.mp4"
+    - custom:
+        title: "குவிவு பரவல் சார்பிலிருந்து நிகழ்தகவு நிறை ச்சார்பு பெ றுதல்-I"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > குவிவு பரவல் சார்பிலிருந்து நிகழ்தகவு நிறை சார்பு(தனிநிலை)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/807ed85a-0d1b-4c4f-92bc-2da5e5d0c512.mp4"
+    - custom:
+        title: "தொடர்ச்சியான சமவாய்ப்பு மாறி"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > தொடர்ச்சியான சமவாய்ப்பு மாறி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b190ef0-b08d-11ef-a58f-e9b73ed95bb2.mp4"
+    - custom:
+        title: "MC26_நிகழ்தகவு அடர்த்தி சார்பு மற்றும் நிகழ்தகவு அடர்த்தி சார்பு (தொடர்ச்சியான சமவாய்ப்பு)"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > நிகழ்தகவு அடர்த்தி சார்பு (தொடர்ச்சியான சமவாய்ப்பு)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/71795d4e-facc-4079-9e0a-34a80932f120.mp4"
+    - custom:
+        title: "MC24_நிகழ்தகவு அடர்த்தி சார்பிலிருந்து பரவல் சார்பு (தொடர்ச்சியான சமவாய்ப்பு)"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > நிகழ்தகவு அடர்த்தி சார்பிலிருந்து பரவல் சார்பு (தொடர்ச்சியான சமவாய்ப்பு)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/52d8db04-ff68-4dc7-9332-8b384c3b057b.mp4"
+    - custom:
+        title: "நிகழ்தகவு பரவல் சார்பிலிருந்து நிகழ்தகவு அடர்த்தி சார்பு"
+        desc: "சமவாய்ப்பு மாறிகளின் வகைகள் > நிகழ்தகவு பரவல் சார்பிலிருந்து நிகழ்தகவு அடர்த்தி சார்பு (தொடர்ச்சியான சமவாய்ப்பு)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3dc0af6d-903d-4800-a429-cbc7807909f4.mp4"
+    - custom:
+        title: "MC25_கணித எதிர்பார்ப்பு அல்லது சராசரி மற்றும் பரவற்படி"
+        desc: "கணித எதிர்பார்ப்பு > எதிர்பார்ப்பு அல்லது சராசரி(தனி நிலை மற்றும் தொடர்ச்சியான)"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/460d88e0-14f6-49cd-9484-a38cf241604d.mp4"
+    - custom:
+        title: "ஒரு புள்ளி பரவல்"
+        desc: "அறிமுறை பரவல்கள் : சில சிறப்பு தனி நிலை பரவல்கள் > ஒரு புள்ளி பரவல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7d05bd64-f355-406d-9cde-d91ec9897b16.mp4"
+    - custom:
+        title: "பெர்னோலி பரவல்"
+        desc: "அறிமுறை பரவல்கள் : சில சிறப்பு தனி நிலை பரவல்கள் > பெர்னோலி பரவல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5e661590-e29f-11ee-84d2-b39bfadce779.mp4"
+    - custom:
+        title: "ஈருறுப்பு பரவல்"
+        desc: "அறிமுறை பரவல்கள் : சில சிறப்பு தனி நிலை பரவல்கள் > ஈருறுப்பு பரவல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/05962430-0718-11ef-af1b-07906627d720.mp4"
+    - youtube: 3v9w79NhsfI
+    - youtube: QKA4HNEw3aY
+    - youtube: qafPcWNUiM8
+    - youtube: 3PWKQiLK41M
+  links:
+    - "[நிகழ்தகவு பரவல்கள் காட்சிப்படுத்தி - Seeing Theory (Brown University)](https://seeing-theory.brown.edu/probability-distributions/index.html)"
+    - "[அடிப்படை நிகழ்தகவு, எதிர்பார்ப்பு மற்றும் பரவற்படி - Seeing Theory](https://seeing-theory.brown.edu/basic-probability/index.html)"
+    - "[ஈருறுப்புப் பரவல் பிளிங்கோ உருவகப்படுத்துதல் - PhET](https://phet.colorado.edu/en/simulations/plinko-probability)"
+    - "[ஈருறுப்புப் பரவல் ஊடாடும் செயலி - GeoGebra](https://www.geogebra.org/m/n4zpkfgm)"
+    - "[நிகழ்தகவு பரவல்கள் ஊடாடும் செயலி - MIT Mathlets](https://mathlets.org/mathlets/probability-distributions/)"
+  books:
+    - b1:
+        title: "Introductory Statistics 2e — Chapter 4: Discrete Random Variables"
+        authors:
+          - "Barbara Illowsky"
+          - "Susan Dean"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/introductory-statistics-2e/pages/4-introduction"
+    - b2:
+        title: "Introduction to Probability"
+        authors:
+          - "Charles M. Grinstead"
+          - "J. Laurie Snell"
+        publisher: "LibreTexts"
+        url: "https://stats.libretexts.org/Bookshelves/Probability_Theory/Introductory_Probability_(Grinstead_and_Snell)"
 ---
 
 ### 11.1 அறிமுகம் (Introduction)

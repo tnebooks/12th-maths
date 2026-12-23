@@ -5,7 +5,77 @@ categories:
 weight: 3
 tags:
     - quarterly
-summary: "This chapter deals with the study of polynomial equations, their roots, and the relationships between the roots and coefficients, providing a comprehensive understanding of algebraic equations of higher degrees. It covers the fundamental theorem of algebra, the nature of roots, synthetic division, and transformation of equations, along with theorems such as the remainder theorem, factor theorem, and the discriminant of quadratic and cubic equations. The chapter also discusses the formation of equations with given roots, reciprocal equations, and applications in solving real-world problems involving polynomial models."
+summary: "Covers polynomial equations, the Fundamental Theorem of Algebra, Vieta's formulae, and forming polynomial equations from given roots. Explores the nature of roots (imaginary, irrational, and rational), geometric applications, solving higher-degree polynomials with additional root or coefficient conditions, the Rational Root Theorem, reciprocal and reducible non-polynomial equations, and Descartes' rule of signs."
+references:
+  videos:
+    - custom:
+        title: "Quadratic equations"
+        desc: "Basics of polynomial equations > Quadratic equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/caf20e60-392c-11ef-877f-f10c18481046.mp4"
+    - custom:
+        title: "Vieta's Formulae and Formation of Polynomial Equations"
+        desc: "Vieta's formulae and formation of polynomial equations > Vieta's for quadratic equations > Vieta's formula for quadratic equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/83709a90-0d25-11ee-9f5c-71c255fde5e8.mp4"
+    - custom:
+        title: "Nature of roots and nature of coefficients of polynomial equations"
+        desc: "Nature of roots and nature of coefficients of polynomial equations > Imaginary roots"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa4a8af0-204c-11ef-b514-995d3f2c9deb.mp4"
+    - custom:
+        title: "Nature of roots and nature of coefficients of polynomial equations – Part 1"
+        desc: "Nature of roots and nature of coefficients of polynomial equations > Imaginary roots"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d0c41710-76b7-11f0-98a3-53e07266e4b7.mp4"
+    - custom:
+        title: "Nature of roots and nature of coefficients of polynomial equations – Part 3"
+        desc: "Nature of roots and nature of coefficients of polynomial equations > Imaginary roots"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fe76a960-7794-11f0-be07-b7a993df5d2c.mp4"
+    - custom:
+        title: "Nature of roots and nature of coefficients of polynomial equations – Part 2"
+        desc: "Nature of roots and nature of coefficients of polynomial equations > Irrational roots"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/492ba2c0-76b5-11f0-98a3-53e07266e4b7.mp4"
+    - custom:
+        title: "Application of polynomial equations in geometry"
+        desc: "Application of polynomial equations in geometry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ec471c40-bd3e-11ef-b0f8-b59bd167d0a6.mp4"
+    - custom:
+        title: "Rational Root Theorem"
+        desc: "Polynomials with no additional information > Rational root theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ceee520-b5fe-11ef-ac07-7315af41c578.mp4"
+    - custom:
+        title: "Reciprocal Equations"
+        desc: "Polynomials with no additional information > Reciprocal equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5575b9fa-8b88-44fe-bf3c-016f00199227.mp4"
+    - custom:
+        title: "Non-polynomial Equations"
+        desc: "Polynomials with no additional information > Non-polynomial equations"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e4340871-06ae-4605-8a31-9f2a334c8db4.mp4"
+    - custom:
+        title: "MC20_Descarte's rule"
+        desc: "Descarte's rule > State of descarte's rule > Statement of descarte's rule"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7bc6b771-b291-4a2b-a002-06f1586cb065.mp4"
+    - youtube: YICe--DHI5U
+    - youtube: Iaq7z7reznM
+    - youtube: Y9fwl_qocJc
+    - youtube: _HFTRQRpzFM
+  links:
+    - "[Descartes' Rule of Signs Interactive - GeoGebra](https://www.geogebra.org/m/kps4mqwp)"
+    - "[Complex Roots of a Quadratic Polynomial - GeoGebra](https://www.geogebra.org/m/ch2rngbu)"
+    - "[Complex Roots of a Cubic Polynomial - GeoGebra](https://www.geogebra.org/m/tpcrxrr5)"
+    - "[Interactive Polynomial & Root Graphing Calculator - Desmos](https://www.desmos.com/calculator)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Section 3.6: Zeros of Polynomial Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions"
+    - b2:
+        title: "Algebra and Trigonometry 2e — Section 5.5: Zeros of Polynomial Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions"
 ---
 
 # Chapter 3: Theory of Equations
