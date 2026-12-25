@@ -150,14 +150,14 @@ references:
 
 # Chapter 1: Applications of Matrices and Determinants
 
-![QR Code GWEX7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code GWEX7](fig_1.1.png)
 
 > *“The greatest mathematicians, as Archimedes, Newton, and Gauss, always united theory and applications in equal measure.”*\
 > **-Felix Klein**
 
 ## 1.1 Introduction
 
-![Carl Friedrich Gauss (1777-1855) German mathematician and physicist](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)\
+![Carl Friedrich Gauss (1777-1855) German mathematician and physicist](fig_1.1.png)\
 **Carl Friedrich Gauss (1777-1855)**\
 German mathematician and physicist
 
@@ -585,7 +585,7 @@ $$
 
 There is a special type of non-singular matrices which are widely used in applications of matrices to geometry. For simplicity, we consider two-dimensional analytical geometry.
 
-![Fig. 1.1: Rotation of coordinate axes through an angle theta](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)\
+![Fig. 1.1: Rotation of coordinate axes through an angle theta](fig_1.1.png)\
 **Fig.1.1**
 
 Let $O$ be the origin, and $x'Ox$ and $y'Oy$ be the $x$-axis and $y$-axis. Let $P$ be a point in the plane whose coordinates are $(x, y)$ with respect to the coordinate system. Suppose that we rotate the $x$-axis and $y$-axis about the origin, through an angle $\theta$ as shown in the figure. Let $X'OX$ and $Y'OY$ be the new $X$-axis and new $Y$-axis. Let $(X, Y)$ be the new set of coordinates of $P$ with respect to the new coordinate system. Referring to Fig.1.1, we get
@@ -658,7 +658,7 @@ So, we get $A = \frac{1}{7}\begin{bmatrix} 6 & -3 & 2 \\ -3 & -2 & 6 \\ 2 & 6 & 
 
 ### 1.2.5 Application of matrices to Cryptography
 
-![Cryptography illustration](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![Cryptography illustration](fig_1.1.png)
 
 One of the important applications of inverse of a non-singular square matrix is in cryptography. Cryptography is an art of communication between two people by keeping the information not known to others. It is based upon two factors, namely encryption and decryption. **Encryption** means the process of transformation of an information (plain form) into an unreadable form (coded form). On the other hand, **Decryption** means the transformation of the coded message back into original form. Encryption and decryption require a secret technique which is known only to the sender and the receiver.
 
@@ -673,7 +673,7 @@ $$
 A = \begin{bmatrix} 1 & -1 & 1 \\ 2 & -1 & 0 \\ 1 & 0 & 0 \end{bmatrix}.
 $$
 
-![QR Code R5BZX](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code R5BZX](fig_1.1.png)
 
 Let the message to be sent by the sender be **“WELCOME”**.\
 Since the key is taken as the operation of post-multiplication by a square matrix of order 3, the message is cut into pieces **(WEL), (COM), (E)**, each of length 3, and converted into a sequence of row matrices of numbers:
@@ -1195,7 +1195,7 @@ $$
 \begin{aligned} 2x - y &= 5, \quad \dots (1) \\ x + 3y &= 6. \quad \dots (2) \end{aligned}
 $$
 
-![Fig. 1.2: Intersecting lines 2x - y = 5 and x + 3y = 6 at (3, 1)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)\
+![Fig. 1.2: Intersecting lines 2x - y = 5 and x + 3y = 6 at (3, 1)](fig_1.1.png)\
 **Fig.1.2**
 
 These two equations represent a pair of straight lines in two dimensional analytical geometry (see the Fig. 1.2). Using (1), we get
@@ -1219,7 +1219,7 @@ $$
 \begin{aligned} 3x + 2y &= 5, \quad \dots (1) \\ 6x + 4y &= 10 \quad \dots (2) \end{aligned}
 $$
 
-![Fig. 1.3: Coincident lines 3x + 2y = 5 and 6x + 4y = 10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)\
+![Fig. 1.3: Coincident lines 3x + 2y = 5 and 6x + 4y = 10](fig_1.1.png)\
 **Fig.1.3**
 
 Using equation (1), we get
@@ -1241,7 +1241,7 @@ $$
 \begin{aligned} 4x + y &= 6, \quad \dots (1) \\ 8x + 2y &= 18. \quad \dots (2) \end{aligned}
 $$
 
-![Fig. 1.4: Parallel lines 4x + y = 6 and 8x + 2y = 18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)\
+![Fig. 1.4: Parallel lines 4x + y = 6 and 8x + 2y = 18](fig_1.1.png)\
 **Fig.1.4**
 
 Using equation (1), we get
@@ -1429,7 +1429,7 @@ So, the solution is $(x_1 = 2, x_2 = -1, x_3 = 4)$. $\blacksquare$
 
 **Example 1.26**
 
-![Cricket match batsman hitting the ball](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![Cricket match batsman hitting the ball](fig_1.1.png)
 
 In a T20 match, a team needed just 6 runs to win with 1 ball left to go in the last over. The last ball was bowled and the batsman at the crease hit it high up. The ball traversed along a path in a vertical plane and the equation of the path is $y = ax^2 + bx + c$ with respect to a $xy$-coordinate system in the vertical plane and the ball traversed through the points $(10, 8), (20, 16), (40, 22)$, can you conclude that the team won the match?
 
@@ -1438,7 +1438,7 @@ Justify your answer. (All distances are measured in metres and the meeting point
 **Solution**\
 The path $y = ax^2 + bx + c$ passes through the points $(10, 8), (20, 16), (40, 22)$. So, we get the system of equations $100a + 10b + c = 8, \; 400a + 20b + c = 16, \; 1600a + 40b + c = 22$. To apply Cramer’s rule, we find
 
-![QR Code 5ZXM2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code 5ZXM2](fig_1.1.png)
 
 $$
 \begin{aligned}
@@ -1515,7 +1515,7 @@ So, the solution is $(x = 4, y = -1, z = 2)$. $\blacksquare$
 
 **Example 1.28**
 
-![Rocket launch with spectators](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![Rocket launch with spectators](fig_1.1.png)
 
 The upward speed $v(t)$ of a rocket at time $t$ is approximated by $v(t) = at^2 + bt + c, \; 0 \le t \le 100$ where $a, b,$ and $c$ are constants. It has been found that the speed at times $t = 3, t = 6$, and $t = 9$ seconds are respectively, $64, 133$, and $208$ miles per second respectively. Find the speed at time $t = 15$ seconds. (Use Gaussian elimination method.)
 
@@ -1554,7 +1554,7 @@ So, we get $v(t) = \frac{1}{3}t^2 + 20t + 1$. Hence, $v(15) = \frac{1}{3}(225) +
 
 ## EXERCISE 1.5
 
-![QR Code NJUKY](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code NJUKY](fig_1.1.png)
 
 1. Solve the following systems of linear equations by Gaussian elimination method:\
    (i) $2x - 2y + 3z = 2, \quad x + 2y - z = 3, \quad 3x - y + 2z = 1$\
@@ -1965,7 +1965,7 @@ $$
 
 Equations (2), (3), and (4) constitute a homogeneous system of linear equations in four unknowns.
 
-![QR Code R6J8S](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code R6J8S](fig_1.1.png)
 
 The augmented matrix is $[A \mid B] = \left[\begin{array}{cccc|c} 5 & 0 & -1 & 0 & 0 \\ 4 & 0 & 0 & -1 & 0 \\ 0 & 2 & -2 & -1 & 0 \end{array}\right]$.
 
@@ -2028,7 +2028,7 @@ That is, $\frac{p}{p-a} + \frac{q-(q-b)}{q-b} + \frac{r-(r-c)}{r-c} = 0 \quad \R
 
 ## EXERCISE 1.8
 
-![QR Code G7MSC](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code G7MSC](fig_1.1.png)
 
 **Choose the Correct or the most suitable answer from the given four alternatives:**
 
@@ -2148,6 +2148,6 @@ That is, $\frac{p}{p-a} + \frac{q-(q-b)}{q-b} + \frac{r-(r-c)}{r-c} = 0 \quad \R
 
 **https://ggbm.at/vchq92pg or Scan the QR Code**
 
-![QR Code S62YB](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSYxBsc54atxdobSgktD7kbuY10a5GrGXKiYmcGUCUWg&s=10)
+![QR Code S62YB](fig_1.1.png)
 
 Open the Browser, type the URL Link given below (or) Scan the QR code. GeoGebra work book named "12th Standard Mathematics" will open. In the left side of the work book there are many chapters related to your text book. Click on the chapter named "Applications of Matrices and Determinants". You can see several work sheets related to the chapter. Select the work sheet "Application Matrices–Problem"
