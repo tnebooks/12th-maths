@@ -3,7 +3,123 @@ title: 'Applications of Differential Calculus'
 categories:
     - applications-of-differential-calculus
 weight: 7
-summary: "This chapter explores the practical applications of derivatives in analyzing functions, including finding the slope of tangents and normals, determining intervals of increase and decrease, and identifying maxima and minima of functions. It covers the use of the first and second derivative tests for finding extrema, along with concavity, points of inflection, and curve sketching techniques. The chapter also discusses applications in solving real-world optimization problems, including finding maximum area, minimum cost, and other physical and geometric quantities, as well as Rolle's theorem and the mean value theorem."
+tags:
+    - mid-term-2
+summary: "Explores geometric and physical interpretations of derivatives as slope and rate of change, related rates, equations of tangents and normals, and angles between curves. Covers Rolle's theorem, Lagrange's Mean Value Theorem, Taylor and Maclaurin series expansions, indeterminate forms and L'Hôpital's rule, monotonicity, local and absolute extrema, concavity, inflection points, optimization, asymptotes, and curve sketching."
+references:
+  videos:
+    - custom:
+        title: "Introduction of Differential calculus"
+        desc: "Introduction > Introduction of Differential calculus"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/faf431e0-3252-11f0-a03b-39ca1cfafb80.mp4"
+    - custom:
+        title: "Derivative as Slope"
+        desc: "Meaning of Derivatives > Derivative as slope"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5bc04e5b6dc84df092e30df458914709.mp4"
+    - custom:
+        title: "Derivative as rate of change"
+        desc: "Meaning of Derivatives > Derivative as rate of change"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b61d9eb91b34c69a6e78858e4e51321.mp4"
+    - custom:
+        title: "Related Rates"
+        desc: "Meaning of Derivatives > Related rates"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/22f5951c3b8b4a8e98dc8bb00a90322c.mp4"
+    - custom:
+        title: "Equation of Tangent and Normal"
+        desc: "Meaning of Derivatives > Equations of Tangent and Normal"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/48950b30-fa48-11ed-bc5a-1b6ba5f9e3aa.mp4"
+    - custom:
+        title: "Equations of Tangent and Normal"
+        desc: "Meaning of Derivatives > Equations of Tangent and Normal"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b704480-4139-11f0-950f-9b49cc4c129a.mp4"
+    - custom:
+        title: "Angle between two curves"
+        desc: "Meaning of Derivatives > Angle between two curves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36647060-5016-11f0-a6ae-b7246bd5f654.mp4"
+    - custom:
+        title: "Lagrange's Mean value Theorem"
+        desc: "Mean Value Theorem > Lagrange’s Mean Value Theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/980c51a0-8a59-11ed-a483-431777a852b2.mp4"
+    - custom:
+        title: "Lagrange’s Mean Value Theorem - II"
+        desc: "Mean Value Theorem > Lagrange’s Mean Value Theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7de91220-71f8-11f0-8fb6-af19e7b3458d.mp4"
+    - custom:
+        title: "Applications of Lagrange’s Mean Value Theorem"
+        desc: "Mean Value Theorem > Applications"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1b0ccc10-8d7c-11f0-b402-7984e5763383.mp4"
+    - custom:
+        title: "Series Expansions I"
+        desc: "Series Expansions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21a51804-6869-400d-b26d-e054021ae642.mp4"
+    - custom:
+        title: "The l’Hôpital’s Rule"
+        desc: "Indeterminate Forms > The l’Hôpital’s Rule"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c974380-a923-11ed-a8cb-2dd6bb9c657e.mp4"
+    - custom:
+        title: "Monotonicity of Functions"
+        desc: "Applications of First Derivative > Monotonicity of functions"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c007f6e0-7470-11ed-aa2e-65788a18a689.mp4"
+    - custom:
+        title: "Extrema using first derivative test"
+        desc: "Applications of First Derivative > Extrema using First Derivative Test"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3ea68a60-b0ac-11ef-8ad1-6bf042e73c49.mp4"
+    - custom:
+        title: "Concavity, Convexity and Points of Inflection"
+        desc: "Applications of Second Derivative > Concavity, Convexity, and Points of Inflection"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4b002690-f97e-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "Applications in Optimization"
+        desc: "Applications in Optimization"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14baf490-fc60-11ed-a99e-912e1eb6572b.mp4"
+    - custom:
+        title: "Symmetry"
+        desc: "Symmetry and Asymptotes > Symmetry"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/00292250-6d37-11f0-b9ff-2f2612498f76.mp4"
+    - custom:
+        title: "Sketching of curves"
+        desc: "Sketching of Curves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f5b1c0d0-58a5-11ef-92e2-83808092574e.mp4"
+    - custom:
+        title: "Sketching of curves (Asymptotes)"
+        desc: "Sketching of Curves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7eb14c0-70d0-11ef-ad11-1f250e85fe01.mp4"
+    - custom:
+        title: "Sketching of curves (Intercepts)"
+        desc: "Sketching of Curves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fd356ff0-8235-11ef-843f-b5052eff1a09.mp4"
+    - custom:
+        title: "Sketching of curves (Concavity)"
+        desc: "Sketching of Curves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/110d82d0-a674-11ef-9529-012158cd3f97.mp4"
+    - custom:
+        title: "Sketching of Curves: Points of inflection"
+        desc: "Sketching of Curves"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/77284b30-ae54-11ef-8162-a9518727563c.mp4"
+    - youtube: kfF40MiS7zA
+    - youtube: I9mVUo-bhM8
+    - youtube: JTVNUdL7sWs
+    - youtube: lx8RcYcYVuU
+  links:
+    - "[Calculus Grapher Interactive Simulation - PhET](https://phet.colorado.edu/en/simulations/calculus-grapher)"
+    - "[Rolle's Theorem Interactive Visualizer - GeoGebra](https://www.geogebra.org/m/xqwhrfkh)"
+    - "[Lagrange's Mean Value Theorem Explorer - GeoGebra](https://www.geogebra.org/m/q94rafsm)"
+    - "[Creating the Derivative Interactive - MIT Mathlets](https://mathlets.org/mathlets/creating-the-derivative/)"
+    - "[Graph Features & Curve Sketching Explorer - MIT Mathlets](https://mathlets.org/mathlets/graph-features/)"
+  books:
+    - b1:
+        title: "Calculus Volume 1 — Chapter 4: Applications of Derivatives"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-1/pages/4-introduction"
+    - b2:
+        title: "Active Calculus (Single Variable)"
+        authors:
+          - "Matt Boelkins"
+        publisher: "Grand Valley State University"
+        url: "https://activecalculus.org/single/"
 ---
 
 # Chapter 7: Applications of Differential Calculus

@@ -3,7 +3,145 @@ title: 'அணிகள் மற்றும் அணிக்கோவைக�
 categories:
     - applications-of-matrices-and-determinants
 weight: 1
-summary: "இந்த அலகு அணிகள் மற்றும் அணிக்கோவைகளின் கருத்துகளை நடைமுறைச் சிக்கல்களைத் தீர்ப்பதற்கு விரிவுபடுத்துகிறது, அணி நேர்மாறு முறை, கிரேமரின் விதி, மற்றும் காசியன் நீக்கல் முறை போன்றவற்றைப் பயன்படுத்தி நேரியல் சமன்பாடுகளின் தொகுதிகளைத் தீர்ப்பதில் கவனம் செலுத்துகிறது. இது நேரியல் தொகுதிகளின் இசைவு மற்றும் இசைவின்மை, ஒரு அணியின் தரம், மற்றும் அணிக்கோவைகளைப் பயன்படுத்தி முக்கோணங்களின் பரப்பு மற்றும் புள்ளிகளின் ஒருபாதைத்தன்மை கண்டறிதல் போன்ற பயன்பாடுகளை உள்ளடக்குகிறது. மேலும், பொருளாதாரம், பொறியியல் மற்றும் குறியீட்டு முறையியல் ஆகியவற்றில் நடைமுறைச் சிக்கல்களைத் தீர்ப்பதில் அணிகளின் பயன்பாடு, மற்றும் மேம்பட்ட தலைப்புகளில் பான்மைச் சமன்பாடுகள் மற்றும் ஐகன் மதிப்புகளின் பயன்பாடு பற்றியும் இந்த அலகு விவாதிக்கிறது."
+tags:
+    - mid-term-1
+    - quarterly
+summary: "பூச்சியமற்ற கோவை சதுர அணிகளின் நேர்மாறு, சேர்ப்பு அணி மற்றும் அதன் பண்புகள், வடிவக்கணிதம் மற்றும் சங்கேத மொழியியலில் அணிகளின் பயன்பாடுகள் ஆகியவற்றை இந்த அலகு விளக்குகிறது. மேலும், தொடக்கநிலை நிரை மற்றும் நிரல் உருமாற்றங்கள், நிரை-ஏறுபடி வடிவம், அணியின் தரம், காஸ்-ஜோர்டன் முறை, அணி நேர்மாறு முறை, கிராமரின் விதி, காஸ்ஸியன் நீக்கல் முறை மற்றும் தரம் மூலம் நேரியச் சமன்பாட்டுத் தொகுப்புகளின் ஒருங்கமைவுத் தன்மை (ரூச்சி-கபெல்லி தேற்றம்) ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 1"
+        desc: "அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5d718950-24bf-11ef-b2b7-8b0d22706ed5.mp4"
+    - custom:
+        title: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் சேர்ப்பு அணி > சதுர அணியின் சேர்ப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/12cce700-f97d-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 2"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் சேர்ப்பு அணி > சதுர அணியின் சேர்ப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9321f420-1da5-11ef-9c97-cd45dc24dae4.mp4"
+    - custom:
+        title: "ஒரு சதுர அணியின் சேர்ப்பு அணி I"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் சேர்ப்பு அணி > சதுர அணியின் சேர்ப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ccd011d7-6f4b-4817-ab63-bd22bc236b91.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 3"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் சேர்ப்பு அணி > தேற்றம்-1.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/42fe2030-26ed-11ef-b4b6-3dbc8978c86a.mp4"
+    - custom:
+        title: "ஒரு சதுர அணியின் சேர்ப்பு அணி II"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் சேர்ப்பு அணி > தேற்றம்-1.1"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cdff2c91-b431-42bd-b845-ee4159399d98.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 4"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் நேர்மாறு அணி > சதுர அணியின் நேர்மாறு அணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d5dfccc0-0c47-11ef-a9de-11e9ceb91a33.mp4"
+    - custom:
+        title: "ஒரு சதுர அணியின் நேர்மாறு அணி I"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > ஒரு சதுர அணியின் நேர்மாறு அணி > தேற்றம்-1.3"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/47156c45-4fae-440e-85c2-5965471e73ac.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 5"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > நேர்மாறு அணிகளின் பண்புகள் > தேற்றம்-1.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4cbd2ea0-0c48-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "நேர்மாறு அணிகளின் பண்புகள் I"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > நேர்மாறு அணிகளின் பண்புகள் > தேற்றம்-1.4"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/8c8059c5-b30f-4061-a14d-d66ce9ea5dfd.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 6"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > நேர்மாறு அணிகளின் பண்புகள் > இடது நீக்கல் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7839c40-0c48-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "நீக்கல் விதிகள்"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > நேர்மாறு அணிகளின் பண்புகள் > வலது நீக்கல் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/77c7ac64-e34a-449a-9681-e1e887e6efad.mp4"
+    - custom:
+        title: "நேர்மாறு அணிகளின் பண்புகள்"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > நேர்மாறு அணிகளின் பண்புகள் > தேற்றம்-1.10"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/cbf73f00-f97d-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 7"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > வடிவக் கணிதத்தில் அணிகளின் பயன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ca30c30-0c49-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "வடிவக் கணிதத்தில் அணிகளின் பயன்பாடுகள்"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > வடிவக் கணிதத்தில் அணிகளின் பயன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/27f0d770-b7ba-11ef-ba14-87f2a73df089.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 8"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > வடிவக் கணிதத்தில் அணிகளின் பயன்பாடுகள் > செங்குத்து அணி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/54489c60-0c4b-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "சங்கேத மொழியியலில் அணிகளின் பயன்பாடுகள்"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > சங்கேத மொழியியலில் அணிகளின் பயன்பாடுகள் > சங்கேத மொழியாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1cd7b930-05f9-11ef-8f49-15e4de544abe.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 9"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > சங்கேத மொழியியலில் அணிகளின் பயன்பாடுகள் > சங்கேத மொழியாக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/db79fc60-0c4b-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் பகுதி 10"
+        desc: "பூச்சியமற்ற கோவை அணியின் நேர்மாறு > சங்கேத மொழியியலில் அணிகளின் பயன்பாடுகள் > சங்கேத மொழிமாற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2132b0c0-0c4d-11ef-910d-a3628af0da89.mp4"
+    - custom:
+        title: "ஓர் அணியின் மீதான தொடக்கநிலை உருமாற்றங்கள்"
+        desc: "ஓர் அணியின் மீதான தொடக்கநிலை உருமாற்றங்கள் > நிரை ஏறுபடி வடிவம் > நிரை ஏறுபடி வடிவம் (ம) ஒரு அணியை ஏறுபடிவ அணியாக சுருக்கும் முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a5b98230-c7f0-11ed-b625-5509d2b9239d.mp4"
+    - custom:
+        title: "ஓர் அணியின் தரம்"
+        desc: "ஓர் அணியின் மீதான தொடக்கநிலை உருமாற்றங்கள் > ஓர் அணியின் தரம் > பூச்சிய நிரைகள் (ம) அபூச்சிய நிரைகள், பூச்சிய அணியின் தரம், ஓர் அணியின் தரம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2ae3364c-e41c-4a57-ba4f-0c2dc2d80b0a.mp4"
+    - custom:
+        title: "காஸ் - ஜோர்டன் முறை"
+        desc: "ஓர் அணியின் மீதான தொடக்கநிலை உருமாற்றங்கள் > காஸ் - ஜோர்டன் முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/abda32b2-df5d-4979-9a65-faf4c3243b1d.mp4"
+    - custom:
+        title: "நேரியச் சமன்பாட்டுத் தொகுப்பின் அணி வடிவம்"
+        desc: "அணிகளின் பயன்பாடுகள் : நேரியச் சமன்பாடுகளின் தொகுப்பிற்கான தீர்வு காணுதல் > நேரியச் சமன்பாட்டுத் தொகுப்பின் அணி வடிவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/221e4550-acd7-11ef-be27-abf14b2aac8e.mp4"
+    - custom:
+        title: "நெரியச் சமன்பாட்டுத் தொகுப்பின் தீர்வுகள்"
+        desc: "அணிகளின் பயன்பாடுகள் : நேரியச் சமன்பாடுகளின் தொகுப்பிற்கான தீர்வு காணுதல் > நேரியச் சமன்பாட்டுத் தொகுப்பின் தீர்வுகள் > ஒரே ஒரு தீர்வு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2edd41e0-61f8-11ee-a055-a177d4fb7df5.mp4"
+    - custom:
+        title: "கிராமரின் விதி"
+        desc: "அணிகளின் பயன்பாடுகள் : நேரியச் சமன்பாடுகளின் தொகுப்பிற்கான தீர்வு காணுதல் > கிராமரின் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/03e665d7-45f0-431c-aede-ec663c02377c.mp4"
+    - custom:
+        title: "காஸ்ஸியன் நீக்கல் முறை"
+        desc: "அணிகளின் பயன்பாடுகள் : நேரியச் சமன்பாடுகளின் தொகுப்பிற்கான தீர்வு காணுதல் > காஸ்ஸியன் நீக்கல் முறை > பின்னோக்கி பிரதியிடல் முறை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f8298b80-3db2-11ef-859b-4d2d3d93a1f2.mp4"
+    - custom:
+        title: "நேரியச் சமன்பாடுகளின் தொகுப்பிற்குரிய ஒருங்கமைவுத் தன்மையை தரம் மூலம் காணல்"
+        desc: "அணிகளின் பயன்பாடுகள் : நேரியச் சமன்பாடுகளின் தொகுப்பிற்குரிய ஒருங்கமைவுத் தன்மையை தரம் மூலம் காணல் > அசமப்படித்தான நேரியச் சமன்பாடுகள் > ரூச்சி -கபெல்லி தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/69236b00-53f0-11ef-9d71-278ae97dfe81.mp4"
+    - youtube: Ip3X9LOh2dk
+    - youtube: uQhTuRlWMxw
+    - youtube: eDb6iugi6Uk
+    - youtube: Ot87qLTODdQ
+  links:
+    - "[அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் ஊடாடும் உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/bsup3ahb)"
+    - "[காஸ்ஸியன் நீக்கல் முறை ஊடாடும் உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/xu2ddbyx)"
+    - "[அணி-வெக்டர் உருமாற்றக் காட்சிப்படுத்தி - MIT Mathlets](https://mathlets.org/mathlets/matrix-vector/)"
+    - "[ஊடாடும் அணி கணிப்பான் - Desmos](https://www.desmos.com/matrix)"
+    - "[காஸ்ஸியன் நீக்கல் ஊடாடும் பாடம் - Immersive Linear Algebra](https://immersivemath.com/ila/ch05_gausselim/ch05.html)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Chapter 9: Systems of Equations and Inequalities (Matrices & Determinants)"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/9-5-matrices-and-matrix-operations"
+    - b2:
+        title: "Linear Algebra"
+        authors:
+          - "Jim Hefferon"
+        publisher: "Orthogonal Publishing"
+        edition: "4th Edition"
+        url: "https://hefferon.net/linearalgebra/"
 ---
 
 ## 1.1 அறிமுகம் (Introduction)

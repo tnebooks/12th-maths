@@ -3,7 +3,116 @@ title: "Complex Numbers"
 categories:
 - complex-numbers
 weight: 2
-summary: "This chapter introduces complex numbers as numbers of the form a + ib, where i is the imaginary unit (√−1), extending the real number system to solve equations that have no real solutions. It covers the algebraic operations on complex numbers, including addition, subtraction, multiplication, division, and the concept of conjugates and modulus, along with the geometric representation of complex numbers in the Argand plane. The chapter also discusses the polar and exponential forms of complex numbers, De Moivre's theorem, and its applications in finding powers and roots of complex numbers, as well as solving polynomial equations."
+tags:
+    - mid-term-1
+    - quarterly
+summary: "Introduces complex numbers in rectangular form, powers of the imaginary unit i, and their geometric representation on the Argand plane. Covers algebraic operations, complex conjugates, modulus and its properties, square roots of complex numbers, geometry and loci in the complex plane, polar and Euler forms, De Moivre's theorem, and finding nth roots of complex numbers and unity."
+references:
+  videos:
+    - custom:
+        title: "Introduction to complex numbers and Powers of imaginary root i"
+        desc: "Introduction to complex numbers > Introduction on to complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9caf87d0-c4d9-11ed-9f44-f3fa2da94a6a.mp4"
+    - custom:
+        title: "Complex Numbers Part 1"
+        desc: "Introduction to complex numbers > Introduction on to complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/942556d0-2239-11ef-aca2-af4f3935ebab.mp4"
+    - custom:
+        title: "Rectangular Form and Algebraic Operations on Complex Numbers"
+        desc: "Complex numbers > Rectangular form"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ec61e60-755b-11ee-951d-7f39949e64a3.mp4"
+    - custom:
+        title: "Operations on complex numbers I"
+        desc: "Complex numbers > Algebraic operations on complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb96fdf0-612e-4219-9709-8a37c21f197d.mp4"
+    - custom:
+        title: "Basic algebraic properties of complex numbers"
+        desc: "Basic algebraic properties of complex number > Properties of complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b6c5b6d9-305d-4e5a-90ce-5fecc39f04a7.mp4"
+    - custom:
+        title: "Properties of addition of complex numbers"
+        desc: "Basic algebraic properties of complex number > Properties of complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a75a45e2-ef83-4d21-b7e4-bef1f5b6538f.mp4"
+    - custom:
+        title: "Properties of multiplication of complex numbers"
+        desc: "Basic algebraic properties of complex number > Properties of complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99340f59-fe7c-4f2e-b29b-eda6365d356c.mp4"
+    - custom:
+        title: "Conjugate of a Complex Number"
+        desc: "Conjugate of a complex number > Geometrical representation of conjugate of a complex number"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4932d460-ff83-11ed-803a-c7e67a16d39c.mp4"
+    - custom:
+        title: "Conjugate of a complex number"
+        desc: "Conjugate of a complex number > Geometrical representation of conjugate of a complex number"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b4b1827-423b-42ec-9c88-8d4a1a2a9c44.mp4"
+    - custom:
+        title: "Modulus and Square Root of A Complex Number"
+        desc: "Modulus of a complex number > Properties of modulus of a complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/16ee3e00-0d24-11ee-9f5c-71c255fde5e8.mp4"
+    - custom:
+        title: "Complex Numbers Part 3"
+        desc: "Modulus of a complex number > Properties of modulus of a complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/90297610-2955-11ef-8dd2-016fadf8194d.mp4"
+    - custom:
+        title: "Complex Numbers Part 4"
+        desc: "Modulus of a complex number > Square root of a complex number"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e8d46f90-2955-11ef-8dd2-016fadf8194d.mp4"
+    - custom:
+        title: "Geometry of Complex Numbers"
+        desc: "Geometry and locus of complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e070b4a-49c2-44b8-9cef-81324bfc6f12.mp4"
+    - custom:
+        title: "Locus of Complex Numbers"
+        desc: "Geometry and locus of complex numbers"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dc959b56-7e09-43aa-9702-56a8ef9a5b1a.mp4"
+    - custom:
+        title: "Polar and Euler Form of A Complex Number"
+        desc: "Polar and Euler form of complex number > Polar form of complex number"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e6d0dfd0-1bf5-11ee-a700-594f0ce45500.mp4"
+    - custom:
+        title: "De Moivre's Theorem and its Applications"
+        desc: "Demoivre's theorem and its applications > Demoivre's theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/420eb930-1bf6-11ee-a700-594f0ce45500.mp4"
+    - custom:
+        title: "Visualization of nth roots of unity"
+        desc: "Demoivre's theorem and its applications > Finding n th roots of unity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ed29dc30-1dbe-11ef-81b4-6bfa0b2f6339.mp4"
+    - custom:
+        title: "nth roots of unity"
+        desc: "Demoivre's theorem and its applications > Finding n th roots of unity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6d71180-1dc0-11ef-a687-b569fecb89f0.mp4"
+    - custom:
+        title: "Properties of nth roots of unity"
+        desc: "Demoivre's theorem and its applications > Finding n th roots of unity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/806e11a0-26e8-11ef-a2a3-a9fe734feb22.mp4"
+    - custom:
+        title: "Geometrical meaning of the nth root of complex numbers"
+        desc: "Demoivre's theorem and its applications > Finding n th roots of unity"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c13f8a5e-08cc-47bd-9d98-57440f365029.mp4"
+    - youtube: 5PcpBw5Hbwo
+    - youtube: YZRzt_AsuVs
+    - youtube: J6TnZxUUzqU
+    - youtube: Tx1cWbP1W2Q
+  links:
+    - "[Argand Diagram Interactive Explorer - GeoGebra](https://www.geogebra.org/m/jdmvyjq7)"
+    - "[nth Roots of Unity Visualization - GeoGebra](https://www.geogebra.org/m/hqkapayu)"
+    - "[Complex Arithmetic Interactive Applet - MIT Mathlets](https://mathlets.org/mathlets/complex-arithmetic/)"
+    - "[Complex Roots Visualizer - MIT Mathlets](https://mathlets.org/mathlets/complex-roots/)"
+    - "[Complex Exponential Visualizer - MIT Mathlets](https://mathlets.org/mathlets/complex-exponential/)"
+  books:
+    - b1:
+        title: "Algebra and Trigonometry 2e — Section 10.5: Polar Form of Complex Numbers"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-5-polar-form-of-complex-numbers"
+    - b2:
+        title: "A First Course in Linear Algebra — Chapter 6: Complex Numbers"
+        authors:
+          - "Ken Kuttler"
+        publisher: "LibreTexts"
+        url: "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)"
 ---
 
 # Chapter 2: Complex Numbers

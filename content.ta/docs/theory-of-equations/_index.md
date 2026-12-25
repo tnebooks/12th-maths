@@ -3,7 +3,79 @@ title: 'சமன்்பபாட்டியல'
 categories:
     - theory-of-equations
 weight: 3
-summary: "இந்த அலகு பல்லுறுப்புக் கோவைச் சமன்பாடுகள், அவற்றின் மூலங்கள், மற்றும் மூலங்களுக்கும் கெழுக்களுக்கும் இடையிலான தொடர்புகள் பற்றிய ஆய்வைக் கையாள்கிறது, உயர் படிச் சமன்பாடுகளின் விரிவான புரிதலை வழங்குகிறது. இது இயற்கணிதத்தின் அடிப்படைத் தேற்றம், மூலங்களின் தன்மை, செயற்கை வகுத்தல், மற்றும் சமன்பாடுகளின் உருமாற்றம், அத்துடன் மீதித் தேற்றம், காரணித் தேற்றம், மற்றும் இருபடி மற்றும் முப்படிச் சமன்பாடுகளின் பாகுபாடு போன்ற தேற்றங்களை உள்ளடக்குகிறது. மேலும், கொடுக்கப்பட்ட மூலங்களைக் கொண்ட சமன்பாடுகளை உருவாக்குதல், எதிரொலிச் சமன்பாடுகள், மற்றும் பல்லுறுப்புக் கோவை மாதிரிகள் சம்பந்தப்பட்ட நடைமுறைச் சிக்கல்களைத் தீர்ப்பதில் உள்ள பயன்பாடுகள் பற்றியும் இந்த அலகு விவாதிக்கிறது."
+tags:
+    - quarterly
+summary: "பல்லுறுப்புக் கோவைச் சமன்பாடுகள், இயற்கணிதத்தின் அடிப்படைத் தேற்றம், வியட்டாவின் சூத்திரங்கள் மற்றும் கொடுக்கப்பட்ட மூலங்களிலிருந்து சமன்பாடுகளை உருவாக்குதல் ஆகியவற்றை இந்த அலகு கையாள்கிறது. மேலும், கற்பனை, விகிதமுறா மற்றும் விகிதமுறு மூலங்களின் தன்மை, வடிவியலில் பயன்பாடுகள், விகிதமுறு மூலத் தேற்றம், தலைகீழ் சமன்பாடுகள், பல்லுறுப்புக்கோவையற்ற சமன்பாடுகள் மற்றும் டெஸ்கார்ட்டே குறிகளின் விதி ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "இருபடிச் சமன்பாடுகள்"
+        desc: "பல்லுறுப்புக் கோவை சமன்பாடுகளின் அடிப்படைக் கூறுகள் > இருபடிச் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/caf20e60-392c-11ef-877f-f10c18481046.mp4"
+    - custom:
+        title: "வியட்டாவின் சூத்திரங்கள் மற்றும் பல்லுறுப்புக் கோவைச் சமன்பாடுகளை உருவாக்குதல்"
+        desc: "வியட்டாவின் சூத்திரங்கள் மற்றும் பல்லுறுப்புக் கோவைகளை உருவாக்குதல் > இருபடிச் சமன்பாட்டிற்கான வியட்டாவின் சூத்திரங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/83709a90-0d25-11ee-9f5c-71c255fde5e8.mp4"
+    - custom:
+        title: "பல்லுறுப்புக் கோவைச் சமன்பாடுகளின் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள்"
+        desc: "பல்லுறுப்புக்கோவைச் சமன்பாடுகளி்ன் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் > கற்பனை மூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aa4a8af0-204c-11ef-b514-995d3f2c9deb.mp4"
+    - custom:
+        title: "பல்லுறுப்புக் கோவைச் சமன்பாடுகளின் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் – பகுதி1"
+        desc: "பல்லுறுப்புக்கோவைச் சமன்பாடுகளி்ன் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் > கற்பனை மூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d0c41710-76b7-11f0-98a3-53e07266e4b7.mp4"
+    - custom:
+        title: "பல்லுறுப்புக் கோவைச் சமன்பாடுகளின் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் - பகுதி 3"
+        desc: "பல்லுறுப்புக்கோவைச் சமன்பாடுகளி்ன் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் > கற்பனை மூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fe76a960-7794-11f0-be07-b7a993df5d2c.mp4"
+    - custom:
+        title: "பல்லுறுப்புக் கோவைச் சமன்பாடுகளின் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் – பகுதி 2"
+        desc: "பல்லுறுப்புக்கோவைச் சமன்பாடுகளி்ன் கெழுக்களின் பண்புகள் மற்றும் மூலங்களின் பண்புகள் > விகிதமுறா எண் மூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/492ba2c0-76b5-11f0-98a3-53e07266e4b7.mp4"
+    - custom:
+        title: "வடிவியலில் பல்லுறுப்புக்கோவைச் சமன்பாடுகளின் பயன்பாடுகள்"
+        desc: "வடிவியலில் பல்லுறுப்புக்கோவைச் சமன்பாடுகளின் பயன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ec471c40-bd3e-11ef-b0f8-b59bd167d0a6.mp4"
+    - custom:
+        title: "விகிதமுறு மூலத் தேற்றம்"
+        desc: "கூடுதல் விவரம் இல்லாத பல்லுறுப்புக்கோவைச் சமன்பாடுகள் > விகிதமுறு மூலத் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4ceee520-b5fe-11ef-ac07-7315af41c578.mp4"
+    - custom:
+        title: "தலைகீழ் சமன்பாடுகள்"
+        desc: "கூடுதல் விவரம் இல்லாத பல்லுறுப்புக்கோவைச் சமன்பாடுகள் > தலைகீழ் சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5575b9fa-8b88-44fe-bf3c-016f00199227.mp4"
+    - custom:
+        title: "பல்லுறுப்புக்கோவையற்ற சமன்பாடுகள்"
+        desc: "கூடுதல் விவரம் இல்லாத பல்லுறுப்புக்கோவைச் சமன்பாடுகள் > பல்லுறுப்புக்கோவையற்ற சமன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e4340871-06ae-4605-8a31-9f2a334c8db4.mp4"
+    - custom:
+        title: "MC20_டெஸ்கார்ட்டே விதி"
+        desc: "டெஸ்கார்ட்டே விதி > டெஸ்கார்ட்டே விதியின் கூற்று"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7bc6b771-b291-4a2b-a002-06f1586cb065.mp4"
+    - youtube: YICe--DHI5U
+    - youtube: Iaq7z7reznM
+    - youtube: Y9fwl_qocJc
+    - youtube: _HFTRQRpzFM
+  links:
+    - "[டெஸ்கார்ட்டே விதி ஊடாடும் உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/kps4mqwp)"
+    - "[இருபடிச் சமன்பாட்டின் கலப்பு மூலங்கள் - GeoGebra](https://www.geogebra.org/m/ch2rngbu)"
+    - "[முப்படிச் சமன்பாட்டின் கலப்பு மூலங்கள் - GeoGebra](https://www.geogebra.org/m/tpcrxrr5)"
+    - "[ஊடாடும் பல்லுறுப்புக்கோவை வரைபடக் கணிப்பான் - Desmos](https://www.desmos.com/calculator)"
+  books:
+    - b1:
+        title: "Precalculus 2e — Section 3.6: Zeros of Polynomial Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/precalculus-2e/pages/3-6-zeros-of-polynomial-functions"
+    - b2:
+        title: "Algebra and Trigonometry 2e — Section 5.5: Zeros of Polynomial Functions"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-5-zeros-of-polynomial-functions"
 ---
 
 

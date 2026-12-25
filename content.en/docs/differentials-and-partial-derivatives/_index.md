@@ -3,7 +3,68 @@ title: "Differentials and Partial Derivatives"
 categories:
   - differentials-and-partial-derivatives
 weight: 8
-summary: "This chapter extends the concepts of differentiation to functions of several variables, introducing partial derivatives which measure the rate of change of a function with respect to one variable while keeping others constant. It covers the computation of first and higher-order partial derivatives, the chain rule for multivariable functions, and the concept of differentials for approximating changes in functions. The chapter also discusses Euler's theorem on homogeneous functions, the total differential, and applications such as finding tangent planes, linear approximations, and solving problems in thermodynamics and economics."
+tags:
+    - mid-term-2
+summary: "Covers linear approximations, differentials, and error analysis (absolute, relative, and percentage errors) for functions of one variable. Extends calculus to functions of several variables, including limits and continuity of two-variable functions, partial derivatives, mixed partial derivatives, linear approximations and total differentials for multivariable functions, the multivariable chain rule, and Euler's theorem on homogeneous functions."
+references:
+  videos:
+    - custom:
+        title: "Linear Approximation"
+        desc: "Linear Approximation and Differentials > Linear Approximation"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/228d05e0-ca3c-11ee-a924-89f9e5f6c7e4.mp4"
+    - custom:
+        title: "Errors: Absolute error, Relative error & Percentage error"
+        desc: "Linear Approximation and Differentials > Errors: Absolute Error, Relative Error, and Percentage Error"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/74d18a70-bbbc-11ef-9ca9-ff9ef692fe6d.mp4"
+    - custom:
+        title: "Differentials"
+        desc: "Linear Approximation and Differentials > Differentials"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21f64310-d25e-11ee-88bf-2ba7b655c80f.mp4"
+    - custom:
+        title: "Functions of several variables"
+        desc: "Functions of Several Variables > Recall of Limit and Continuity of Functions of One Variable"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c476de80-5e29-11f0-90d6-a9de95fd3e95.mp4"
+    - custom:
+        title: "Continuity of functions of two variables"
+        desc: "Limit and Continuity of Functions of Two Variables > Functions of two variables"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/114ee2e3-00e0-49ed-b8d0-299e1e3b6410.mp4"
+    - custom:
+        title: "Partial derivatives"
+        desc: "Partial Derivatives"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1d407140-b08b-11ef-a066-773dbd9c8333.mp4"
+    - custom:
+        title: "Introduction to partial derivatives"
+        desc: "Partial Derivatives"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2fe31680-19d7-11f0-8afa-190c7e3a592e.mp4"
+    - custom:
+        title: "Homogeneous Functions"
+        desc: "Linear Approximation and Differential of a function of several variables > Homogeneous Functions and Euler’s Theorem"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d7f48c2e-72a2-4869-9511-5ce836e70ef0.mp4"
+    - youtube: C5RI5eLzVfo
+    - youtube: vRw4ovZK1CQ
+    - youtube: AXqhWeUEtQU
+    - youtube: wqtr4Udz8AY
+  links:
+    - "[Errors and Differentials Interactive - GeoGebra](https://www.geogebra.org/m/fna5h6mj)"
+    - "[Partial Differentiation Graphical Representation - GeoGebra](https://www.geogebra.org/m/mt4basdu)"
+    - "[Tangent Approximation Interactive Applet - MIT Mathlets](https://mathlets.org/mathlets/tangent-approximation/)"
+    - "[3D Surface & Partial Derivative Grapher - Desmos](https://www.desmos.com/3d)"
+  books:
+    - b1:
+        title: "Calculus Volume 3 — Chapter 4: Differentiation of Functions of Several Variables"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-3/pages/4-introduction"
+    - b2:
+        title: "CLP-3 Multivariable Calculus"
+        authors:
+          - "Joel Feldman"
+          - "Andrew Rechnitzer"
+          - "Elyse Yeager"
+        publisher: "University of British Columbia"
+        url: "https://www.math.ubc.ca/~CLP/"
 ---
 
 # Chapter 8: Differentials and Partial Derivatives

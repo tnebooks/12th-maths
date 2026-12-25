@@ -3,7 +3,116 @@ title: 'கலப்பு எண்்கள'
 categories:
     - complex-numbers
 weight: 2
-summary: "இந்த அலகு a + ib வடிவிலான எண்களாக கலப்பெண்களை அறிமுகப்படுத்துகிறது, இதில் i என்பது கற்பனை அலகு (√−1) ஆகும், இது மெய்யெண் அமைப்பை விரிவுபடுத்தி மெய்யான தீர்வுகள் இல்லாத சமன்பாடுகளைத் தீர்க்க உதவுகிறது. இது கலப்பெண்களின் இயற்கணிதச் செயல்பாடுகளான கூட்டல், கழித்தல், பெருக்கல், வகுத்தல், மற்றும் இணை மற்றும் மட்டு மதிப்பு பற்றிய கருத்துகளையும், ஆர்கண்ட் தளத்தில் கலப்பெண்களின் வடிவியல் குறியீடு பற்றியும் உள்ளடக்குகிறது. மேலும், கலப்பெண்களின் முனைவு மற்றும் அடுக்குக்குறி வடிவங்கள், டி மாய்வரின் தேற்றம், மற்றும் கலப்பெண்களின் அடுக்குகள் மற்றும் மூலங்களைக் கண்டறிவதில் அதன் பயன்பாடுகள், அத்துடன் பல்லுறுப்புக் கோவைச் சமன்பாடுகளைத் தீர்ப்பது பற்றியும் இந்த அலகு விவாதிக்கிறது."
+tags:
+    - mid-term-1
+    - quarterly
+summary: "கற்பனை அலகு i-இன் அடுக்குகள், கலப்பெண்களின் செவ்வக வடிவம் மற்றும் ஆர்கண்ட் தளத்தில் அவற்றின் வடிவக்கணித விளக்கம் ஆகியவற்றை இந்த அலகு அறிமுகப்படுத்துகிறது. மேலும், கலப்பெண்களின் இயற்கணிதச் செயல்பாடுகள், இணைக் கலப்பெண், மட்டு மதிப்பு மற்றும் அதன் பண்புகள், கலப்பெண்ணின் வர்க்கமூலம், கலப்பெண்களின் வடிவியல் மற்றும் நியமப்பாதை, துருவ மற்றும் ஆய்லர் வடிவங்கள், டி மாய்வரின் தேற்றம் மற்றும் ஒன்றின் n-ஆம் படிமூலங்கள் காணுதல் ஆகியவற்றை உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "கலப்பெண்கள் அறிமுகம் மற்றும் கற்பனை அலகு i -இன் அடுக்குகள்"
+        desc: "கலப்பெண்கள் அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/9caf87d0-c4d9-11ed-9f44-f3fa2da94a6a.mp4"
+    - custom:
+        title: "கலப்பு எண்கள் பகுதி 1"
+        desc: "கலப்பெண்கள் அறிமுகம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/942556d0-2239-11ef-aca2-af4f3935ebab.mp4"
+    - custom:
+        title: "செவ்வக வடிவம் மற்றும் கலப்பெண்களின் மீதான இயற்கணிதச் செயல்பாடுகள்"
+        desc: "கலப்பு எண்கள் > செவ்வக வடிவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5ec61e60-755b-11ee-951d-7f39949e64a3.mp4"
+    - custom:
+        title: "கலப்பெண்கள் மீதான செயல்பாடுகள் I"
+        desc: "கலப்பு எண்கள் > கலப்பெண்களின் மீதான இயற்கணிதச் செயல்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fb96fdf0-612e-4219-9709-8a37c21f197d.mp4"
+    - custom:
+        title: "கலப்பெண்களின் அடிப்படை இயற்கணிதப் பண்புகள்"
+        desc: "கலப்பெண்களின் அடிப்படை இயற்கணிதப் பண்புகள் > கலப்பு எண்களின் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b6c5b6d9-305d-4e5a-90ce-5fecc39f04a7.mp4"
+    - custom:
+        title: "கலப்பெண்களின் கூட்டல் பண்புகள்"
+        desc: "கலப்பெண்களின் அடிப்படை இயற்கணிதப் பண்புகள் > கலப்பு எண்களின் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/a75a45e2-ef83-4d21-b7e4-bef1f5b6538f.mp4"
+    - custom:
+        title: "கலப்பெண்களின் பெருக்கல் பண்புகள்"
+        desc: "கலப்பெண்களின் அடிப்படை இயற்கணிதப் பண்புகள் > கலப்பு எண்களின் பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/99340f59-fe7c-4f2e-b29b-eda6365d356c.mp4"
+    - custom:
+        title: "ஒரு கலப்பெண்ணின் இணைக் கலப்பெண்"
+        desc: "ஒரு கலப்பெண்ணின் இணைக் கலப்பெண் > ஒரு கலப்பெண்ணின் இணை எண்ணின் வடிவ கணித விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4932d460-ff83-11ed-803a-c7e67a16d39c.mp4"
+    - custom:
+        title: "கலப்பெண்ணின் இணைக் கலப்பெண்"
+        desc: "ஒரு கலப்பெண்ணின் இணைக் கலப்பெண் > ஒரு கலப்பெண்ணின் இணை எண்ணின் வடிவ கணித விளக்கம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b4b1827-423b-42ec-9c88-8d4a1a2a9c44.mp4"
+    - custom:
+        title: "ஒரு கலப்பெண்ணின் மட்டு மதிப்பு மற்றும் அதன் வர்க்கமூலம்"
+        desc: "ஒரு கலப்பெண்ணின் மட்டு மதிப்பு > கலப்பெண்ணின் மட்டுக்கான பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/16ee3e00-0d24-11ee-9f5c-71c255fde5e8.mp4"
+    - custom:
+        title: "கலப்பு எண்கள் பகுதி 3"
+        desc: "ஒரு கலப்பெண்ணின் மட்டு மதிப்பு > கலப்பெண்ணின் மட்டுக்கான பண்புகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/90297610-2955-11ef-8dd2-016fadf8194d.mp4"
+    - custom:
+        title: "கலப்பு எண்கள் பகுதி 4"
+        desc: "ஒரு கலப்பெண்ணின் மட்டு மதிப்பு > ஒரு கலப்பெண்ணின் வர்க்கமூலம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e8d46f90-2955-11ef-8dd2-016fadf8194d.mp4"
+    - custom:
+        title: "கலப்பெண்களின் வடிவியல்"
+        desc: "கலப்பெண்களின் வடிவியல் மற்றும் நியமப்பாதை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7e070b4a-49c2-44b8-9cef-81324bfc6f12.mp4"
+    - custom:
+        title: "கலப்பெண்களின் நியமப்பாதை"
+        desc: "கலப்பெண்களின் வடிவியல் மற்றும் நியமப்பாதை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/dc959b56-7e09-43aa-9702-56a8ef9a5b1a.mp4"
+    - custom:
+        title: "கலப்பு எண்களின் துருவ வடிவம் மற்றும் ஆய்லரின் வடிவம்"
+        desc: "கலப்பு எண்களின் துருவ வடிவம் மற்றும் யூலரின் வடிவம் > ஒரு கலப்பெண்ணின் துருவ வடிவம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e6d0dfd0-1bf5-11ee-a700-594f0ce45500.mp4"
+    - custom:
+        title: "டி மாய்வரின் தேற்றமும் அதன் பயன்பாடுகளும்"
+        desc: "டி மாய்வரின் தேற்றமும் அதன் பயன்பாடுகளும் > டி மாய்வரின் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/420eb930-1bf6-11ee-a700-594f0ce45500.mp4"
+    - custom:
+        title: "ஒன்றின் n-ஆம் படி மூலங்களின் காட்சிப்படுத்தல்"
+        desc: "டி மாய்வரின் தேற்றமும் அதன் பயன்பாடுகளும் > ஒன்றின் n-ஆம் படிமூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/ed29dc30-1dbe-11ef-81b4-6bfa0b2f6339.mp4"
+    - custom:
+        title: "ஒன்றின் n-ஆம் படிமூலங்கள்"
+        desc: "டி மாய்வரின் தேற்றமும் அதன் பயன்பாடுகளும் > ஒன்றின் n-ஆம் படிமூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/d6d71180-1dc0-11ef-a687-b569fecb89f0.mp4"
+    - custom:
+        title: "ஒன்றின் n-ஆம் படி மூலங்களின் பண்புகள்"
+        desc: "டி மாய்வரின் தேற்றமும் அதன் பயன்பாடுகளும் > ஒன்றின் n-ஆம் படிமூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/806e11a0-26e8-11ef-a2a3-a9fe734feb22.mp4"
+    - custom:
+        title: "ஒரு கலப்பெண்ணின் n-ஆம் படிமூலங்களின் வடிவ கணித விளக்கம்"
+        desc: "டி மாய்வரின் தேற்றமும் அதன் பயன்பாடுகளும் > ஒன்றின் n-ஆம் படிமூலங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c13f8a5e-08cc-47bd-9d98-57440f365029.mp4"
+    - youtube: 5PcpBw5Hbwo
+    - youtube: YZRzt_AsuVs
+    - youtube: J6TnZxUUzqU
+    - youtube: Tx1cWbP1W2Q
+  links:
+    - "[ஆர்கண்ட் தளம் ஊடாடும் உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/jdmvyjq7)"
+    - "[ஒன்றின் n-ஆம் படிமூலங்கள் காட்சிப்படுத்தி - GeoGebra](https://www.geogebra.org/m/hqkapayu)"
+    - "[கலப்பெண் எண்கணித ஊடாடும் செயலி - MIT Mathlets](https://mathlets.org/mathlets/complex-arithmetic/)"
+    - "[கலப்பெண் மூலங்கள் காட்சிப்படுத்தி - MIT Mathlets](https://mathlets.org/mathlets/complex-roots/)"
+    - "[கலப்பெண் அடுக்குக்குறி காட்சிப்படுத்தி - MIT Mathlets](https://mathlets.org/mathlets/complex-exponential/)"
+  books:
+    - b1:
+        title: "Algebra and Trigonometry 2e — Section 10.5: Polar Form of Complex Numbers"
+        authors:
+          - "Jay Abramson"
+        publisher: "OpenStax"
+        edition: "2nd Edition"
+        url: "https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-5-polar-form-of-complex-numbers"
+    - b2:
+        title: "A First Course in Linear Algebra — Chapter 6: Complex Numbers"
+        authors:
+          - "Ken Kuttler"
+        publisher: "LibreTexts"
+        url: "https://math.libretexts.org/Bookshelves/Linear_Algebra/A_First_Course_in_Linear_Algebra_(Kuttler)"
 ---
 
 இருப்பனவாகவும், இல்லாதனவாகவும் தோன்றும்  

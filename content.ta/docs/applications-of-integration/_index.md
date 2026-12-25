@@ -3,7 +3,81 @@ title: 'தொகை நுண்கணிதத்தின் பயன்ப�
 categories:
     - applications-of-integration
 weight: 9
-summary: "இந்த அலகு வரையறுத்த தொகையீடுகளின் நடைமுறைப் பயன்பாடுகளை விளக்குகிறது, வளைவுகளால் அடைபட்ட பரப்புகள், சுழற்சி திண்மங்களின் கனஅளவுகள், மற்றும் தள வளைவுகளின் நீளங்கள் கணக்கிடுதல் உள்ளிட்ட பல்வேறு வடிவியல் மற்றும் இயற்பியல் அளவுகளைக் கணக்கிடுவதில். இது கனஅளவுகளைக் கண்டறிவதற்கான வட்டு முறை, துவைப்பி முறை மற்றும் ஓடு முறை போன்ற முறைகளையும், சுழற்சி மேற்பரப்புகளின் பரப்புகள் மற்றும் தளப் பகுதிகளின் மையப்புள்ளிகள் கணக்கிடுதல் ஆகியவற்றையும் உள்ளடக்குகிறது. மேலும், மாறும் விசைகளால் செய்யப்படும் வேலை, நிறை மையம், நீர்நிலை அழுத்தம், மற்றும் சுழற்சி உறழ்வுத் திருப்புத்திறன்கள் கண்டறிதல் போன்ற இயற்பியல் பயன்பாடுகள் பற்றியும் இந்த அலகு விவாதிக்கிறது, இது நடைமுறைச் சிக்கல்களைத் தீர்ப்பதற்கு அத்தியாவசிய கருவிகளை வழங்குகிறது."
+tags:
+    - mid-term-2
+summary: "வரையறுத்த தொகையீட்டை ரீமன் கூட்டலின் எல்லையாக அறிமுகப்படுத்தி, தொகை நுண்கணிதத்தின் அடிப்படைத் தேற்றங்கள் மற்றும் பண்புகளின் பயன்பாடுகளை இந்த அலகு விளக்குகிறது. மேலும், பெர்னோலி சூத்திரம், முறையற்ற தொகையீடுகள், குறைப்புச் சூத்திரங்கள், காமா தொகையீடு, வளைவரைகளால் அடைபடும் தளப் பரப்புகள் மற்றும் ஒரு அச்சைப் பொறுத்துப் பரப்பைச் சுழற்றுவதால் உருவாகும் திடப்பொருளின் கனஅளவு காணல் ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "சார்புகளும் அதன் எதிர்மறை வகையிடல்"
+        desc: "அறிமுகம் > சில சார்புகளும் அதன் எதிர் வகையிடல் சூத்திரங்களும்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f0212d00-9796-11f0-96ff-d5697a4e1983.mp4"
+    - custom:
+        title: "வரையறுத்த தொகையீட்டை ஒரு கூட்டலின் எல்லையாக காணல்"
+        desc: "வரையறுத்த தொகையீட்டை ஒரு கூட்டலின் எல்லையாக காணல் > ரீமன் தொகையீடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/bc094490-e3af-11ee-9770-7f283160cdd7.mp4"
+    - custom:
+        title: "வரையறுத் தொகையீட்டை ஒரு கூட்டலின் எல்லையாக காணல் 2"
+        desc: "வரையறுத்த தொகையீட்டை ஒரு கூட்டலின் எல்லையாக காணல் > -ஐ மதிப்பிட எல்லை சூத்திரம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c367cb60-e3b1-11ee-9770-7f283160cdd7.mp4"
+    - custom:
+        title: "தொகை நுண்கணித அடிப்படைத் தேற்றங்கள் மற்றும் அவற்றின் பயன்பாடுகள் - பகுதி I"
+        desc: "தொகை நுண்கணித அடிப்படைத் தேற்றங்கள் மற்றும் அவற்றின் பயன்பாடுகள் > முதல் நுண்கணித அடிப்படைத் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b0598520-ecfa-11ee-8e0c-3743fa8d2a87.mp4"
+    - custom:
+        title: "தொகை நுண்கணித அடிப்படைத் தேற்றங்கள் மற்றும் அவற்றின் பயன்பாடுகள் - பகுதி II"
+        desc: "தொகை நுண்கணித அடிப்படைத் தேற்றங்கள் மற்றும் அவற்றின் பயன்பாடுகள் > முதல் நுண்கணித அடிப்படைத் தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/aefe3fd0-f74b-11ee-92f4-a3bba96d2d9c.mp4"
+    - custom:
+        title: "பெர்னோலி சூத்திரம்"
+        desc: "பெர்னோலி சூத்திரம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/e046b53f-3ab0-478b-b5e5-dcfbb94cc1ed.mp4"
+    - custom:
+        title: "குறைப்புச் சூத்திரங்கள்"
+        desc: "குறைப்புச் சூத்திரங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fdd39333-49a1-4be5-b6e3-42e046b6f1f3.mp4"
+    - custom:
+        title: "காமா தொகையிடல்"
+        desc: "காமா தொகையிடல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0c3ccf05-bf54-4158-9023-f63922aff03b.mp4"
+    - custom:
+        title: "இரு வளைவரைகளால் அடைபடும் அரங்கத்தின் பரப்பு- பகுதி 1"
+        desc: "வரம்பிற்குட்பட்ட தளத்தின் பரப்பை தொகையிடல் மூலம் காணல் > இரு வளைவரைகளால் அடைபடும் அரங்கத்தின் பரப்பு > f(x) & g(x) வளைவரைகளுக்கும், x=a, x=b ஆகிய கோடுகளுக்கும் இடையே அடைபடும் அரங்கத்தின் பரப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/486dcb60-7206-11ef-b302-43d30d727a01.mp4"
+    - custom:
+        title: "இரு வளைவரைகளால் அடைபடும் அரங்கத்தின் பரப்பு- பகுதி 2"
+        desc: "வரம்பிற்குட்பட்ட தளத்தின் பரப்பை தொகையிடல் மூலம் காணல் > இரு வளைவரைகளால் அடைபடும் அரங்கத்தின் பரப்பு > f(y) & g(y) வளைவரைகளுக்கும், y=c, y=d ஆகிய கோடுகளுக்கும் இடையே அடைபடும் அரங்கத்தின் பரப்பு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/2a155fc0-782d-11ef-b2d3-6982263e9345.mp4"
+    - custom:
+        title: "ஓர் அச்சைப் பொருத்து பரப்பை சுழற்றுவதால் அடைய பெறும் திடப்பொருளின் கனஅளவு"
+        desc: "ஒர் அச்சைப் பொருத்து பரப்பை சுழற்றுவதால் அடைய பெறும் திடப்பொருளின் கனஅளவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/96243c42-4e72-4228-b3ad-962a855284a4.mp4"
+    - youtube: rfG8ce4nNh0
+    - youtube: YTKQswb60Pw
+    - youtube: kgg5Rspf1Js
+    - youtube: SAHSVg7Jw_A
+  links:
+    - "[ரீமன் கூட்டல் ஊடாடும் செயலி - MIT Mathlets](https://mathlets.org/mathlets/riemann-sums/)"
+    - "[ரீமன் கூட்டல் காட்சிப்படுத்தி - GeoGebra](https://www.geogebra.org/m/cwwrfrap)"
+    - "[சுழற்சி திண்மங்கள் முப்பரிமாணக் காட்சிப்படுத்தி - GeoGebra](https://www.geogebra.org/m/zqnc8csy)"
+    - "[சுழற்சி கனஅளவு உருவாக்க உருவகப்படுத்துதல் - GeoGebra](https://www.geogebra.org/m/nrc6pzme)"
+    - "[நுண்கணித வரைபட தொகையீட்டு உருவகப்படுத்துதல் - PhET](https://phet.colorado.edu/en/simulations/calculus-grapher)"
+  books:
+    - b1:
+        title: "Calculus Volume 2 — Chapter 2: Applications of Integration"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-2/pages/2-introduction"
+    - b2:
+        title: "CLP-2 Integral Calculus"
+        authors:
+          - "Joel Feldman"
+          - "Andrew Rechnitzer"
+          - "Elyse Yeager"
+        publisher: "University of British Columbia"
+        url: "https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic.html"
 ---
 
 

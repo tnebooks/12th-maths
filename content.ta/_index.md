@@ -4,5 +4,3 @@ categories:
     - maths
 weight: 1
 --- 
-
-கணிதம்

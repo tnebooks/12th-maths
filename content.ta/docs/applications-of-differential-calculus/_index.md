@@ -3,7 +3,135 @@ title: 'வகை நுண்கணிதத்தின் பயன்பா�
 categories:
     - applications-of-differential-calculus
 weight: 7
-summary: "இந்த அலகு சார்புகளைப் பகுப்பாய்வு செய்வதில் வகைக்கெழுக்களின் நடைமுறைப் பயன்பாடுகளை ஆராய்கிறது, தொடுகோடுகள் மற்றும் செங்குத்துகோடுகளின் சாய்வு கண்டறிதல், அதிகரிக்கும் மற்றும் குறையும் இடைவெளிகளைத் தீர்மானித்தல், மற்றும் சார்புகளின் பெருமம் மற்றும் சிறுமம் கண்டறிதல் ஆகியவை அடங்கும். இது முதல் மற்றும் இரண்டாம் வகைக்கெழு சோதனைகளைப் பயன்படுத்தி புறநிலைகளைக் கண்டறிதல், குழிவுத்தன்மை, வளைவு மாற்றுப் புள்ளிகள், மற்றும் வளைவு வரைதல் நுட்பங்களை உள்ளடக்குகிறது. மேலும், பெருமப் பரப்பு, சிறுமச் செலவு, மற்றும் பிற இயற்பியல் மற்றும் வடிவியல் அளவுகளைக் கண்டறிதல் உள்ளிட்ட நடைமுறை உகப்பாக்கச் சிக்கல்களைத் தீர்ப்பதில் உள்ள பயன்பாடுகள், அத்துடன் ரோலின் தேற்றம் மற்றும் சராசரி மதிப்புத் தேற்றம் பற்றியும் இந்த அலகு விவாதிக்கிறது."
+tags:
+    - mid-term-2
+summary: "வகைக்கெழுவின் சாய்வு மற்றும் மாறுபாட்டு வீதப் பொருள், சார்ந்த வீதங்கள், தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள் மற்றும் வளைவரைகளுக்கு இடைப்பட்ட கோணம் ஆகியவற்றை இந்த அலகு ஆராய்கிறது. மேலும், ரோலின் தேற்றம், லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றம், தொடர் விரிவுகள், தேறப்பெறாத வடிவங்கள் மற்றும் லோபிதால் விதி, ஓரியல்புத் தன்மை, அறுதி மதிப்புகள், குழிவுத்தன்மை, வளைவு மாற்றப் புள்ளிகள், உகமக் கணக்குகள் மற்றும் வளைவரை வரைதல் ஆகியவற்றையும் உள்ளடக்குகிறது."
+references:
+  videos:
+    - custom:
+        title: "வகை நுண்கணிதத்தின் அறிமுகம்"
+        desc: "அறிமுகம் > வகை நுண்கணிதம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/faf431e0-3252-11f0-a03b-39ca1cfafb80.mp4"
+    - custom:
+        title: "சாய்வினை வகையிடல் மூலமாக காணல்"
+        desc: "வகையிடலின் பொருள் > சாய்வினை வகையிடல் மூலமாக காணல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5bc04e5b6dc84df092e30df458914709.mp4"
+    - custom:
+        title: "Derivative as Slope"
+        desc: "வகையிடலின் பொருள் > சாய்வினை வகையிடல் மூலமாக காணல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912160446_V2_1080.mp4"
+    - custom:
+        title: "மாறுபாட்டு வீதத்தினை வகையிடல் மூலமாக காணல்"
+        desc: "வகையிடலின் பொருள் > மாறுபாட்டு வீதத்தினை வகையிடல் மூலமாக காணல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/0b61d9eb91b34c69a6e78858e4e51321.mp4"
+    - custom:
+        title: "Derivative as rate of change"
+        desc: "வகையிடலின் பொருள் > மாறுபாட்டு வீதத்தினை வகையிடல் மூலமாக காணல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912160447_V1_1080.mp4"
+    - custom:
+        title: "சார்ந்த வீதங்கள்"
+        desc: "வகையிடலின் பொருள் > சார்ந்த வீதங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/22f5951c3b8b4a8e98dc8bb00a90322c.mp4"
+    - custom:
+        title: "Related Rates"
+        desc: "வகையிடலின் பொருள் > சார்ந்த வீதங்கள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1912160448_V1_1080.mp4"
+    - custom:
+        title: "தொடுகோட்டின் சமன்பாடு மற்றும் செங்கோட்டின் சமன்பாடு"
+        desc: "வகையிடலின் பொருள் > தொடுகோட்டின் சமன்பாடு மற்றும் செங்கோட்டின் சமன்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/48950b30-fa48-11ed-bc5a-1b6ba5f9e3aa.mp4"
+    - custom:
+        title: "தொடுகோடு மற்றும் செங்கோட்டின் சமன்பாடுகள்"
+        desc: "வகையிடலின் பொருள் > தொடுகோட்டின் சமன்பாடு மற்றும் செங்கோட்டின் சமன்பாடு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3b704480-4139-11f0-950f-9b49cc4c129a.mp4"
+    - custom:
+        title: "இரண்டு வளைவரைகளுக்கு இடைப்பட்ட கோணம்"
+        desc: "வகையிடலின் பொருள் > இரண்டு வளைவரைகளுக்கு இடைப்பட்ட கோணம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/36647060-5016-11f0-a6ae-b7246bd5f654.mp4"
+    - custom:
+        title: "லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றம்"
+        desc: "சராசரி மதிப்பு தேற்றம் > லெக்ராஞ்சியின் இடைமதிப்பு தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/980c51a0-8a59-11ed-a483-431777a852b2.mp4"
+    - custom:
+        title: "லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றம் - II"
+        desc: "சராசரி மதிப்பு தேற்றம் > லெக்ராஞ்சியின் இடைமதிப்பு தேற்றம்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/7de91220-71f8-11f0-8fb6-af19e7b3458d.mp4"
+    - custom:
+        title: "லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றத்தின் பயன்பாடுகள்"
+        desc: "சராசரி மதிப்பு தேற்றம் > பயன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/1b0ccc10-8d7c-11f0-b402-7984e5763383.mp4"
+    - custom:
+        title: "தொடரின் விரிவுகள் I"
+        desc: "தொடரின் விரிவுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/21a51804-6869-400d-b26d-e054021ae642.mp4"
+    - custom:
+        title: "லோபிதால் விதி"
+        desc: "தேறப்பெறாத வடிவங்கள் > லோபிதால் விதி"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/5c974380-a923-11ed-a8cb-2dd6bb9c657e.mp4"
+    - custom:
+        title: "சார்புகளின் ஓரியல்புத் தன்மை"
+        desc: "முதலாம் வகைக்கெழுவின் பயன்பாடுகள் > சார்புகளின் ஓரியல்புத் தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/c007f6e0-7470-11ed-aa2e-65788a18a689.mp4"
+    - custom:
+        title: "முதல் வகைக்கெழு சோதனையை பயன்படுத்தி அறுதிகள்"
+        desc: "முதலாம் வகைக்கெழுவின் பயன்பாடுகள் > முதல் வகைக்கெழு சோதனையை பயன்படுத்தி அறுதிகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/3ea68a60-b0ac-11ef-8ad1-6bf042e73c49.mp4"
+    - custom:
+        title: "குழிவு, குவிவு மற்றும் வளைவு மாற்றப் புள்ளி"
+        desc: "இரண்டாம் வகைக்கெழுவின் பயன்பாடுகள் > குழிவு, குவிவு"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/4b002690-f97e-11ed-8ddb-899932d0ef8a.mp4"
+    - custom:
+        title: "உகமக் கணக்குகளில் பயன்பாடுகள்"
+        desc: "உகமக் கணக்குகளில் பயன்பாடுகள்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/14baf490-fc60-11ed-a99e-912e1eb6572b.mp4"
+    - custom:
+        title: "சமச்சீர் தன்மை"
+        desc: "சமச்சீர் தன்மை மற்றும் தொலைத் தொடுகோடுகள் > சமச்சீர் தன்மை"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/00292250-6d37-11f0-b9ff-2f2612498f76.mp4"
+    - custom:
+        title: "வளைவரை வரைதல்"
+        desc: "வளைவரை வரைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/f5b1c0d0-58a5-11ef-92e2-83808092574e.mp4"
+    - custom:
+        title: "வளைவரை வரைதல் (தொலைத் தொடுகோடுகள்)"
+        desc: "வளைவரை வரைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/b7eb14c0-70d0-11ef-ad11-1f250e85fe01.mp4"
+    - custom:
+        title: "வளைவரை வரைதல் (வளைவரையின் வெட்டுத்துண்டுகள்)"
+        desc: "வளைவரை வரைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/fd356ff0-8235-11ef-843f-b5052eff1a09.mp4"
+    - custom:
+        title: "வளைவரை வரைதல் (குழிவுத்தன்மை)"
+        desc: "வளைவரை வரைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/110d82d0-a674-11ef-9529-012158cd3f97.mp4"
+    - custom:
+        title: "வளைவரை வரைதல் - வளைவு மாற்றப் புள்ளிகள்"
+        desc: "வளைவரை வரைதல்"
+        url: "https://d1fiv8ydi7ukjo.cloudfront.net/manarkeni/video/77284b30-ae54-11ef-8162-a9518727563c.mp4"
+    - youtube: kfF40MiS7zA
+    - youtube: I9mVUo-bhM8
+    - youtube: JTVNUdL7sWs
+    - youtube: lx8RcYcYVuU
+  links:
+    - "[நுண்கணித வரைபட ஊடாடும் உருவகப்படுத்துதல் - PhET](https://phet.colorado.edu/en/simulations/calculus-grapher)"
+    - "[ரோலின் தேற்றம் ஊடாடும் காட்சிப்படுத்தி - GeoGebra](https://www.geogebra.org/m/xqwhrfkh)"
+    - "[லெக்ராஞ்சியின் சராசரி மதிப்புத் தேற்றம் - GeoGebra](https://www.geogebra.org/m/q94rafsm)"
+    - "[வகைக்கெழு உருவாக்க ஊடாடும் செயலி - MIT Mathlets](https://mathlets.org/mathlets/creating-the-derivative/)"
+    - "[வளைவரை பண்புகள் மற்றும் வரைதல் காட்சிப்படுத்தி - MIT Mathlets](https://mathlets.org/mathlets/graph-features/)"
+  books:
+    - b1:
+        title: "Calculus Volume 1 — Chapter 4: Applications of Derivatives"
+        authors:
+          - "Gilbert Strang"
+          - "Edwin \"Jed\" Herman"
+        publisher: "OpenStax"
+        url: "https://openstax.org/books/calculus-volume-1/pages/4-introduction"
+    - b2:
+        title: "Active Calculus (Single Variable)"
+        authors:
+          - "Matt Boelkins"
+        publisher: "Grand Valley State University"
+        url: "https://activecalculus.org/single/"
 ---
 
 

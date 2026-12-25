@@ -1,29 +1,21 @@
-## 12th Maths
+## 12th Physics
+
+### Setup
+
+in `Linux`
 
 ```sh
-git clone https://github.com/gurukulams/design-system ../design-system
+curl -fsSL https://raw.githubusercontent.com/gurukulams/design-system/main/scripts/get-theme.sh | bash
 ```
 
-## Qustion Loader
+in `Windows` powershell
 
-in Linux
-
-```bash
-export QUESTIONS_FOLDER="$PWD/questions"
-export PUBLIC_FOLDER="$PWD/public" 
-npm run watch --prefix ../design-system
+```cmd
+irm https://raw.githubusercontent.com/gurukulams/design-system/main/scripts/get-theme.ps1 | iex
 ```
 
-in Windows     `Cmd`
+### Preview
 
-```bash
-set QUESTIONS_FOLDER=%cd%\questions
-set PUBLIC_FOLDER=%cd%\public
-cd ..\design-system
-npm i
-npm run watch
-```
-
-```bash  hugo server
-hugo server  --themesDir ../ --disableFastRender
+```sh
+hugo server --disableFastRender
 ```
