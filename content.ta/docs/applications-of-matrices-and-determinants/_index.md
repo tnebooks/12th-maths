@@ -145,11 +145,11 @@ references:
 ---
 # அத்தியாயம் 1: அணிகள் மற்றும் அணிக்கோவைகளின் பயன்பாடுகள் (Applications of Matrices and Determinants)
   
-![QR Code - 7SXJPE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - 7SXJPE](fig_1.1.png)
   
 > "ஆர்க்கிமிடிஸ், நியூட்டன், காஸ் போன்ற மேன்மைபெற்ற கணிதவியலாளர்கள், கோட்பாடு மற்றும் பயன்பாடுகள் இரண்டினையும் எப்போதும் சம அளவில் இணைத்தே செயல்பட்டனர்" — பெலிக்ஸ் க்ளைன்
   
-![கார்ல் ப்ரீட்ரிச் காஸ் (1777-1855)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![கார்ல் ப்ரீட்ரிச் காஸ் (1777-1855)](fig_1.1.png)
   
 ## 1.1 அறிமுகம் (Introduction)
   
@@ -214,7 +214,7 @@ $A$ மற்றும் $B$ என்பன $n$ வரிசையுடைய
   
 ### 1.2.4 வடிவக் கணிதத்தில் அணிகளின் பயன்பாடுகள்
   
-![படம் 1.1 - ஆய அச்சுத் தொலைவு சுழற்சி](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 1.1 - ஆய அச்சுத் தொலைவு சுழற்சி](fig_1.1.png)
   
 $$\begin{bmatrix} x \\ y \end{bmatrix} = \begin{bmatrix} \cos\theta & -\sin\theta \\ \sin\theta & \cos\theta \end{bmatrix} \begin{bmatrix} X \\ Y \end{bmatrix}$$
   
@@ -223,7 +223,7 @@ $$\begin{bmatrix} x \\ y \end{bmatrix} = \begin{bmatrix} \cos\theta & -\sin\thet
   
 ### 1.2.5 சங்கேத மொழியியலில் அணிகளின் பயன்பாடுகள் (Cryptography)
   
-![QR Code - XK54G](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - XK54G](fig_1.1.png)
   
 தகவலைப் பாதுகாப்பாக அனுப்ப பூச்சியமற்ற கோவை அணி **சங்கேத மொழியாக்க அணியாகவும்** (Encoding matrix), அதன் நேர்மாறு அணி **சங்கேத மொழிமாற்ற அணியாகவும்** (Decoding matrix) பயன்படுத்தப்படுகின்றன.
   
@@ -255,11 +255,11 @@ $$[A \mid I_n] \xrightarrow{\text{தொடக்கநிலை நிரைச
   
 நேரியச் சமன்பாட்டுத் தொகுப்பின் அணி வடிவம்: $AX = B$.
   
-![படம் 1.2 - ஒரே ஒரு தீர்வு (வெட்டிக்கொள்ளும் கோடுகள்)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 1.2 - ஒரே ஒரு தீர்வு (வெட்டிக்கொள்ளும் கோடுகள்)](fig_1.1.png)
   
-![படம் 1.3 - எண்ணற்ற தீர்வுகள் (ஒன்றின் மீது ஒன்று அமையும் கோடுகள்)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 1.3 - எண்ணற்ற தீர்வுகள் (ஒன்றின் மீது ஒன்று அமையும் கோடுகள்)](fig_1.1.png)
   
-![படம் 1.4 - தீர்வு இல்லை (இணை கோடுகள்)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 1.4 - தீர்வு இல்லை (இணை கோடுகள்)](fig_1.1.png)
   
 ### 1.4.3 (i) நேர்மாறு அணி காணல் முறை (Matrix Inversion Method)
 $|A| \ne 0$ எனில்:
@@ -269,12 +269,12 @@ $$X = A^{-1}B$$
 $\Delta \ne 0$ எனில்:
 $$x_1 = \frac{\Delta_1}{\Delta}, \quad x_2 = \frac{\Delta_2}{\Delta}, \quad x_3 = \frac{\Delta_3}{\Delta}$$
   
-![QR Code - 3FHUJ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - 3FHUJ](fig_1.1.png)
   
 ### 1.4.3 (iii) காஸ்ஸியன் நீக்கல் முறை (Gaussian Elimination Method)
 விரிவுபடுத்தப்பட்ட அணி $[A \mid B]$-ஐத் தொடக்கநிலை நிரை உருமாற்றங்கள் மூலம் நிரை-ஏறுபடி வடிவத்திற்கு மாற்றி, பின்னோக்கிப் பிரதியிடல் (back-substitution) மூலம் தீர்வு காணலாம்.
   
-![QR Code - 36HMQ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - 36HMQ](fig_1.1.png)
   
 ---
   
@@ -294,13 +294,13 @@ $AX = O$ எப்பொழுதும் ஒருங்கமைவுடை�
 * $|A| \ne 0$ ($\rho(A) = n$) $\implies$ **வெளிப்படைத் தீர்வு** (Trivial solution) மட்டுமே உண்டு.
 * $|A| = 0$ ($\rho(A) < n$) $\implies$ **வெளிப்படையற்ற தீர்வுகள்** (Non-trivial solutions) உண்டு.
   
-![QR Code - NQM2J](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - NQM2J](fig_1.1.png)
   
 ---
   
 ## பயிற்சி 1.8 (பலவுள் தெரிவு வினாக்கள்)
   
-![QR Code - KMBZY](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - KMBZY](fig_1.1.png)
   
 1. $|\text{adj}(\text{adj } A)| = |A|^9$ எனில், சதுர அணி $A$-இன் வரிசையானது:
    (1) $3$ (2) $4$ (3) $2$ (4) $5$
@@ -317,6 +317,6 @@ $AX = O$ எப்பொழுதும் ஒருங்கமைவுடை�
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner QR Code - 420JA](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code - 420JA](fig_1.1.png)
   
 இணைய உலாவியைத் திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/vchq92pg` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra - "12th Standard Mathematics" பக்கம் தோன்றும். அவற்றில் "Applications of Matrices and Determinants" எனும் அத்தியாயத்தைத் தேர்வு செய்க.

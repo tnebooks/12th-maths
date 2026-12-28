@@ -74,7 +74,7 @@ references:
   
 > "இளைஞனே! கணிதத்தின் நுணுக்கங்கள் புரியாதிருப்பினும் நீ பயன்படுத்தப் பயன்படுத்தப் பழகிக் கொள்வாய்" — ஜான் ஃபான் நியுமேன்
   
-![ஜான் ஃபான் நியுமேன் (1903-1957)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ஜான் ஃபான் நியுமேன் (1903-1957)](1.png)
   
 ## 12.1 அறிமுகம் (Introduction)
   
@@ -100,7 +100,7 @@ references:
   
 ஒரு வெற்றற்ற கணம் $S$-இன் மீது வரையறுக்கப்பட்ட $*$ என்ற செயல் ஒரு ஈருறுப்புச் செயலி எனில், $*: S \times S \to S$; அதாவது, ஒவ்வொரு $(a, b) \in S \times S$-க்கும் $a * b$ என்பது ஒருமைத்தன்மை வாய்ந்தது மற்றும் $a * b \in S$ (அடைவுப் பண்பு).
   
-![படம் 12.1 - ஈருறுப்புச் செயலி வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 12.1 - ஈருறுப்புச் செயலி வரைபடம்](1.png)
   
 ### பண்புகள்
   
@@ -140,7 +140,7 @@ $n > 1$ ஒரு மிகை முழு எண் எனில், $a - b = 
   
 ## 12.3 கணித தர்க்கவியல் (Mathematical Logic)
   
-![ஜார்ஜ் பூலே (1815-1864)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ஜார்ஜ் பூலே (1815-1864)](1.png)
   
 ### கூற்று மற்றும் மெய்மதிப்பு
   
@@ -236,6 +236,6 @@ $p \to q$ என்ற நிபந்தனைக் கூற்றுக்�
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code](1.png)
   
 இணைய உலாவியைத் திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/dy9kwgbt` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra- "12th Standard Mathematics Vol-2" பக்கம் தோன்றும். அவற்றில் "Discrete Mathematics" எனும் அத்தியாயத்தைத் தேர்வு செய்க.

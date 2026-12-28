@@ -100,7 +100,7 @@ references:
 
 Analytical Geometry of two dimension is used to describe geometric objects such as point, line, circle, parabola, ellipse, and hyperbola using Cartesian coordinate system. Two thousand years ago ($\approx 2\text{-}1\text{ BC (BCE)}$), the ancient Greeks studied conic curves, because studying them elicited ideas that were exciting, challenging, and interesting. They could not have imagined the applications of these curves in the later centuries.
 
-![René Descartes (1596-1650)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![René Descartes (1596-1650)](fig_5.1.png)
 *René Descartes (1596-1650)*
 
 Solving problems by the method of Analytical Geometry was systematically developed in the first half of the 17th century majorly, by Descartes and also by other great mathematicians like Fermat, Kepler, Newton, Euler, Leibniz, l'Hôpital, Clairaut, Cramer, and the Jacobis.
@@ -111,22 +111,22 @@ The theory of Planetary motions developed by Johannes Kepler, the German mathema
 
 Applications in various fields encompassing gears, vents in dams, wheels and circular geometry leading to trigonometry as application based on properties of circles; arches, dish, solar cookers, head-lights, suspension bridges, and search lights as application based on properties of parabola; arches, Lithotripsy in the field of Medicine, whispering galleries, Ne-de-yag lasers and gears as application based on properties of ellipse; and telescopes, cooling towers, spotting locations of ships or aircrafts as application based on properties of hyperbola, to name a few.
 
-![Fig. 5.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.1](fig_5.1.png)
 *Fig. 5.1*
 
-![Fig. 5.2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.2](fig_5.1.png)
 *Fig. 5.2*
 
-![Fig. 5.3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.3](fig_5.1.png)
 *Fig. 5.3*
 
-![Fig. 5.4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.4](fig_5.1.png)
 *Fig. 5.4*
 
-![Fig. 5.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.5](fig_5.1.png)
 *Fig. 5.5*
 
-![Fig. 5.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.6](fig_5.1.png)
 *Fig. 5.6*
 
 A driver took the job of delivering a truck of books ordered online. The truck is of $3\text{ m}$ wide and $2.7\text{ m}$ high, while driving he noticed a sign at the semielliptical entrance of a tunnel; *Caution! Tunnel is of $3\text{ m}$ high at the centre peak.* Then he saw another sign; *Caution! Tunnel is of $12\text{ m}$ wide.* Will his truck pass through the opening of tunnel's archway? We will be able to answer this question at the end of this chapter.
@@ -172,7 +172,7 @@ $$
 x^{2} + y^{2} = r^{2}
 $$
 
-![Fig. 5.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.7](fig_5.1.png)
 *Fig. 5.7*
 
 This is the equation of the circle with centre $(0,0)$ and radius $r$.
@@ -189,7 +189,7 @@ $$
 
 This is the equation of the circle in **Standard form**, which is also known as **centre-radius form**.
 
-![Fig. 5.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.8](fig_5.1.png)
 *Fig. 5.8*
 
 Expanding the equation, we get
@@ -348,7 +348,7 @@ Centre of the circle is $(3,-2)$ which lies on $x+y-1=0$. So the line $x+y-1=0$ 
 
 Let $A(x_{1},y_{1})$ and $B(x_{2},y_{2})$ be the two extremities of the diameter $AB$, and $P(x,y)$ be any point on the circle. Then $\angle APB = \frac{\pi}{2}$ (angle in a semi-circle).
 
-![Fig. 5.9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.9](fig_5.1.png)
 *Fig. 5.9*
 
 Therefore, the product of slopes of $AP$ and $PB$ is equal to $-1$.
@@ -401,7 +401,7 @@ Equation of the circle is $x^{2}+y^{2}+2gx+2fy+c=0$ with centre $C(-g,-f)$ and r
 
 Let $P(x_{1},y_{1})$ be a point in the plane. Join $CP$ and let it meet the circle at $Q$.
 
-![Fig. 5.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.10](fig_5.1.png)
 *Fig. 5.10*
 
 Then the point $P$ is outside, on or within the circle according as
@@ -472,7 +472,7 @@ A line $3x+4y+10=0$ cuts a chord of length $6$ units on a circle with centre of 
 
 $C(2,1)$ is the centre and $3x+4y+10=0$ cuts a chord $AB$ on the circle. Let $M$ be the midpoint of $AB$. Then we have $AM=BM=3$. Now $\triangle BMC$ is a right triangle.
 
-![Fig. 5.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.11](fig_5.1.png)
 *Fig. 5.11*
 
 So, we have
@@ -505,7 +505,7 @@ A circle of radius $3$ units touches both the axes. Find the equations of all po
 
 As the circle touches both the axes, the distance of the centre from both the axes is $3$ units, centre can be $(\pm 3, \pm 3)$ and hence there are four circles with radius $3$, and the required equations of the four circles are $x^{2}+y^{2}\pm 6x\pm 6y+9=0$.
 
-![Fig. 5.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.12](fig_5.1.png)
 *Fig. 5.12*
 
 #### Example 5.9
@@ -580,7 +580,7 @@ Tangent of a circle is a line which touches the circle at only one point and nor
 
 Let $P(x_{1},y_{1})$ and $Q(x_{2},y_{2})$ be two points on the circle $x^{2}+y^{2}+2gx+2fy+c=0$.
 
-![Fig. 5.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.13](fig_5.1.png)
 *Fig. 5.13*
 
 Therefore,
@@ -673,7 +673,7 @@ $$
 
 Let the line $y=mx+c$ touch the circle $x^{2}+y^{2}=a^{2}$. The centre and radius of the circle $x^{2}+y^{2}=a^{2}$ are $(0,0)$ and $a$ respectively.
 
-![Fig. 5.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.14](fig_5.1.png)
 *Fig. 5.14*
 
 **(i) Condition for a line to be tangent**
@@ -756,7 +756,7 @@ $$
 
 This quadratic equation in $m$ gives two values for $m$. These values give two tangents to the circle $x^{2}+y^{2}=a^{2}$.
 
-![Fig. 5.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.15](fig_5.1.png)
 *Fig. 5.15*
 
 > **Note:**
@@ -793,7 +793,7 @@ Then, $c = \pm\sqrt{9(1+16)} = \pm 3\sqrt{17}$.
 
 A road bridge over an irrigation canal has two semi-circular vents each with a span of $20\text{ m}$ and the supporting pillars of width $2\text{ m}$. Use Fig. 5.16 to write the equations that represent the semi-circular vents.
 
-![Fig. 5.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.16](fig_5.1.png)
 *Fig. 5.16*
 
 **Solution:**
@@ -847,7 +847,7 @@ $$
 
 Let $S(x_{1},y_{1})$ be the focus, $l$ the directrix, and $e$ be the eccentricity. Let $P(x,y)$ be the moving point.
 
-![Fig. 5.17](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.17](fig_5.1.png)
 *Fig. 5.17*
 
 By the definition of conic, we have
@@ -892,7 +892,7 @@ Since $e=1$ for a parabola, we note that the parabola is the locus of points in 
 
 Let $S$ be the focus and $l$ be the directrix. Draw $SZ$ perpendicular to the line $l$. Let us assume $SZ$ produced as $x$-axis and the perpendicular bisector of $SZ$ produced as $y$-axis. The intersection of this perpendicular bisector with $SZ$ be the origin $O$.
 
-![Fig. 5.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.18](fig_5.1.png)
 *Fig. 5.18*
 
 Let $SZ = 2a$. Then $S$ is $(a,0)$ and the equation of the directrix is $x+a=0$.
@@ -934,10 +934,10 @@ When the vertex is $(h,k)$ and the axis of symmetry is parallel to $y$-axis, the
 
 | Equation | Graph | Vertices | Focus | Axis of symmetry | Equation of directrix | Length of latus rectum |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| $(y-k)^{2}=4a(x-h)$ | ![Fig. 5.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s) | $(h,k)$ | $(h+a, k)$ | $y=k$ | $x=h-a$ | $4a$ |
-| $(y-k)^{2}=-4a(x-h)$ | ![Fig. 5.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s) | $(h,k)$ | $(h-a, k)$ | $y=k$ | $x=h+a$ | $4a$ |
-| $(x-h)^{2}=4a(y-k)$ | ![Fig. 5.21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s) | $(h,k)$ | $(h, k+a)$ | $x=h$ | $y=k-a$ | $4a$ |
-| $(x-h)^{2}=-4a(y-k)$ | ![Fig. 5.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s) | $(h,k)$ | $(h, k-a)$ | $x=h$ | $y=k+a$ | $4a$ |
+| $(y-k)^{2}=4a(x-h)$ | ![Fig. 5.19](fig_5.1.png) | $(h,k)$ | $(h+a, k)$ | $y=k$ | $x=h-a$ | $4a$ |
+| $(y-k)^{2}=-4a(x-h)$ | ![Fig. 5.20](fig_5.1.png) | $(h,k)$ | $(h-a, k)$ | $y=k$ | $x=h+a$ | $4a$ |
+| $(x-h)^{2}=4a(y-k)$ | ![Fig. 5.21](fig_5.1.png) | $(h,k)$ | $(h, k+a)$ | $x=h$ | $y=k-a$ | $4a$ |
+| $(x-h)^{2}=-4a(y-k)$ | ![Fig. 5.22](fig_5.1.png) | $(h,k)$ | $(h, k-a)$ | $x=h$ | $y=k+a$ | $4a$ |
 
 ### 5.3.3 Ellipse
 
@@ -947,7 +947,7 @@ We invoke that an ellipse is the locus of a point which moves such that its dist
 
 Let $S$ be a focus, $l$ be a directrix, $e$ be the eccentricity ($0 < e < 1$) and $P(x,y)$ be the moving point. Draw $SZ$ and $PM$ perpendicular to $l$.
 
-![Fig. 5.23](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.23](fig_5.1.png)
 *Fig. 5.23*
 
 Let $A$ and $A'$ be the points which divide $SZ$ internally and externally in the ratio $e:1$ respectively. Let $AA' = 2a$. Let the point of intersection of the perpendicular bisector with $AA'$ be $C$. Therefore $CA = a$ and $CA' = a$. Choose $C$ as origin and $CZ$ produced as $x$-axis and the perpendicular bisector of $AA'$ produced as $y$-axis.
@@ -1029,8 +1029,8 @@ That is, the end points of Latus rectum $L$ and $L'$ are $\left(ae, \frac{b^{2}}
 
 | Equation | Graph | Centre | Major Axis | Vertices | Foci |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| $\frac{(x-h)^{2}}{a^{2}}+\frac{(y-k)^{2}}{b^{2}}=1$, $a^{2}>b^{2}$ | ![Fig. 5.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s) | $(h,k)$ | parallel to the $x$-axis | $(h-a,k)$, $(h+a,k)$ | $(h-c,k)$, $(h+c,k)$ |
-| $\frac{(x-h)^{2}}{b^{2}}+\frac{(y-k)^{2}}{a^{2}}=1$, $a^{2}>b^{2}$ | ![Fig. 5.25](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s) | $(h,k)$ | parallel to the $y$-axis | $(h,k-a)$, $(h,k+a)$ | $(h,k-c)$, $(h,k+c)$ |
+| $\frac{(x-h)^{2}}{a^{2}}+\frac{(y-k)^{2}}{b^{2}}=1$, $a^{2}>b^{2}$ | ![Fig. 5.24](fig_5.1.png) | $(h,k)$ | parallel to the $x$-axis | $(h-a,k)$, $(h+a,k)$ | $(h-c,k)$, $(h+c,k)$ |
+| $\frac{(x-h)^{2}}{b^{2}}+\frac{(y-k)^{2}}{a^{2}}=1$, $a^{2}>b^{2}$ | ![Fig. 5.25](fig_5.1.png) | $(h,k)$ | parallel to the $y$-axis | $(h,k-a)$, $(h,k+a)$ | $(h,k-c)$, $(h,k+c)$ |
 
 > **Theorem 5.5**
 >
@@ -1040,7 +1040,7 @@ That is, the end points of Latus rectum $L$ and $L'$ are $\left(ae, \frac{b^{2}}
 
 Let $P(x,y)$ be a point on the ellipse $\frac{x^{2}}{a^{2}}+\frac{y^{2}}{b^{2}}=1$. Draw $MM'$ through $P$, perpendicular to directrices $l$ and $l'$. Draw $PN$ perpendicular to $x$-axis.
 
-![Fig. 5.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.26](fig_5.1.png)
 *Fig. 5.26*
 
 By definition:
@@ -1067,7 +1067,7 @@ When $b=a$, $e = \sqrt{1 - \frac{a^{2}}{a^{2}}} = 0$. Hence the eccentricity of 
 
 **Auxiliary circle** or circumcircle is the circle with length of major axis as diameter and **Incircle** is the circle with length of minor axis as diameter. They are given by $x^{2}+y^{2}=a^{2}$ and $x^{2}+y^{2}=b^{2}$ respectively.
 
-![Fig. 5.27](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.27](fig_5.1.png)
 *Fig. 5.27*
 
 ### 5.3.4 Hyperbola
@@ -1078,7 +1078,7 @@ We invoke that a hyperbola is the locus of a point which moves such that its dis
 
 Let $S$ be a focus, $l$ be the directrix line, $e$ be the eccentricity ($e>1$) and $P(x,y)$ be the moving point. Draw $SZ$ and $PM$ perpendicular to $l$.
 
-![Fig. 5.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.28](fig_5.1.png)
 *Fig. 5.28*
 
 Let $A$ and $A'$ be the points which divide $SZ$ internally and externally in the ratio $e:1$ respectively. Let $AA' = 2a$. Let the point of intersection of the perpendicular bisector with $AA'$ be $C$. Then $CA = CA' = a$. Choose $C$ as origin and the line $CZ$ produced as $x$-axis and the perpendicular bisector of $AA'$ as $y$-axis.
@@ -1144,10 +1144,10 @@ Note that the hyperbolas admit asymptotes while parabolas and ellipses do not.
 
 **(ii) Types of Hyperbola with centre at $(h, k)$**
 
-![Fig. 5.29](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.29](fig_5.1.png)
 *Fig. 5.29: (a) Transverse axis parallel to the $x$-axis*
 
-![Fig. 5.30](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.30](fig_5.1.png)
 *Fig. 5.30: (b) Transverse axis parallel to the $y$-axis*
 
 * **(a) Transverse axis parallel to the $x$-axis:** The equation of a hyperbola with centre $C(h,k)$ and transverse axis parallel to the $x$-axis (Fig. 5.29) is given by $\frac{(x-h)^{2}}{a^{2}}-\frac{(y-k)^{2}}{b^{2}}=1$. The coordinates of the vertices are $A(h+a,k)$ and $A'(h-a,k)$. The coordinates of the foci are $S(h+c,k)$ and $S'(h-c,k)$ where $c^{2}=a^{2}+b^{2}$. The equations of directrices are $x = h \pm \frac{a}{e}$.
@@ -1161,7 +1161,7 @@ Note that the hyperbolas admit asymptotes while parabolas and ellipses do not.
 
 So far we have discussed four standard types of parabolas, two types of ellipses and two types of hyperbolas. There are plenty of parabolas, ellipses and hyperbolas whose equations cannot be classified under the standard types. For instance consider the following parabola, ellipse, and hyperbola:
 
-![Fig. 5.31](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.31](fig_5.1.png)
 *Fig. 5.31*
 
 By a suitable transformation of coordinate axes they can be represented by standard equations.
@@ -1174,7 +1174,7 @@ Find the equation of the parabola with focus $(-\sqrt{2},0)$ and directrix $x=\s
 
 Parabola is open left and axis of symmetry is $x$-axis and vertex $(0,0)$.
 
-![Fig. 5.32](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.32](fig_5.1.png)
 *Fig. 5.32*
 
 Then the equation of the required parabola is
@@ -1191,7 +1191,7 @@ Find the equation of the parabola whose vertex is $(5,-2)$ and focus $(2,-2)$.
 
 Given vertex $A(5,-2)$ and focus $S(2,-2)$ and the focal distance $AS = a = 3$. Parabola is open left and symmetric about the line parallel to $x$-axis.
 
-![Fig. 5.33](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.33](fig_5.1.png)
 *Fig. 5.33*
 
 Then, the equation of the required parabola is
@@ -1216,7 +1216,7 @@ $$
 (x+1)^{2} = 4a(y+2).
 $$
 
-![Fig. 5.34](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.34](fig_5.1.png)
 *Fig. 5.34*
 
 Since this passes through $(3,6)$, we get $(3+1)^{2} = 4a(6+2) \Rightarrow a = \frac{1}{2}$.
@@ -1231,7 +1231,7 @@ Find the vertex, focus, directrix, and length of the latus rectum of the parabol
 
 For the parabola, $x^{2}-4x-5y-1=0 \Rightarrow x^{2}-4x = 5y+1 \Rightarrow x^{2}-4x+4 = 5y+1+4$.
 
-![Fig. 5.35](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.35](fig_5.1.png)
 *Fig. 5.35*
 
 $$
@@ -1252,7 +1252,7 @@ Find the equation of the ellipse with foci $(\pm 2, 0)$, vertices $(\pm 3, 0)$.
 
 From Fig. 5.36, we get $SS'=2c$ and $2c=4$; $A'A=2a=6 \Rightarrow c=2$ and $a=3 \Rightarrow b^{2}=a^{2}-c^{2}=9-4=5$.
 
-![Fig. 5.36](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.36](fig_5.1.png)
 *Fig. 5.36*
 
 Major axis is along $x$-axis, since $a>b$. Centre is $(0,0)$ and Foci are $(\pm 2,0)$. Therefore, equation of the ellipse is
@@ -1349,7 +1349,7 @@ $$
 \frac{(x+3)^{2}}{4} + \frac{(y-1)^{2}}{16} = 1.
 $$
 
-![Fig. 5.37](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.37](fig_5.1.png)
 *Fig. 5.37*
 
 Centre is $(-3,1)$, $a=4$, $b=2$, and the major axis is parallel to $y$-axis.
@@ -1368,7 +1368,7 @@ Find the equation of the hyperbola with vertices $(0,\pm 4)$ and foci $(0,\pm 6)
 
 From Fig. 5.38, the midpoint of line joining foci is the centre $C(0,0)$. Transverse axis is $y$-axis.
 
-![Fig. 5.38](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.38](fig_5.1.png)
 *Fig. 5.38*
 
 $AA'=2a \Rightarrow 2a=8 \Rightarrow a=4$; $SS'=2c=12 \Rightarrow c=6$.
@@ -1413,7 +1413,7 @@ $$
 \frac{(x-2)^{2}}{25} - \frac{(y-1)^{2}}{11} = 1.
 $$
 
-![Fig. 5.39](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.39](fig_5.1.png)
 *Fig. 5.39*
 
 Centre $(2,1)$, $a^{2}=25, b^{2}=11$, $c^{2}=a^{2}+b^{2}=25+11=36 \Rightarrow c = \pm 6$.
@@ -1479,13 +1479,13 @@ In addition to the method to determine the curves discussed in Section 5.3, geom
 
 A plane perpendicular to the axis of the cone (plane C) intersecting any one nappe of the double napped cone yields a circle (Fig. 5.40). The plane E, tilted so that it is not perpendicular to the axis, intersecting any one nappe of the double napped cone yields an ellipse (Fig. 5.40). When the plane is parallel to a side of one nappe of the double napped cone, the plane intersecting the cone yields a parabola (Fig. 5.41). When the plane is parallel to the plane containing the axis of the double cone, intersecting the double cone yields a hyperbola (Fig. 5.42).
 
-![Fig. 5.40: Ellipse and Circle](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.40: Ellipse and Circle](fig_5.1.png)
 *Fig. 5.40*
 
-![Fig. 5.41: Parabola](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.41: Parabola](fig_5.1.png)
 *Fig. 5.41*
 
-![Fig. 5.42: Hyperbola](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.42: Hyperbola](fig_5.1.png)
 *Fig. 5.42*
 
 ### 5.4.2 Degenerate Forms
@@ -1494,7 +1494,7 @@ Degenerate forms of various conics (Fig. 5.43) are either a point or a line or a
 
 If the intersecting plane passes through the vertex of the double napped cone and perpendicular to the axis, then we obtain a point or a point circle. If the intersecting plane passes through a generator then we obtain a line or a pair of parallel lines, a degenerate form of a parabola for which $A=B=C=0$ in general equation of a conic and if the intersecting plane passes through the axis and passes through the vertex of the double napped cone, then we obtain intersecting lines, a degenerate of the hyperbola.
 
-![Fig. 5.43: Single Point, Single Line, Intersecting Lines](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.43: Single Point, Single Line, Intersecting Lines](fig_5.1.png)
 *Fig. 5.43*
 
 #### Remark
@@ -1559,7 +1559,7 @@ So a parametric equation simply has a third variable, expressing $x$ and $y$ in 
 
 Let $P(x,y)$ be any point on the circle $x^{2}+y^{2}=a^{2}$. Join $OP$ and let it make an angle $\theta$ with $x$-axis.
 
-![Fig. 5.44](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.44](fig_5.1.png)
 *Fig. 5.44*
 
 Draw $PM$ perpendicular to $x$-axis. From triangle $OPM$:
@@ -1583,10 +1583,10 @@ Thus $x^{2}+y^{2}=a^{2}$ yields the equation to circle with centre $(0,0)$ and r
 > 1. $x=a\cos t$, $y=a\sin t$, $0 \le t \le 2\pi$ also represents the same parametric equations of circle $x^{2}+y^{2}=a^{2}$, $t$ increasing in anticlockwise direction.
 > 2. $x=a\sin t$, $y=a\cos t$, $0 \le t \le 2\pi$ also represents the same parametric equations of circle $x^{2}+y^{2}=a^{2}$, $t$ increasing in clockwise direction.
 
-![Fig. 5.45](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.45](fig_5.1.png)
 *Fig. 5.45*
 
-![Fig. 5.46](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.46](fig_5.1.png)
 *Fig. 5.46*
 
 **(ii) Parametric form of the parabola $y^{2}=4ax$**
@@ -1609,7 +1609,7 @@ Conversely if $x=at^{2}$ and $y=2at$, $-\infty < t < \infty$, then eliminating '
 
 Let $P$ be any point on the ellipse. Let the ordinate $MP$ meet the auxiliary circle at $Q$.
 
-![Fig. 5.47](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.47](fig_5.1.png)
 *Fig. 5.47*
 
 Let $\angle ACQ = \alpha$. Then $CM = a\cos\alpha$, $MQ = a\sin\alpha$ and $Q(a\cos\alpha, a\sin\alpha)$.
@@ -1655,7 +1655,7 @@ Tangent to a plane curve is a straight line touching the curve at exactly one po
 
 Let $P(x_{1},y_{1})$ and $Q(x_{2},y_{2})$ be two points on a parabola $y^{2}=4ax$.
 
-![Fig. 5.48](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.48](fig_5.1.png)
 *Fig. 5.48*
 
 Then $y_{1}^{2}=4ax_{1}$ and $y_{2}^{2}=4ax_{2}$, and
@@ -1896,24 +1896,24 @@ The interesting applications of Parabola involve their use as reflectors and rec
 
 Parabolic arches are the best stable structures also considered for their beauty, to name a few, the arches on the bridge of river in Godavari, Andhra Pradesh, India, and the Eiffel tower in Paris, France.
 
-![Fig. 5.49](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.49](fig_5.1.png)
 *Fig. 5.49*
 
-![Fig. 5.50](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.50](fig_5.1.png)
 *Fig. 5.50*
 
 ### 5.7.2 Ellipse
 
 According to Johannes Kepler, all planets in the solar system revolve around Sun in elliptic orbits with Sun at one of the foci. Some comets have elliptic orbits with Sun at one of the foci as well. E.g. Halley's Comet that is visible once every $75$ years with $e \approx 0.97$ in elliptic orbit (Fig. 5.51). Our satellite moon travels around the Earth in an elliptical orbit with earth at one of its foci. Satellites of other planets also revolve around their planets in elliptical orbits as well.
 
-![Fig. 5.51: The elliptical orbit of Halley's Comet](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.51: The elliptical orbit of Halley's Comet](fig_5.1.png)
 *Fig. 5.51: The elliptical orbit of Halley's Comet*
 
 Elliptic arches are often built for their beauty and stability. Steam boilers are believed to have greatest strength when heads are made elliptical with major and minor axes in the ratio $2:1$.
 
 In Bohr-Sommerfeld theory of the atom electron orbit can be circular or elliptical. Gears are sometimes (for particular need) made elliptical in shape (Fig. 5.52).
 
-![Fig. 5.52](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.52](fig_5.1.png)
 *Fig. 5.52*
 
 The shape of our mother Earth is an oblate spheroid i.e., the solid of revolution of an ellipse about its minor axis, bulged along equatorial region and flat along the polar region.
@@ -1928,17 +1928,17 @@ Some Comets travel in hyperbolic paths with the Sun at one focus; such comets pa
 
 We also see hyperbolas in architecture, such as Mumbai Airport terminal (Fig. 5.53), in cross section of a planetarium, in locating ships (Fig. 5.54), or a cooling tower for a steam or nuclear power plant (Fig. 5.5).
 
-![Fig. 5.53](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.53](fig_5.1.png)
 *Fig. 5.53*
 
-![Fig. 5.54](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.54](fig_5.1.png)
 *Fig. 5.54*
 
 #### Example 5.31
 
 A semielliptical archway over a one-way road has a height of $3\text{ m}$ and a width of $12\text{ m}$. The truck has a width of $3\text{ m}$ and a height of $2.7\text{ m}$. Will the truck clear the opening of the archway? (Fig. 5.6)
 
-![Fig. 5.55](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.55](fig_5.1.png)
 *Fig. 5.55*
 
 **Solution:**
@@ -1965,7 +1965,7 @@ Thus the height of archway $1.5\text{ m}$ from the centre is approximately $2.90
 
 The maximum and minimum distances of the Earth from the Sun respectively are $152\times 10^{6}\text{ km}$ and $94.5\times 10^{6}\text{ km}$. The Sun is at one focus of the elliptical orbit. Find the distance from the Sun to the other focus.
 
-![Fig. 5.56](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.56](fig_5.1.png)
 *Fig. 5.56*
 
 **Solution:**
@@ -1982,7 +1982,7 @@ Distance of the Sun from the other focus is $SS' = 575\times 10^{5}\text{ km}$.
 
 A concrete bridge is designed as a parabolic arch. The road over bridge is $40\text{ m}$ long and the maximum height of the arch is $15\text{ m}$. Write the equation of the parabolic arch.
 
-![Fig. 5.57](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.57](fig_5.1.png)
 *Fig. 5.57*
 
 **Solution:**
@@ -2001,7 +2001,7 @@ Therefore equation is $3x^{2} = -80y$.
 
 The parabolic communication antenna has a focus at $2\text{ m}$ distance from the vertex of the antenna. Find the width of the antenna $3\text{ m}$ from the vertex.
 
-![Fig. 5.58](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.58](fig_5.1.png)
 *Fig. 5.58*
 
 **Solution:**
@@ -2024,7 +2024,7 @@ The light or sound or radio waves originating at a parabola's focus are reflecte
 
 The equation $y=\frac{1}{32}x^{2}$ models cross sections of parabolic mirrors that are used for solar energy. There is a heating tube located at the focus of each parabola; how high is this tube located above the vertex of the parabola?
 
-![Fig. 5.59](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.59](fig_5.1.png)
 *Fig. 5.59*
 
 **Solution:**
@@ -2040,7 +2040,7 @@ A search light has a parabolic reflector (has a cross section that forms a 'bowl
 1. What is the equation of the parabola used for reflector?
 2. How far from the vertex is the bulb to be placed so that the maximum distance is covered?
 
-![Fig. 5.60](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.60](fig_5.1.png)
 *Fig. 5.60*
 
 **Solution:**
@@ -2061,7 +2061,7 @@ Let the vertex be $(0,0)$. The equation of the parabola is $y^{2}=4ax$.
 
 An equation of the elliptical part of an optical lens system is $\frac{x^{2}}{16}+\frac{y^{2}}{9}=1$. The parabolic part of the system has a focus in common with the right focus of the ellipse. The vertex of the parabola is at the origin and the parabola opens to the right. Determine the equation of the parabola.
 
-![Fig. 5.61](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.61](fig_5.1.png)
 *Fig. 5.61*
 
 **Solution:**
@@ -2078,17 +2078,17 @@ The lines from the foci to a point on an ellipse make equal angles with the tang
 
 The light or sound or radio waves emitted from one focus hits any point $P$ on the ellipse and is received at the other focus (Fig. 5.63).
 
-![Fig. 5.62](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.62](fig_5.1.png)
 *Fig. 5.62*
 
-![Fig. 5.63](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.63](fig_5.1.png)
 *Fig. 5.63*
 
 #### Example 5.38
 
 A room $34\text{ m}$ long is constructed to be a whispering gallery. The room has an elliptical ceiling, as shown in Fig. 5.64. If the maximum height of the ceiling is $8\text{ m}$, determine where the foci are located.
 
-![Fig. 5.64: Elliptical ceiling of a whispering gallery](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.64: Elliptical ceiling of a whispering gallery](fig_5.1.png)
 *Fig. 5.64*
 
 **Solution:**
@@ -2109,7 +2109,7 @@ In a lithotripter, a high-frequency sound wave is emitted from a source that is 
 
 If the equation of the ellipse is $\frac{(x-11)^{2}}{484}+\frac{y^{2}}{64}=1$ ($x$ and $y$ are measured in centimeters), where to the nearest centimeter, should the patient's kidney stone be placed so that the reflected sound hits the kidney stone?
 
-![Fig. 5.65: Elliptic reflector](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.65: Elliptic reflector](fig_5.1.png)
 *Fig. 5.65*
 
 **Solution:**
@@ -2126,14 +2126,14 @@ The lines from the foci to a point on a hyperbola make equal angles with the tan
 
 The light or sound or radio waves directed from one focus is received at the other focus as in the case of ellipse (Fig. 5.54), used in spotting location of ships sailing in deep sea.
 
-![Fig. 5.66](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.66](fig_5.1.png)
 *Fig. 5.66*
 
 #### Example 5.40
 
 Two coast guard stations are located $600\text{ km}$ apart at points $A(0,0)$ and $B(0,600)$. A distress signal from a ship at $P$ is received at slightly different times by two stations. It is determined that the ship is $200\text{ km}$ farther from station $A$ than it is from station $B$. Determine the equation of hyperbola that passes through the location of the ship.
 
-![Fig. 5.67](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.67](fig_5.1.png)
 *Fig. 5.67*
 
 **Solution:**
@@ -2176,7 +2176,7 @@ The ship lies somewhere on this hyperbola. The exact location can be determined 
 
 Certain telescopes contain both a parabolic mirror and a hyperbolic mirror. In the telescope shown in Figure 5.68, the parabola and hyperbola share focus $F_{1}$ which is $14\text{ m}$ above the vertex of the parabola. The hyperbola's second focus $F_{2}$ is $2\text{ m}$ above the parabola's vertex. The vertex of the hyperbolic mirror is $1\text{ m}$ below $F_{1}$. Position a coordinate system with the origin at the centre of the hyperbola and with the foci on the $y$-axis. Then find the equation of the hyperbola.
 
-![Fig. 5.68](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 5.68](fig_5.1.png)
 *Fig. 5.68*
 
 **Solution:**
@@ -2201,12 +2201,12 @@ Therefore the equation of the hyperbola is $\frac{y^{2}}{25} - \frac{x^{2}}{11} 
    * (b) Find the depth of the satellite dish at the vertex.
 5. Parabolic cable of a $60\text{ m}$ portion of the roadbed of a suspension bridge are positioned as shown below. Vertical cables are to be spaced every $6\text{ m}$ along this portion of the roadbed. Calculate the lengths of first two of these vertical cables from the vertex.
 
-   ![Fig. 5.69](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+   ![Fig. 5.69](fig_5.1.png)
    *Fig. 5.69*
 
 6. Cross section of a Nuclear cooling tower is in the shape of a hyperbola with equation $\frac{x^{2}}{30^{2}}-\frac{y^{2}}{44^{2}}=1$. The tower is $150\text{ m}$ tall and the distance from the top of the tower to the centre of the hyperbola is half the distance from the base of the tower to the centre of the hyperbola. Find the diameter of the top and base of the tower.
 
-   ![Fig. 5.70](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+   ![Fig. 5.70](fig_5.1.png)
    *Fig. 5.70*
 
 7. A rod of length $1.2\text{ m}$ moves with its ends always touching the coordinate axes. The locus of a point $P$ on the rod, which is $0.3\text{ m}$ from the end in contact with $x$-axis is an ellipse. Find the eccentricity.
@@ -2373,7 +2373,7 @@ The graph of the second degree equation is one of a circle, parabola, an ellipse
 
 ## ICT CORNER
 
-![QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code](fig_5.1.png)
 
 URL: <https://ggbm.at/vchq92pg> or Scan the QR Code
 

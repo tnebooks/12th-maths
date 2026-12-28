@@ -70,7 +70,7 @@ references:
   
 > "He who hasn't tasted bitter things hasn't earned sweet things" — **Gottfried Wilhelm Leibniz**
   
-![Gottfried W Leibniz (1646-1716)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Gottfried W Leibniz (1646-1716)](fig_8.1.png)
 *Gottfried W. Leibniz (1646–1716)*
   
 ## 8.1 Introduction
@@ -85,10 +85,10 @@ In real life we have to deal with many functions. Many times we have to estimate
   
 To address these types of questions, we shall use the ideas of derivatives and partial derivatives to find linear approximations and differentials of the functions involved.
   
-![Fig. 8.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.1](fig_8.1.png)
 *Fig. 8.1*
   
-![Fig. 8.2 Tangent Line](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.2 Tangent Line](fig_8.1.png)
 *Fig. 8.2: Tangent Line*
   
 From the figures above it is clear that among these straight lines, only the tangent line to the graph of $f(x)$ at $x = 3$ gives a good approximation near the point $x = 3$. Basically, we are "linearizing" the given function at a selected point $(3, 2)$.
@@ -141,7 +141,7 @@ $$
 L(x) = f(x_0) + f'(x_0)(x - x_0), \quad \forall x \in (a, b) \tag{4}
 $$
   
-![Fig. 8.3 Linear Approximation by Tangent Line](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.3 Linear Approximation by Tangent Line](fig_8.1.png)
 *Fig. 8.3: Linear Approximation by Tangent Line*
   
 $$
@@ -219,7 +219,7 @@ $$
 df = f'(x)\Delta x \quad \text{and} \quad dx = \Delta x \implies df = f'(x)\,dx \tag{8}
 $$
   
-![Fig. 8.4 Linear Approximation and Differential](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.4 Linear Approximation and Differential](fig_8.1.png)
 *Fig. 8.4: Linear Approximation and Differential*
   
 | S. No. | Function | Derivative | Differential |
@@ -266,10 +266,10 @@ $$
   
 Consider $g(x, y) = 30 - x^2 - y^2$. For fixed $y = 3$, $g(x, 3) = 21 - x^2$ is a parabola obtained by intersecting the paraboloid with $y = 3$. Similarly, $g(2, y) = 26 - y^2$ is obtained by intersecting with $x = 2$.
   
-![Fig. 8.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.5](fig_8.1.png)
 *Fig. 8.5*
   
-![Fig. 8.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.6](fig_8.1.png)
 *Fig. 8.6*
   
 ### 8.3.1 Recall of Limit and Continuity of Functions of One Variable
@@ -277,10 +277,10 @@ Consider $g(x, y) = 30 - x^2 - y^2$. For fixed $y = 3$, $g(x, 3) = 21 - x^2$ is 
 #### Definition 8.5 (Limit of a Function)
 $\forall \epsilon > 0, \exists \delta > 0$ such that $|f(x) - L| < \epsilon$ whenever $0 < |x - x_0| < \delta$.
   
-![Fig. 8.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.7](fig_8.1.png)
 *Fig. 8.7*
   
-![Fig. 8.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.8](fig_8.1.png)
 *Fig. 8.8*
   
 ---
@@ -293,7 +293,7 @@ $$B_r((u, v)) = \{(x, y) \in \mathbb{R}^2 \mid (x - u)^2 + (y - v)^2 < r^2\}.$$
 #### Definition 8.6 (Limit of a Function)
 $$\lim_{(x, y) \to (u, v)} F(x, y) = L$$
   
-![Fig. 8.9 Limit of a function](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.9 Limit of a function](fig_8.1.png)
 *Fig. 8.9: Limit of a function*
   
 #### Definition 8.7 (Continuity)
@@ -302,7 +302,7 @@ $F$ is continuous at $(u, v)$ if:
 2. $\lim_{(x, y) \to (u, v)} F(x, y) = L$ exists,
 3. $L = F(u, v)$.
   
-![Fig. 8.10 Continuity of a function](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.10 Continuity of a function](fig_8.1.png)
 *Fig. 8.10: Continuity of a function*
   
 ### EXERCISE 8.3
@@ -321,10 +321,10 @@ $F$ is continuous at $(u, v)$ if:
   
 ## 8.5 Partial Derivatives
   
-![Fig. 8.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.11](fig_8.1.png)
 *Fig. 8.11*
   
-![Fig. 8.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.12](fig_8.1.png)
 *Fig. 8.12*
   
 #### Definition 8.8
@@ -375,7 +375,7 @@ $$L(x, y, z) = F(x_0, y_0, z_0) + \left.\frac{\partial F}{\partial x}\right|_{(x
 (ii) Differential:
 $$dF = \frac{\partial F}{\partial x}\,dx + \frac{\partial F}{\partial y}\,dy + \frac{\partial F}{\partial z}\,dz$$
   
-![Fig. 8.13 Linear Approximation by Tangent Plane](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.13 Linear Approximation by Tangent Plane](fig_8.1.png)
 *Fig. 8.13: Linear Approximation by Tangent Plane*
   
 ### EXERCISE 8.5
@@ -391,14 +391,14 @@ $$dF = \frac{\partial F}{\partial x}\,dx + \frac{\partial F}{\partial y}\,dy + \
 If $W = W(x, y)$ where $x = x(t), y = y(t)$:
 $$\frac{dW}{dt} = \frac{\partial W}{\partial x}\frac{dx}{dt} + \frac{\partial W}{\partial y}\frac{dy}{dt} \tag{16}$$
   
-![Fig. 8.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.14](fig_8.1.png)
 *Fig. 8.14*
   
 #### Theorem 8.3
 If $W = W(x, y)$ where $x = x(s, t), y = y(s, t)$:
 $$\frac{\partial W}{\partial s} = \frac{\partial W}{\partial x}\frac{\partial x}{\partial s} + \frac{\partial W}{\partial y}\frac{\partial y}{\partial s}, \qquad \frac{\partial W}{\partial t} = \frac{\partial W}{\partial x}\frac{\partial x}{\partial t} + \frac{\partial W}{\partial y}\frac{\partial y}{\partial t} \tag{17, 18}$$
   
-![Fig. 8.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 8.15](fig_8.1.png)
 *Fig. 8.15*
   
 ### EXERCISE 8.6

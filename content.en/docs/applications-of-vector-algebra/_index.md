@@ -133,7 +133,7 @@ Upon completion of this chapter, students will be able to:
 
 A vector $\vec{v}$ is represented as a directed straight line segment in a 3-dimensional space $\mathbb{R}^3$, with an initial point $A = (a_1, a_2, a_3) \in \mathbb{R}^3$ and an end point $B = (b_1, b_2, b_3) \in \mathbb{R}^3$, and it is denoted by $\overrightarrow{AB}$. The length of the line segment $AB$ is the magnitude of the vector $\vec{v}$ and the direction from $A$ to $B$ is the direction of the vector $\vec{v}$. Hereafter, a vector will be interchangeably denoted by $\vec{v}$ or $\overrightarrow{AB}$.
 
-![Fig. 6.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.1](fig_6.1.png)
 *Fig. 6.1*
 
 Two vectors $\overrightarrow{AB}$ and $\overrightarrow{CD}$ in $\mathbb{R}^3$ are said to be equal if and only if the length $AB$ is equal to the length $CD$ and the direction from $A$ to $B$ is parallel to the direction from $C$ to $D$. If $\overrightarrow{AB}$ and $\overrightarrow{CD}$ are equal, we write $\overrightarrow{AB} = \overrightarrow{CD}$ and $\overrightarrow{CD}$ is called a **translate** of $\overrightarrow{AB}$.
@@ -155,10 +155,10 @@ To see the geometric interpretation of $\vec{a} + \vec{b}$, let $\vec{a}$ and $\
 
 The vector $\alpha\vec{a}$ is another vector parallel to $\vec{a}$ and its length is magnified (if $\alpha > 1$) or contracted (if $0 < \alpha < 1$). If $\alpha < 0$, then $\alpha\vec{a}$ is a vector whose magnitude is $|\alpha|$ times that of $\vec{a}$ and direction opposite to that of $\vec{a}$. In particular, if $\alpha = -1$, then $\alpha\vec{a} = -\vec{a}$ is the vector with the same length and direction opposite to that of $\vec{a}$ (see Fig. 6.3).
 
-![Fig. 6.2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.2](fig_6.1.png)
 *Fig. 6.2*
 
-![Fig. 6.3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.3](fig_6.1.png)
 *Fig. 6.3*
 
 ---
@@ -178,10 +178,10 @@ $$\vec{a} \times \vec{b} = \begin{vmatrix} \hat{i} & \hat{j} & \hat{k} \\ a_1 & 
 ### 6.3.1 Geometrical interpretation
 Geometrically, if $\vec{a}$ is an arbitrary vector and $\hat{n}$ is a unit vector, then $\vec{a} \cdot \hat{n}$ is the projection of the vector $\vec{a}$ on the straight line on which $\hat{n}$ lies. The quantity $\vec{a} \cdot \hat{n}$ is positive if the angle between $\vec{a}$ and $\hat{n}$ is acute (see Fig. 6.4) and negative if the angle between $\vec{a}$ and $\hat{n}$ is obtuse (see Fig. 6.5).
 
-![Fig. 6.4 Positive dot product](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.4 Positive dot product](fig_6.1.png)
 *Positive dot product — Fig. 6.4*
 
-![Fig. 6.5 Negative dot product](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.5 Negative dot product](fig_6.1.png)
 *Negative dot product — Fig. 6.5*
 
 If $\vec{a}$ and $\vec{b}$ are arbitrary non-zero vectors, then:
@@ -219,7 +219,7 @@ With usual notations, in any triangle $ABC$, prove the following by vector metho
 **Solution:**
 With usual notations in triangle $ABC$, we have $\overrightarrow{BC} = \vec{a}$, $\overrightarrow{CA} = \vec{b}$ and $\overrightarrow{AB} = \vec{c}$. Then $|\overrightarrow{BC}| = a$, $|\overrightarrow{CA}| = b$, $|\overrightarrow{AB}| = c$ and $\overrightarrow{BC} + \overrightarrow{CA} + \overrightarrow{AB} = \vec{0}$.
 
-![Fig. 6.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.6](fig_6.1.png)
 *Fig. 6.6*
 
 So, $\overrightarrow{BC} = -\overrightarrow{CA} - \overrightarrow{AB}$.
@@ -239,7 +239,7 @@ With usual notations, in any triangle $ABC$, prove the following by vector metho
 **Solution:**
 With usual notations in triangle $ABC$, we have $\overrightarrow{BC} = \vec{a}$, $\overrightarrow{CA} = \vec{b}$, and $\overrightarrow{AB} = \vec{c}$. Then $|\overrightarrow{BC}| = a$, $|\overrightarrow{CA}| = b$, $|\overrightarrow{AB}| = c$ and $\overrightarrow{BC} + \overrightarrow{CA} + \overrightarrow{AB} = \vec{0}$.
 
-![Fig. 6.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.7](fig_6.1.png)
 *Fig. 6.7*
 
 So, $\overrightarrow{BC} = -\overrightarrow{CA} - \overrightarrow{AB}$.
@@ -255,7 +255,7 @@ By vector method, prove that $\cos(\alpha + \beta) = \cos\alpha\cos\beta - \sin\
 **Solution:**
 Let $\hat{a} = \overrightarrow{OA}$ and $\hat{b} = \overrightarrow{OB}$ be the unit vectors which make angles $\alpha$ and $\beta$, respectively, with the positive $x$-axis, where $A$ and $B$ are as in Fig. 6.8. Draw $AL$ and $BM$ perpendicular to the $x$-axis.
 
-![Fig. 6.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.8](fig_6.1.png)
 *Fig. 6.8*
 
 Then $|\overrightarrow{OL}| = |\overrightarrow{OA}|\cos\alpha = \cos\alpha$, $|\overrightarrow{LA}| = |\overrightarrow{OA}|\sin\alpha = \sin\alpha$.
@@ -277,7 +277,7 @@ $$\frac{a}{\sin A} = \frac{b}{\sin B} = \frac{c}{\sin C}$$
 **Solution:**
 With usual notations in triangle $ABC$, we have $\overrightarrow{BC} = \vec{a}$, $\overrightarrow{CA} = \vec{b}$, and $\overrightarrow{AB} = \vec{c}$. Then $|\overrightarrow{BC}| = a$, $|\overrightarrow{CA}| = b$, and $|\overrightarrow{AB}| = c$.
 
-![Fig. 6.9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.9](fig_6.1.png)
 *Fig. 6.9*
 
 Since in $\Delta ABC$, $\overrightarrow{BC} + \overrightarrow{CA} + \overrightarrow{AB} = \vec{0}$, we have $\overrightarrow{BC} \times (\overrightarrow{BC} + \overrightarrow{CA} + \overrightarrow{AB}) = \vec{0}$.
@@ -299,7 +299,7 @@ Prove by vector method that $\sin(\alpha - \beta) = \sin\alpha\cos\beta - \cos\a
 **Solution:**
 Let $\hat{a} = \overrightarrow{OA}$ and $\hat{b} = \overrightarrow{OB}$ be the unit vectors making angles $\alpha$ and $\beta$ respectively, with the positive $x$-axis, where $A$ and $B$ are as shown in Fig. 6.10. Then, we get $\hat{a} = \cos\alpha\hat{i} + \sin\alpha\hat{j}$ and $\hat{b} = \cos\beta\hat{i} + \sin\beta\hat{j}$.
 
-![Fig. 6.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.10](fig_6.1.png)
 *Fig. 6.10*
 
 The angle between $\hat{a}$ and $\hat{b}$ is $\alpha - \beta$ and the vectors $\hat{b}, \hat{a}, \hat{k}$ form a right-handed system.
@@ -320,7 +320,7 @@ If $D$ is the midpoint of the side $BC$ of a triangle $ABC$, show by vector meth
 **Solution:**
 Let $A$ be the origin, $\vec{b}$ be the position vector of $B$, and $\vec{c}$ be the position vector of $C$. Now $D$ is the midpoint of $BC$, and so the position vector of $D$ is $\frac{\vec{b} + \vec{c}}{2}$.
 
-![Fig. 6.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.11](fig_6.1.png)
 *Fig. 6.11*
 
 Therefore, we have:
@@ -341,7 +341,7 @@ Prove by vector method that the perpendiculars (altitudes) from the vertices to 
 **Solution:**
 Consider a triangle $ABC$ in which the two altitudes $AD$ and $BE$ intersect at $O$. Let $CO$ be produced to meet $AB$ at $F$. We take $O$ as the origin and let $\overrightarrow{OA} = \vec{a}$, $\overrightarrow{OB} = \vec{b}$ and $\overrightarrow{OC} = \vec{c}$.
 
-![Fig. 6.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.12](fig_6.1.png)
 *Fig. 6.12*
 
 Since $\overrightarrow{AD}$ is perpendicular to $\overrightarrow{BC}$, we have $\overrightarrow{OA}$ is perpendicular to $\overrightarrow{BC}$, and hence we get $\overrightarrow{OA} \cdot \overrightarrow{BC} = 0$.
@@ -359,7 +359,7 @@ In triangle $ABC$, the points $D, E, F$ are the midpoints of the sides $BC, CA$,
 **Solution:**
 In triangle $ABC$, consider $A$ as the origin. Then the position vectors of $D, E, F$ are given by $\frac{\overrightarrow{AB} + \overrightarrow{AC}}{2}$, $\frac{\overrightarrow{AC}}{2}$, $\frac{\overrightarrow{AB}}{2}$ respectively.
 
-![Fig. 6.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.13](fig_6.1.png)
 *Fig. 6.13*
 
 Since $|\overrightarrow{AB} \times \overrightarrow{AC}|$ is the area of the parallelogram formed by the two vectors $\overrightarrow{AB}, \overrightarrow{AC}$ as adjacent sides, the area of $\Delta ABC$ is $\frac{1}{2}|\overrightarrow{AB} \times \overrightarrow{AC}|$. Similarly, considering $\Delta DEF$, we have:
@@ -373,7 +373,7 @@ $$= \frac{1}{2}\left|\left(-\frac{\overrightarrow{AB}}{2}\right) \times \left(-\
 #### Definition 6.2
 If $\vec{d}$ is the displacement vector of a particle moved from a point to another point after applying a constant force $\vec{F}$ on the particle, then the **work done** by the force on the particle is $w = \vec{F} \cdot \vec{d}$.
 
-![Fig. 6.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.14](fig_6.1.png)
 *Fig. 6.14*
 
 If the force makes an acute angle, perpendicular angle, or an obtuse angle with the displacement, the work done by the force is positive, zero, and negative respectively.
@@ -405,7 +405,7 @@ So, $\lambda = -4$.
 #### Definition 6.3
 If a force $\vec{F}$ is applied on a particle at a point with position vector $\vec{r}$, then the **torque** or **moment** on the particle is given by $\vec{t} = \vec{r} \times \vec{F}$. The torque is also called the rotational force.
 
-![Fig. 6.15 Merry-go-round](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.15 Merry-go-round](fig_6.1.png)
 *Merry-go-round — Fig. 6.15*
 
 #### Example 6.11
@@ -414,7 +414,7 @@ Find the magnitude and the direction cosines of the torque about the point $(2, 
 **Solution:**
 Let $A$ be the point $(2, 0, -1)$. Then the position vector of $A$ is $\overrightarrow{OA} = 2\hat{i} - \hat{k}$, and therefore $\vec{r} = \overrightarrow{AO} = -2\hat{i} + \hat{k}$.
 
-![Fig. 6.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.16](fig_6.1.png)
 *Fig. 6.16*
 
 Then the given force is $\vec{F} = 2\hat{i} + \hat{j} - \hat{k}$. So, the torque is:
@@ -455,7 +455,7 @@ For a given set of three vectors $\vec{a}, \vec{b}$, and $\vec{c}$, the scalar $
 ### Geometrical interpretation of scalar triple product
 Geometrically, the absolute value of the scalar triple product $(\vec{a} \times \vec{b}) \cdot \vec{c}$ is the volume of the parallelepiped formed by using the three vectors $\vec{a}, \vec{b}$, and $\vec{c}$ as co-terminus edges. Indeed, the magnitude of the vector $(\vec{a} \times \vec{b})$ is the area of the parallelogram formed by using $\vec{a}$ and $\vec{b}$; and the direction of the vector $(\vec{a} \times \vec{b})$ is perpendicular to the plane parallel to both $\vec{a}$ and $\vec{b}$.
 
-![Fig. 6.17](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.17](fig_6.1.png)
 *Fig. 6.17*
 
 Therefore, $|(\vec{a} \times \vec{b}) \cdot \vec{c}| = |\vec{a} \times \vec{b}||\vec{c}||\cos\theta|$, where $\theta$ is the angle between $\vec{a} \times \vec{b}$ and $\vec{c}$.
@@ -645,7 +645,7 @@ Therefore, $(\vec{a} \times \vec{b}) \times \vec{c} \neq \vec{a} \times (\vec{b}
 
 #### 6.7.2 A point on the straight line and the direction of the straight line are given
 
-![Fig. 6.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.18](fig_6.1.png)
 *Fig. 6.18*
 
 * **Parametric form of vector equation (Theorem 6.11):**
@@ -657,7 +657,7 @@ Therefore, $(\vec{a} \times \vec{b}) \times \vec{c} \neq \vec{a} \times (\vec{b}
 
 #### 6.7.3 Straight Line passing through two given points
 
-![Fig. 6.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.19](fig_6.1.png)
 *Fig. 6.19*
 
 * **Parametric form of vector equation (Theorem 6.12):**
@@ -693,22 +693,22 @@ Therefore, $(\vec{a} \times \vec{b}) \times \vec{c} \neq \vec{a} \times (\vec{b}
 
 ### 6.7.6 Shortest distance between two straight lines
 
-![Fig. 6.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.20](fig_6.1.png)
 *Fig. 6.20*
 
 * **Theorem 6.13 (Parallel lines):** The shortest distance between $\vec{r} = \vec{a} + s\vec{b}$ and $\vec{r} = \vec{c} + t\vec{b}$ is:
   $$d = \frac{|(\vec{c} - \vec{a}) \times \vec{b}|}{|\vec{b}|}, \quad |\vec{b}| \neq 0$$
 
-![Fig. 6.21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.21](fig_6.1.png)
 *Fig. 6.21*
 
 * **Theorem 6.14 (Skew lines):** The shortest distance between $\vec{r} = \vec{a} + s\vec{b}$ and $\vec{r} = \vec{c} + t\vec{d}$ is:
   $$\delta = \frac{|(\vec{c} - \vec{a}) \cdot (\vec{b} \times \vec{d})|}{|\vec{b} \times \vec{d}|}, \quad |\vec{b} \times \vec{d}| \neq 0$$
 
-![Fig. 6.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.22](fig_6.1.png)
 *Fig. 6.22*
 
-![Fig. 6.23](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.23](fig_6.1.png)
 *Fig. 6.23*
 
 ---
@@ -730,20 +730,20 @@ Therefore, $(\vec{a} \times \vec{b}) \times \vec{c} \neq \vec{a} \times (\vec{b}
 * **Vector form:** $\vec{r} \cdot \hat{d} = p$
 * **Cartesian form:** $lx + my + nz = p$
 
-![Fig. 6.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.24](fig_6.1.png)
 *Fig. 6.24*
 
 ### 6.8.2 Perpendicular to a vector and passing through a given point
 * **Vector form:** $(\vec{r} - \vec{a}) \cdot \vec{n} = 0$
 * **Cartesian form:** $a(x - x_1) + b(y - y_1) + c(z - z_1) = 0$
 
-![Fig. 6.25](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.25](fig_6.1.png)
 *Fig. 6.25*
 
 ### 6.8.3 Intercept form
 $$\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1$$
 
-![Fig. 6.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.26](fig_6.1.png)
 *Fig. 6.26*
 
 ### 6.8.4 Passing through three non-collinear points (Theorem 6.17)
@@ -752,28 +752,28 @@ $$\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1$$
 * **Cartesian form:**
   $$\begin{vmatrix} x - x_1 & y - y_1 & z - z_1 \\ x_2 - x_1 & y_2 - y_1 & z_2 - z_1 \\ x_3 - x_1 & y_3 - y_1 & z_3 - z_1 \end{vmatrix} = 0$$
 
-![Fig. 6.27](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.27](fig_6.1.png)
 *Fig. 6.27*
 
-![Fig. 6.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.28](fig_6.1.png)
 *Fig. 6.28*
 
 ### 6.8.10 Angle between two planes (Theorem 6.18 & 6.19)
 $$\theta = \cos^{-1}\left(\frac{|\vec{n}_1 \cdot \vec{n}_2|}{|\vec{n}_1||\vec{n}_2|}\right)$$
 
-![Fig. 6.30](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.30](fig_6.1.png)
 *Fig. 6.30*
 
 ### 6.8.11 Angle between a line and a plane
 $$\theta = \sin^{-1}\left(\frac{|\vec{b} \cdot \vec{n}|}{|\vec{b}||\vec{n}|}\right)$$
 
-![Fig. 6.31](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.31](fig_6.1.png)
 *Fig. 6.31*
 
 ### 6.8.12 Distance of a point from a plane (Theorem 6.20)
 $$\delta = \frac{|\vec{u} \cdot \vec{n} - p|}{|\vec{n}|} = \frac{|ax_1 + by_1 + cz_1 - p|}{\sqrt{a^2 + b^2 + c^2}}$$
 
-![Fig. 6.32](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.32](fig_6.1.png)
 *Fig. 6.32*
 
 ### 6.8.13 Distance between two parallel planes (Theorem 6.21)
@@ -783,7 +783,7 @@ $$\delta = \frac{|d_1 - d_2|}{\sqrt{a^2 + b^2 + c^2}}$$
 
 ## 6.9 Image of a Point in a Plane
 
-![Fig. 6.35](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.35](fig_6.1.png)
 *Fig. 6.35*
 
 The position vector of the image $A'(\vec{v})$ of a point $A(\vec{u})$ in the plane $\vec{r} \cdot \vec{n} = p$ is:
@@ -793,7 +793,7 @@ $$\vec{v} = \vec{u} + \frac{2[p - (\vec{u} \cdot \vec{n})]}{|\vec{n}|^2}\vec{n}$
 
 ## 6.10 Meeting Point of a Line and a Plane
 
-![Fig. 6.36](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 6.36](fig_6.1.png)
 *Fig. 6.36*
 
 ### Theorem 6.23

@@ -125,7 +125,7 @@ references:
   
 > "Nothing takes place in the world whose meaning is not that of some maximum or minimum" — **Leonhard Euler**
   
-![Rudolf Otto Sigismund Lipschitz](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Rudolf Otto Sigismund Lipschitz](fig_7.1.png)  
 *Rudolf Otto Sigismund Lipschitz (1832–1903)*
   
 ## 7.1 Introduction
@@ -152,7 +152,7 @@ Upon completion of this chapter, students will be able to:
   
 **Slope or Gradient of a line:** For any non-vertical line $l$, the ratio of the vertical length to the horizontal length is constant and is denoted by $m$. The line is increasing if $m > 0$ and decreasing if $m < 0$.
   
-![Fig. 7.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.1](fig_7.1.png)  
 *Fig. 7.1*
   
 **Slope or Gradient of a curve:** For a curve $y = f(x)$, the slope of the secant line joining $(x, f(x))$ and $(x + h, f(x + h))$ is the Newton quotient:
@@ -163,7 +163,7 @@ Taking the limit as $h \to 0$:
   
 $$\lim_{h \to 0} \frac{f(x + h) - f(x)}{h} = f'(x) = \frac{dy}{dx} = \tan\theta \tag{2}$$
   
-![Fig. 7.2: Slope of a curve tan(θ)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.2: Slope of a curve tan(θ)](fig_7.1.png)  
 *Fig. 7.2: Slope of a curve $\tan\theta$*
   
 #### Example 7.1
@@ -197,13 +197,13 @@ where $g = 9.8\text{ m/s}^2$ or $32\text{ ft/s}^2$.
   
 ### 7.2.3 Related Rates
   
-![Fig. 7.4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.4](fig_7.1.png)  
 *Fig. 7.4: $V = \frac{4}{3}\pi r^3$*
   
-![Fig. 7.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.5](fig_7.1.png)  
 *Fig. 7.5*
   
-![Fig. 7.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.6](fig_7.1.png)  
 *Fig. 7.6*
   
 #### Example 7.10 (Two-variable related rate problem)
@@ -228,16 +228,16 @@ $c^2 = a^2 + b^2 \implies c' = \frac{aa' + bb'}{\sqrt{a^2 + b^2}} = \frac{(10 \t
   
 ### 7.2.4 Equations of Tangent and Normal
   
-![Fig. 7.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.7](fig_7.1.png)  
 *Fig. 7.7: Curve, Tangent, and Normal*
   
 * **Tangent at $(a, b)$:** $y - b = \left(\frac{dy}{dx}\right)_{(a,b)} (x - a)$
 * **Normal at $(a, b)$:** $y - b = -\frac{1}{\left(\frac{dy}{dx}\right)_{(a,b)}} (x - a)$
   
-![Fig. 7.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.8](fig_7.1.png)  
 *Fig. 7.8: $y = x^2 + 3x - 2$*
   
-![Fig. 7.9: Lissajous curve](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.9: Lissajous curve](fig_7.1.png)  
 *Fig. 7.9: Lissajous curve $x = 2\cos 3t$, $y = 3\sin 2t$*
   
 ### 7.2.5 Angle Between Two Curves
@@ -246,10 +246,10 @@ $$\tan\theta = \left\vert \frac{m_1 - m_2}{1 + m_1 m_2} \right\vert \tag{3}$$
   
 * Parallel if $m_1 = m_2$; Orthogonal (perpendicular) if $m_1 m_2 = -1$.
   
-![Fig. 7.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.10](fig_7.1.png)  
 *Fig. 7.10: $y = x^2$ and $y = (x - 3)^2$*
   
-![Fig. 7.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.11](fig_7.1.png)  
 *Fig. 7.11: $y = x^2$ and $x = y^2$*
   
 ### EXERCISE 7.2
@@ -277,7 +277,7 @@ If $f$ is continuous on $[a, b]$ and $c$ is between $f(a)$ and $f(b)$ inclusive,
   
 If $f(x)$ is continuous on $[a, b]$, differentiable on $(a, b)$, and $f(a) = f(b)$, then there exists at least one point $c \in (a, b)$ such that $f'(c) = 0$.
   
-![Fig. 7.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.12](fig_7.1.png)  
 *Fig. 7.12: Rolle's Theorem*
   
 ### 7.3.2 Lagrange's Mean Value Theorem
@@ -288,10 +288,10 @@ If $f(x)$ is continuous on $[a, b]$ and differentiable on $(a, b)$, then there e
   
 $$f'(c) = \frac{f(b) - f(a)}{b - a} \tag{6}$$
   
-![Fig. 7.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.13](fig_7.1.png)  
 *Fig. 7.13: Lagrange's Mean Value Theorem*
   
-![Fig. 7.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.14](fig_7.1.png)  
 *Fig. 7.14: Geometrical meaning of MVT*
   
 ### EXERCISE 7.3
@@ -356,30 +356,30 @@ Evaluate using L'Hôpital's Rule if necessary:
   
 ### 7.6.2 Absolute Maxima and Minima
   
-![Fig. 7.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.15](fig_7.1.png)  
 *Fig. 7.15*
   
-![Fig. 7.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.16](fig_7.1.png)  
 *Fig. 7.16*
   
-![Fig. 7.17](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.17](fig_7.1.png)  
 *Fig. 7.17*
   
-![Fig. 7.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.18](fig_7.1.png)  
 *Fig. 7.18*
   
-![Fig. 7.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.19](fig_7.1.png)  
 *Fig. 7.19*
   
 ### 7.6.4 First Derivative Test
   
-![Fig. 7.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.20](fig_7.1.png)  
 *Fig. 7.20: First Derivative Test*
   
-![Fig. 7.21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.21](fig_7.1.png)  
 *Fig. 7.21: $f(x) = x^{2/3}$*
   
-![Fig. 7.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.22](fig_7.1.png)  
 *Fig. 7.22: $f(x) = \frac{x}{1+x^2}$*
   
 ### EXERCISE 7.6
@@ -389,19 +389,19 @@ Evaluate using L'Hôpital's Rule if necessary:
   
 ## 7.7 Applications of Second Derivative
   
-![Fig. 7.23](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.23](fig_7.1.png)  
 *Fig. 7.23: Concave Down and Concave Up*
   
 * **Concave up:** $f''(x) > 0$; **Concave down:** $f''(x) < 0$.
 * **Point of inflection:** where concavity changes.
   
-![Fig. 7.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.24](fig_7.1.png)  
 *Fig. 7.24*
   
-![Fig. 7.25](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.25](fig_7.1.png)  
 *Fig. 7.25: $y = 3 + \sin x$*
   
-![Fig. 7.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.26](fig_7.1.png)  
 *Fig. 7.26: $f(x) = 4x^6 - 6x^4$*
   
 ### EXERCISE 7.7
@@ -412,10 +412,10 @@ Evaluate using L'Hôpital's Rule if necessary:
   
 ## 7.8 Applications in Optimization
   
-![Fig. 7.27](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.27](fig_7.1.png)  
 *Fig. 7.27*
   
-![Fig. 7.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.28](fig_7.1.png)  
 *Fig. 7.28*
   
 ### EXERCISE 7.8
@@ -435,36 +435,36 @@ Evaluate using L'Hôpital's Rule if necessary:
   
 ## 7.9 Symmetry and Asymptotes
   
-![Fig. 7.29](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.29](fig_7.1.png)  
 *Fig. 7.29: $y = x$*
   
-![Fig. 7.30](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.30](fig_7.1.png)  
 *Fig. 7.30: $y = x^2$*
   
-![Fig. 7.31](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.31](fig_7.1.png)  
 *Fig. 7.31: $x = y^2$*
   
-![Fig. 7.32](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.32](fig_7.1.png)  
 *Fig. 7.32: $y = \frac{1}{x}$*
   
-![Fig. 7.33](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.33](fig_7.1.png)  
 *Fig. 7.33: Slant asymptote $y = x - 11$*
   
-![Fig. 7.34](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.34](fig_7.1.png)  
 *Fig. 7.34*
   
 ## 7.10 Sketching of Curves
   
-![Fig. 7.35](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.35](fig_7.1.png)  
 *Fig. 7.35: $y = x^2 - x - 6$*
   
-![Fig. 7.36](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.36](fig_7.1.png)  
 *Fig. 7.36: $y = x^3 - 6x - 9$*
   
-![Fig. 7.37](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.37](fig_7.1.png)  
 *Fig. 7.37: $y = \frac{x^2 - 3x}{x - 1}$*
   
-![Fig. 7.38](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)  
+![Fig. 7.38](fig_7.1.png)  
 *Fig. 7.38: $y = \frac{3x}{x^2 - 1}$*
   
 ### EXERCISE 7.9

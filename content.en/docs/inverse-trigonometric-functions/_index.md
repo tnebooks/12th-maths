@@ -64,7 +64,7 @@ references:
 
 In everyday life, indirect measurement is used to obtain solutions to problems that are impossible to solve using measurement tools. Trigonometry helps us to find measurements like heights of mountains and tall buildings without using measurement tools. Trigonometric functions and their inverse trigonometric functions are widely used in engineering and in other sciences including physics.
 
-![John F.W. Herschel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![John F.W. Herschel](fig_4.1.png)
 
 They are useful not only in solving triangles, given the length of two sides of a right triangle, but also they help us in evaluating a certain type of integrals, such as $\int \frac{1}{\sqrt{a^2 - x^2}}\,dx$ and $\int \frac{1}{x^2 + a^2}\,dx$. The symbol $\sin^{-1}x$ denoting the inverse trigonometric function $\arcsin(x)$ of sine function was introduced by the British mathematician **John F.W. Herschel** (1792–1871). For his work along with his father, he was presented with the Gold Medal of the Royal Astronomical Society in 1826.
 
@@ -75,7 +75,7 @@ Let us consider some simple situations where inverse trigonometric functions are
 ### Illustration-1 (Slope problem)
 Consider a straight line $y = mx + b$. Let us find the angle made by the line with $x$-axis in terms of slope $m$. The slope or gradient $m$ is defined as the rate of change of a function, usually calculated by $m = \frac{\Delta y}{\Delta x}$.
 
-![Fig. 4.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.1](fig_4.1.png)
 *Fig. 4.1*
 
 From right triangle (Fig. 4.1), $\tan \theta = \frac{\Delta y}{\Delta x}$. Thus, $\tan \theta = m$. In order to solve for $\theta$, we need the inverse trigonometric function called "inverse tangent function".
@@ -85,13 +85,13 @@ Suppose that a movie theatre has a screen of $7$ metres tall. When someone sits 
 $$\theta(x) = \tan^{-1}\left(\frac{9}{x}\right) - \tan^{-1}\left(\frac{2}{x}\right)$$
 Observe that the viewing angle $\theta$ is a function of $x$.
 
-![Fig. 4.2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.2](fig_4.1.png)
 *Fig. 4.2*
 
 ### Illustration-3 (Drawbridge)
 Assume that there is a double-leaf drawbridge as shown in Fig. 4.3. Each leaf of the bridge is $40$ metres long. A ship of $33$ metres wide needs to pass through the bridge. Inverse trigonometric function helps us to find the minimum angle $\theta$ so that each leaf of the bridge should be opened in order to ensure that the ship will pass through the bridge.
 
-![Fig. 4.3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.3](fig_4.1.png)
 *Fig. 4.3*
 
 In class XI, we have discussed trigonometric functions of real numbers using unit circle, where the angles are in radian measure. In this chapter, we shall study the inverse trigonometric functions, their graphs and properties. In our discussion, as usual $\mathbb{R}$ and $\mathbb{Z}$ stand for the set of all real numbers and all integers, respectively. Let us recall the definition of periodicity, domain and range of six trigonometric functions.
@@ -176,12 +176,12 @@ The graph of the sine function is the graph of $y = \sin x$, where $x$ is a real
 
 It is clear that the graph of $y = \sin x$, $0 \le x \le 2\pi$, begins at the origin. As $x$ increases from $0$ to $\frac{\pi}{2}$, the value of $y = \sin x$ increases from $0$ to $1$. As $x$ increases from $\frac{\pi}{2}$ to $\frac{3\pi}{2}$, the value of $y$ decreases from $1$ to $0$ and then to $-1$. As $x$ increases from $\frac{3\pi}{2}$ to $2\pi$, the value of $y$ increases from $-1$ to $0$. Plot the points listed in the table and connect them with a smooth curve. The portion of the graph is shown in Fig. 4.4.
 
-![Fig. 4.4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.4](fig_4.1.png)
 *Fig. 4.4: $y = \sin x$ in $[0, 2\pi]$*
 
 The entire graph of $y = \sin x$, $x \in \mathbb{R}$ consists of repetitions of the above portion on either side of the interval $[0, 2\pi]$ as $y = \sin x$ is periodic with period $2\pi$. The graph of sine function is shown in Fig. 4.5. The portion of the curve corresponding to $0$ to $2\pi$ is called a **cycle**. Its amplitude is $1$.
 
-![Fig. 4.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.5](fig_4.1.png)
 *Fig. 4.5: $y = \sin x, x \in \mathbb{R}$*
 
 > **Note**
@@ -225,7 +225,7 @@ The inverse sine function, $\sin^{-1}: [-1, 1] \to \left[-\frac{\pi}{2}, \frac{\
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | $y = \sin^{-1} x$ | $-\frac{\pi}{2}$ | $-\frac{\pi}{4}$ | $0$ | $\frac{\pi}{4}$ | $\frac{\pi}{2}$ |
 
-![Fig. 4.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.6](fig_4.1.png)
 *Fig. 4.6: $y = \sin^{-1} x$*
 
 > **Note**
@@ -236,7 +236,7 @@ The inverse sine function, $\sin^{-1}: [-1, 1] \to \left[-\frac{\pi}{2}, \frac{\
 
 We depict the graphs of both $y = \sin x$, $-\frac{\pi}{2} \le x \le \frac{\pi}{2}$ and $y = \sin^{-1} x$, $-1 \le x \le 1$ together for a better understanding.
 
-![Fig. 4.7, 4.8, 4.9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.7, 4.8, 4.9](fig_4.1.png)
 *Fig. 4.7: $y = \sin x$ in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$, Fig. 4.8: $y = \sin^{-1} x$, Fig. 4.9: Reflection across $y = x$*
 
 Fig. 4.9 illustrates that the graph of $y = \sin^{-1} x$ is the mirror image of the graph of $y = \sin x$, $-\frac{\pi}{2} \le x \le \frac{\pi}{2}$, in the line $y = x$ and also shows that the sine function and the inverse sine function are symmetric with respect to the origin.
@@ -316,12 +316,12 @@ The graph of cosine function is the graph of $y = \cos x$, where $x$ is a real n
 
 The table shows that the graph of $y = \cos x$, $0 \le x \le 2\pi$, begins at $(0, 1)$. As $x$ increases from $0$ to $\pi$, the value of $y = \cos x$ decreases from $1$ to $-1$. As $x$ increases from $\pi$ to $2\pi$, the value of $y$ increases from $-1$ to $1$. Plot the points listed in the table and connect them with a smooth curve. The portion of the graph is shown in Fig. 4.10.
 
-![Fig. 4.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.10](fig_4.1.png)
 *Fig. 4.10: $y = \cos x$ in $[0, 2\pi]$*
 
 The graph of $y = \cos x$, $x \in \mathbb{R}$ consists of repetitions of the above portion on either side of the interval $[0, 2\pi]$ and is shown in Fig. 4.11. From the graph of cosine function, observe that $\cos x$ is positive in the first quadrant (for $0 \le x \le \frac{\pi}{2}$), negative in the second quadrant (for $\frac{\pi}{2} < x \le \pi$) and third quadrant (for $\pi < x < \frac{3\pi}{2}$), and again it is positive in the fourth quadrant (for $\frac{3\pi}{2} < x < 2\pi$).
 
-![Fig. 4.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.11](fig_4.1.png)
 *Fig. 4.11: $y = \cos x, x \in \mathbb{R}$*
 
 > **Note**
@@ -363,7 +363,7 @@ $$y = 2.8 + 1.4\cos\left(\frac{\pi}{6}t - \frac{\pi}{3}\right)$$
 A point rotates around a circle with centre at origin and radius $4$. We can obtain the $y$-coordinate of the point as a function of the angle of rotation.
 For a point on a circle with centre at the origin and radius $a$, the $y$-coordinate of the point is $y = a\sin \theta$, where $\theta$ is the angle of rotation. In this case, we get the equation $y(\theta) = 4\sin \theta$, where $\theta$ is in radian, the amplitude is $4$ and the period is $2\pi$. The amplitude $4$ causes a vertical stretch of the $y$-values of the function $\sin \theta$ by a factor of $4$.
 
-![Fig. 4.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.12](fig_4.1.png)
 *Fig. 4.12: $y = 4\sin \theta$*
 
 ### 4.4.3 The inverse cosine function and its properties
@@ -390,7 +390,7 @@ The inverse cosine function $\cos^{-1}: [-1, 1] \to [0, \pi]$, receives a real n
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | $y = \cos^{-1} x$ | $\pi$ | $\frac{3\pi}{4}$ | $\frac{\pi}{2}$ | $\frac{\pi}{4}$ | $0$ |
 
-![Fig. 4.13 and 4.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.13 and 4.14](fig_4.1.png)
 *Fig. 4.13: $y = \cos x$ in $[0, \pi]$, Fig. 4.14: $y = \cos^{-1} x$*
 
 > **Note**
@@ -467,12 +467,12 @@ Graph of the tangent function is useful to find the values of the function over 
 
 Now, plot the points and connect them with a smooth curve for a partial graph of $y = \tan x$, where $-\frac{\pi}{2} < x < \frac{\pi}{2}$. If $x$ is close to $\frac{\pi}{2}$ but remains less than $\frac{\pi}{2}$, then $\sin x$ will be close to $1$ and $\cos x$ will be positive and close to $0$. So, as $x$ approaches $\frac{\pi}{2}$, the ratio $\frac{\sin x}{\cos x}$ is positive and large and thus approaching $\infty$. Therefore, the line $x = \frac{\pi}{2}$ is a vertical asymptote to the graph. Similarly, if $x$ is approaching $-\frac{\pi}{2}$, the ratio $\frac{\sin x}{\cos x}$ is negative and large in magnitude and thus approaching $-\infty$. So, the line $x = -\frac{\pi}{2}$ is also a vertical asymptote to the graph. Hence, we get a branch of the graph of $y = \tan x$ for $-\frac{\pi}{2} < x < \frac{\pi}{2}$ as shown in Fig. 4.15. The interval $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ is called the **principal domain** of $y = \tan x$.
 
-![Fig. 4.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.15](fig_4.1.png)
 *Fig. 4.15: $y = \tan x$ in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$*
 
 Since the tangent function is defined for all real numbers except at $x = (2n+1)\frac{\pi}{2}, n \in \mathbb{Z}$, and is increasing, we have vertical asymptotes $x = (2n+1)\frac{\pi}{2}, n \in \mathbb{Z}$. As branches of $y = \tan x$ are symmetric with respect to $x = n\pi, n \in \mathbb{Z}$, the entire graph of $y = \tan x$ is shown in Fig. 4.16.
 
-![Fig. 4.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.16](fig_4.1.png)
 *Fig. 4.16: $y = \tan x$*
 
 > **Note**
@@ -511,7 +511,7 @@ $y = \tan^{-1} x$ is a function with the entire real line $(-\infty, \infty)$ as
 
 Fig. 4.17 and Fig. 4.18 show the graphs of $y = \tan x$ in the domain $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ and $y = \tan^{-1} x$ in the domain $(-\infty, \infty)$, respectively.
 
-![Fig. 4.17 and 4.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.17 and 4.18](fig_4.1.png)
 *Fig. 4.17: $y = \tan x$ in $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$, Fig. 4.18: $y = \tan^{-1} x$*
 
 > **Note**
@@ -587,7 +587,7 @@ In the interval $(0, 2\pi)$, the cosecant function is continuous everywhere exce
 
 The graph of $y = \operatorname{cosec} x$, $x \in (0, 2\pi) \setminus \{\pi\}$ is shown in Fig. 4.19. This portion of the graph is repeated for the intervals $\dots, (-4\pi, -2\pi) \setminus \{-3\pi\}, (-2\pi, 0) \setminus \{-\pi\}, (2\pi, 4\pi) \setminus \{3\pi\}, (4\pi, 6\pi) \setminus \{5\pi\}, \dots$. The entire graph of $y = \operatorname{cosec} x$ is shown in Fig. 4.20.
 
-![Fig. 4.19 and 4.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.19 and 4.20](fig_4.1.png)
 *Fig. 4.19: $y = \operatorname{cosec} x$ in $(0, 2\pi)$, Fig. 4.20: $y = \operatorname{cosec} x$*
 
 ### 4.6.2 The inverse cosecant function
@@ -601,7 +601,7 @@ The inverse cosecant function, $y = \operatorname{cosec}^{-1} x$ is a function w
 
 Fig. 4.21 and Fig. 4.22 show the graphs of cosecant function in the principal domain and the inverse cosecant function in the corresponding domain respectively.
 
-![Fig. 4.21 and 4.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.21 and 4.22](fig_4.1.png)
 *Fig. 4.21: $y = \operatorname{cosec} x$ in $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right] \setminus \{0\}$, Fig. 4.22: $y = \operatorname{cosec}^{-1} x$*
 
 ---
@@ -617,7 +617,7 @@ For $0 \le x \le 2\pi$, $x \ne \frac{\pi}{2}, \frac{3\pi}{2}$, the secant functi
 
 As $y = \sec x$ is periodic with period $2\pi$, the same segment of the graph for $0 \le x \le 2\pi, x \ne \frac{\pi}{2}, \frac{3\pi}{2}$ is repeated in $\dots, [-4\pi, -2\pi] \setminus \{-\frac{7\pi}{2}, -\frac{5\pi}{2}\}, [-2\pi, 0] \setminus \{-\frac{3\pi}{2}, -\frac{\pi}{2}\}, [2\pi, 4\pi] \setminus \{\frac{5\pi}{2}, \frac{7\pi}{2}\}, [4\pi, 6\pi] \setminus \{\frac{9\pi}{2}, \frac{11\pi}{2}\}, \dots$. The entire graph of $y = \sec x$ is shown in Fig. 4.24.
 
-![Fig. 4.23 and 4.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.23 and 4.24](fig_4.1.png)
 *Fig. 4.23: $y = \sec x$ in $[0, 2\pi]$, Fig. 4.24: $y = \sec x$*
 
 ### 4.7.2 Inverse secant function
@@ -631,7 +631,7 @@ The inverse secant function, $y = \sec^{-1} x$ is a function whose domain is $\m
 
 Fig. 4.25 and Fig. 4.26 are the graphs of the secant function in the principal domain and the inverse secant function in the corresponding domain, respectively.
 
-![Fig. 4.25 and 4.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.25 and 4.26](fig_4.1.png)
 *Fig. 4.25: $y = \sec x$ in $[0, \pi] \setminus \{\frac{\pi}{2}\}$, Fig. 4.26: $y = \sec^{-1} x$*
 
 > **Remark**
@@ -650,7 +650,7 @@ The cotangent function is continuous on the set $(0, 2\pi) \setminus \{\pi\}$. L
 
 The graph of $y = \cot x$, $x \in (0, 2\pi) \setminus \{\pi\}$ is shown in Fig. 4.27. The same segment of the graph of cotangent for $(0, 2\pi) \setminus \{\pi\}$ is repeated for $(2\pi, 4\pi) \setminus \{3\pi\}, (4\pi, 6\pi) \setminus \{5\pi\}, \dots$, and for $\dots, (-4\pi, -2\pi) \setminus \{-3\pi\}, (-2\pi, 0) \setminus \{-\pi\}$. The entire graph of cotangent function with domain $\mathbb{R} \setminus \{n\pi: n \in \mathbb{Z}\}$ is shown in Fig. 4.28.
 
-![Fig. 4.27 and 4.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.27 and 4.28](fig_4.1.png)
 *Fig. 4.27: $y = \cot x$ in $(0, 2\pi) \setminus \{\pi\}$, Fig. 4.28: $y = \cot x$*
 
 ### 4.8.2 Inverse cotangent function
@@ -664,7 +664,7 @@ The inverse cotangent function, $y = \cot^{-1} x$ is a function whose domain is 
 
 Fig. 4.29 and Fig. 4.30 show the cotangent function in the principal domain and the inverse cotangent function in the corresponding domain, respectively.
 
-![Fig. 4.29 and 4.30](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 4.29 and 4.30](fig_4.1.png)
 *Fig. 4.29: $y = \cot x$ in $(0, \pi)$, Fig. 4.30: $y = \cot^{-1} x$*
 
 ---
@@ -714,7 +714,7 @@ By definition, $\cot^{-1} x \in (0, \pi)$. Therefore, $\cot^{-1}\left(\frac{1}{7
 But $\cot^{-1}\left(\frac{1}{7}\right) = \theta$ implies $\cot \theta = \frac{1}{7}$ and hence $\tan \theta = 7$ and $\theta$ is acute.
 Using $\tan \theta = \frac{7}{1}$, we construct a right triangle as shown. Then, we have $\cos \theta = \frac{1}{5\sqrt{2}}$.
 
-![Right triangle for Example 4.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Right triangle for Example 4.14](fig_4.1.png)
 
 #### Example 4.15
 Show that $\cot^{-1}\left(\frac{1}{\sqrt{x^2 - 1}}\right) = \sec^{-1} x$, $|x| > 1$.
@@ -724,7 +724,7 @@ Let $\cot^{-1}\left(\frac{1}{\sqrt{x^2 - 1}}\right) = \alpha$. Then, $\cot \alph
 We construct a right triangle with the given data. From the triangle, $\sec \alpha = \frac{x}{1} = x$. Thus, $\alpha = \sec^{-1} x$.
 Hence, $\cot^{-1}\left(\frac{1}{\sqrt{x^2 - 1}}\right) = \sec^{-1} x$, $|x| > 1$.
 
-![Right triangle for Example 4.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Right triangle for Example 4.15](fig_4.1.png)
 
 ### EXERCISE 4.4
 1. Find the principal value of:
@@ -1045,7 +1045,7 @@ Thus, $\cos\left(\sin^{-1}\left(\frac{x}{\sqrt{1 + x^2}}\right)\right) = \frac{1
 Let $\cot^{-1}\left(\frac{3}{4}\right) = \theta$. Then $\cot \theta = \frac{3}{4}$ and so $\theta$ is acute.
 From the diagram, we get $\sin\left\{\cot^{-1}\left(\frac{3}{4}\right)\right\} = \sin \theta = \frac{4}{5}$. ... (2)
 
-![Right triangle for Example 4.29](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Right triangle for Example 4.29](fig_4.1.png)
 
 Using (1) and (2) in the given equation, we get $\frac{1}{\sqrt{1 + x^2}} = \frac{4}{5}$, which gives $\sqrt{1 + x^2} = \frac{5}{4}$.
 Thus, $x = \pm \frac{3}{4}$.
@@ -1209,4 +1209,4 @@ Choose the correct or the most suitable answer from the given four alternatives:
 * **URL:** [https://ggbm.at/vchq92pg](https://ggbm.at/vchq92pg) or Scan the QR Code.
 * Open the Browser, type the URL Link given above (or) Scan the QR code. GeoGebra work book named "12th Standard Mathematics" will open. In the left side of the work book there are many chapters related to your text book. Click on the chapter named "Inverse Trigonometric Functions". You can see several work sheets related to the chapter. Select the work sheet "Graph of Inverse Trigonometric Functions".
 
-![QR Code Placeholder](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code Placeholder](fig_4.1.png)

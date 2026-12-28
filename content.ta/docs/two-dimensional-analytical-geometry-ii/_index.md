@@ -92,12 +92,12 @@ references:
 ---
 # அத்தியாயம் 5: இருபரிமாண பகுமுறை வடிவியல்-II (Two Dimensional Analytical Geometry-II)
   
-![QR Code: 4FD9H](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: 4FD9H](5.1.png)
 *QR Code: 4FD9H*
   
 > *"ஒவ்வொரு பிரச்சனையையும், தேவையான அளவுக்கு மற்றும் எந்த அளவிற்கு முடியுமோ அந்த அளவிற்கு சிறு பகுதிகளாகப் பிரித்து தீர்வு காணவேண்டும்."* — **ரானே டி-கார்டே**
   
-![ரானே டி-கார்டே (1596-1650)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ரானே டி-கார்டே (1596-1650)](5.1.png)
 *ரானே டி-கார்டே (1596-1650)*
   
 ## 5.1 அறிமுகம் (Introduction)
@@ -110,24 +110,24 @@ references:
   
 சக்கரங்கள், பற்சக்கரங்கள், அணைக்கட்டுகளின் மதகுகள், வட்டவடிவியலின் மூலம் முக்கோணவியல் என்று பல இடங்களில் வட்டத்தின் பண்புகளும்; வளைவுகள், தொலைக்காட்சி துணைக்கோள் கிண்ண ஏற்பி, சூரிய அடுப்புகள், முகப்பு விளக்குகள், தொங்கு பாலங்கள், தேடும் விளக்குகள் போன்றவைகளில் பரவளையத்தின் பண்புகளும்; வளைவுகள், மருத்துவத்துறையில் லித்தோரிப்டர், நீள்வட்ட எதிரொளிப்பான் போன்று வடிவமைக்கப்பட்டிருக்கும் (Whispering Gallery) கூரை, அறிவியல் ஆய்வுகளில் மிகப் பரவலாகப் பயன்படுத்தப்படும் Nd:YAG லேசர் மற்றும் நீள்வட்ட பற்சக்கரங்கள் போன்றவற்றில் நீள்வட்டத்தின் பண்புகளும்; தொலைநோக்கிகள், அனல்மின் நிலைய குளிரவைக்கும் கோபுரங்கள், கப்பல்கள் அல்லது விமானங்கள் நகரும் இடங்களைக் காணல் போன்ற இடங்களில் அதிபரவளையப் பண்புகளுமாக பல துறைகளில் கூம்பு வளைவரைகள் பயன்படுகின்றது.
   
-![படம் 5.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.1](5.1.png)
 *படம் 5.1*
   
-![படம் 5.2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.2](5.1.png)
 *படம் 5.2*
   
-![படம் 5.3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.3](5.1.png)
 *படம் 5.3*
   
-![படம் 5.4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.4](5.1.png)
 *படம் 5.4*
   
-![படம் 5.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.5](5.1.png)
 *படம் 5.5*
   
 ஓர் ஓட்டுநர் வளைதளத்தில் பெறப்பட்ட ஆணைகளுக்கான புத்தகங்களைக் கொண்டு சேர்க்கும் பணியில் இருந்தார். டிரக்கின் அகலம் $3$ மீ, உயரம் $2.7$ மீ, டிரக்கை ஓட்டும்போது ஒரு நீள்வட்ட நுழைவு கொண்ட சுரங்கப் பாதையின் முன் இருந்த எச்சரிக்கையைக் கண்டார். எச்சரிக்கை! சுரங்கப்பாதையின் மைய உயரம் $3$ மீ எனவும் மற்றுமொரு எச்சரிக்கையில் சுரங்கப்பாதையின் அகலம் $12$ மீ எனவும் இருந்தது. சுரங்கப்பாதையின் அந்த வளைவு வழியே அந்த டிரக் செல்ல முடியுமா? இதுபோன்ற வினாக்களுக்கு இந்தப் பாடப் பகுதியின் முடிவில் விடையளிக்க இயலும்.
   
-![படம் 5.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.6](5.1.png)
 *படம் 5.6*
   
 ### கற்றலின் நோக்கங்கள்
@@ -159,7 +159,7 @@ $$
 CP = r \quad \text{மற்றும்} \quad CP^2 = r^2
 $$
   
-![படம் 5.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.7](5.1.png)
 *படம் 5.7*
   
 $$
@@ -178,7 +178,7 @@ $$
   
 இது வட்டத்தின் திட்டவடிவச் சமன்பாடு ஆகும். இது மைய-ஆர வடிவம் எனவும் அழைக்கப்படும்.
   
-![படம் 5.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.8](5.1.png)
 *படம் 5.8*
   
 மேற்கண்ட சமன்பாட்டை விரிவுபடுத்த:
@@ -311,7 +311,7 @@ $$
 \implies (x - x_1)(x - x_2) + (y - y_1)(y - y_2) = 0.
 $$
   
-![படம் 5.9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.9](5.1.png)
 *படம் 5.9*
   
 ### எடுத்துக்காட்டு 5.4
@@ -328,7 +328,7 @@ $$
   
 $x^2 + y^2 + 2gx + 2fy + c = 0$ என்ற வட்டத்தைப் பொறுத்து $P(x_1, y_1)$ என்ற புள்ளியின் நிலை, $x_1^2 + y_1^2 + 2gx_1 + 2fy_1 + c$-ன் மதிப்பு $>0, =0$ அல்லது $<0$-க்கு தகுந்தாற்போல் முறையே வட்டத்தின் வெளியே, வட்டத்தின் மேல் அல்லது வட்டத்தின் உள் அமையும்.
   
-![படம் 5.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.10](5.1.png)
 *படம் 5.10*
   
 ### எடுத்துக்காட்டு 5.5
@@ -360,7 +360,7 @@ $AM = BM = 3$. $CM = \frac{\vert{}3(2) + 4(1) + 10\vert{}}{\sqrt{3^2 + 4^2}} = 4
 ஆரம் $BC = \sqrt{BM^2 + MC^2} = \sqrt{3^2 + 4^2} = 5$.
 வட்டத்தின் சமன்பாடு: $(x-2)^2 + (y-1)^2 = 5^2 \implies x^2 + y^2 - 4x - 2y - 20 = 0$.
   
-![படம் 5.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.11](5.1.png)
 *படம் 5.11*
   
 ### எடுத்துக்காட்டு 5.8
@@ -370,7 +370,7 @@ $AM = BM = 3$. $CM = \frac{\vert{}3(2) + 4(1) + 10\vert{}}{\sqrt{3^2 + 4^2}} = 4
 **தீர்வு:**
 மையம் $(\pm 3, \pm 3)$. நான்கு வட்டங்களின் சமன்பாடுகள்: $x^2 + y^2 \pm 6x \pm 6y + 9 = 0$.
   
-![படம் 5.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.12](5.1.png)
 *படம் 5.12*
   
 ### எடுத்துக்காட்டு 5.9
@@ -394,7 +394,7 @@ $2g + 2f + c = -2$, $4g - 2f + c = -5$, $6g + 4f + c = -13$.
   
 ### 5.2.2 வட்டத்தின் மீதமைந்த $P$ என்ற புள்ளியில் தொடுகோடு மற்றும் செங்கோட்டுச் சமன்பாடுகள்
   
-![படம் 5.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.13](5.1.png)
 *படம் 5.13*
   
 $x^2 + y^2 + 2gx + 2fy + c = 0$ என்ற வட்டத்திற்கு $(x_1, y_1)$ என்ற புள்ளியில்:
@@ -409,7 +409,7 @@ $x^2 + y^2 + 2gx + 2fy + c = 0$ என்ற வட்டத்திற்க�
   
 ### 5.2.3 $y = mx + c$ என்ற நேர்க்கோடு $x^2 + y^2 = a^2$ வட்டத்தின் தொடுகோடாக இருக்க கட்டுப்பாடு மற்றும் தொடும் புள்ளி
   
-![படம் 5.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.14](5.1.png)
 *படம் 5.14*
   
 * **கட்டுப்பாடு:** $c^2 = a^2(1+m^2)$
@@ -420,7 +420,7 @@ $x^2 + y^2 + 2gx + 2fy + c = 0$ என்ற வட்டத்திற்க�
   
 $x^2 + y^2 = a^2$ என்ற வட்டத்திற்கு வெளியே உள்ள ஒரு புள்ளியிலிருந்து இரு தொடுகோடுகள் வரையலாம்.
   
-![படம் 5.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.15](5.1.png)
 *படம் 5.15*
   
 ### எடுத்துக்காட்டு 5.11
@@ -435,7 +435,7 @@ $y = 4x + c$ என்பது $x^2 + y^2 = 9$-ன் தொடுகோடு 
   
 பாசன வாய்க்கால் மீது அமைந்த சாலையில் $20$ மீ அகலமுடைய இரண்டு அரைவட்ட வளைவு நீர்வழிகள் அமைக்கப்பட்டன. அவற்றின் துணைத்தூண்களின் அகலம் $2$ மீ.
   
-![படம் 5.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.16](5.1.png)
 *படம் 5.16*
   
 முதல் வளைவு வழி: மையம் $O_1(12,0), r=10 \implies x^2 + y^2 - 24x + 44 = 0, \; y > 0$.
@@ -476,14 +476,14 @@ $$
 * $B^2 - 4AC < 0 \iff 0 < e < 1$ (நீள்வட்டம்)
 * $B^2 - 4AC > 0 \iff e > 1$ (அதிபரவளையம்)
   
-![படம் 5.17](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.17](5.1.png)
 *படம் 5.17*
   
 ### 5.3.2 பரவளையம் (Parabola)
   
 முனை $(0,0)$ உள்ள பரவளையச் சமன்பாட்டின் திட்ட வடிவம்: $y^2 = 4ax$ (செவ்வகல நீளம் $LL' = 4a$).
   
-![படம் 5.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.18](5.1.png)
 *படம் 5.18*
   
 | சமன்பாடு | வரைபடம் | முனைகள் | குவியம் | சமச்சீர் அச்சு | இயக்குவரை | செவ்வகல நீளம் |
@@ -493,109 +493,109 @@ $$
 | $(x-h)^2 = 4a(y-k)$ | படம் 5.21 | $(h,k)$ | $(h, k+a)$ | $x=h$ | $y=k-a$ | $4a$ |
 | $(x-h)^2 = -4a(y-k)$ | படம் 5.22 | $(h,k)$ | $(h, k-a)$ | $x=h$ | $y=k+a$ | $4a$ |
   
-![படம் 5.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.19](5.1.png)
 *படம் 5.19*
   
-![படம் 5.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.20](5.1.png)
 *படம் 5.20*
   
-![படம் 5.21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.21](5.1.png)
 *படம் 5.21*
   
-![படம் 5.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.22](5.1.png)
 *படம் 5.22*
   
 ### 5.3.3 நீள்வட்டம் (Ellipse)
   
 திட்ட வடிவம்: $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$, இங்கு $b^2 = a^2(1-e^2)$, செவ்வகல நீளம் $= \frac{2b^2}{a}$.
   
-![படம் 5.23](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.23](5.1.png)
 *படம் 5.23*
   
-![படம் 5.24: நெட்டச்சு x-அச்சுக்கு இணை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.24: நெட்டச்சு x-அச்சுக்கு இணை](5.1.png)
 *படம் 5.24: நெட்டச்சு $x$-அச்சுக்கு இணை*
   
-![படம் 5.25: நெட்டச்சு y-அச்சுக்கு இணை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.25: நெட்டச்சு y-அச்சுக்கு இணை](5.1.png)
 *படம் 5.25: நெட்டச்சு $y$-அச்சுக்கு இணை*
   
 ### தேற்றம் 5.5
   
 நீள்வட்டத்தின் மீதுள்ள ஏதேனும் ஒரு புள்ளியின் குவித்தொலைவுகளின் கூடுதல் அதன் நெட்டச்சின் நீளத்திற்குச் சமம் ($SP + S'P = 2a$).
   
-![படம் 5.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.26](5.1.png)
 *படம் 5.26*
   
-![படம் 5.27: துணைவட்டம் மற்றும் உள்வட்டம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.27: துணைவட்டம் மற்றும் உள்வட்டம்](5.1.png)
 *படம் 5.27: துணைவட்டம் மற்றும் உள்வட்டம்*
   
 ### 5.3.4 அதிபரவளையம் (Hyperbola)
   
 திட்ட வடிவம்: $\frac{x^2}{a^2} - \frac{y^2}{b^2} = 1$, இங்கு $b^2 = a^2(e^2 - 1)$, செவ்வகல நீளம் $= \frac{2b^2}{a}$.
   
-![படம் 5.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.28](5.1.png)
 *படம் 5.28*
   
-![படம் 5.29: குறுக்கச்சு x-அச்சுக்கு இணை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.29: குறுக்கச்சு x-அச்சுக்கு இணை](5.1.png)
 *படம் 5.29: குறுக்கச்சு $x$-அச்சுக்கு இணை*
   
-![படம் 5.30: குறுக்கச்சு y-அச்சுக்கு இணை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.30: குறுக்கச்சு y-அச்சுக்கு இணை](5.1.png)
 *படம் 5.30: குறுக்கச்சு $y$-அச்சுக்கு இணை*
   
-![படம் 5.31](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.31](5.1.png)
 *படம் 5.31*
   
 ### எடுத்துக்காட்டுகள் 5.16 – 5.27
   
-![படம் 5.32 (எடுத்துக்காட்டு 5.16)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.32 (எடுத்துக்காட்டு 5.16)](5.1.png)
 *படம் 5.32 (எடுத்துக்காட்டு 5.16)*
   
-![படம் 5.33 (எடுத்துக்காட்டு 5.17)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.33 (எடுத்துக்காட்டு 5.17)](5.1.png)
 *படம் 5.33 (எடுத்துக்காட்டு 5.17)*
   
-![படம் 5.34 (எடுத்துக்காட்டு 5.18)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.34 (எடுத்துக்காட்டு 5.18)](5.1.png)
 *படம் 5.34 (எடுத்துக்காட்டு 5.18)*
   
-![படம் 5.35 (எடுத்துக்காட்டு 5.19)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.35 (எடுத்துக்காட்டு 5.19)](5.1.png)
 *படம் 5.35 (எடுத்துக்காட்டு 5.19)*
   
-![படம் 5.36 (எடுத்துக்காட்டு 5.20)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.36 (எடுத்துக்காட்டு 5.20)](5.1.png)
 *படம் 5.36 (எடுத்துக்காட்டு 5.20)*
   
-![படம் 5.37 (எடுத்துக்காட்டு 5.23)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.37 (எடுத்துக்காட்டு 5.23)](5.1.png)
 *படம் 5.37 (எடுத்துக்காட்டு 5.23)*
   
-![படம் 5.38 (எடுத்துக்காட்டு 5.24)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.38 (எடுத்துக்காட்டு 5.24)](5.1.png)
 *படம் 5.38 (எடுத்துக்காட்டு 5.24)*
   
-![படம் 5.39 (எடுத்துக்காட்டு 5.26)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.39 (எடுத்துக்காட்டு 5.26)](5.1.png)
 *படம் 5.39 (எடுத்துக்காட்டு 5.26)*
   
 ## 5.4 கூம்பு வெட்டு முகங்கள் (Conic Sections)
   
-![படம் 5.40: வட்டம் மற்றும் நீள்வட்டம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.40: வட்டம் மற்றும் நீள்வட்டம்](5.1.png)
 *படம் 5.40: வட்டம் மற்றும் நீள்வட்டம்*
   
-![படம் 5.41: பரவளையம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.41: பரவளையம்](5.1.png)
 *படம் 5.41: பரவளையம்*
   
-![படம் 5.42: அதிபரவளையம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.42: அதிபரவளையம்](5.1.png)
 *படம் 5.42: அதிபரவளையம்*
   
-![படம் 5.43: சிதைந்த வடிவங்கள் (ஒரு புள்ளி, நேர்க்கோடு, வெட்டும் கோடுகள்)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.43: சிதைந்த வடிவங்கள் (ஒரு புள்ளி, நேர்க்கோடு, வெட்டும் கோடுகள்)](5.1.png)
 *படம் 5.43: சிதைந்த வடிவங்கள் (ஒரு புள்ளி, நேர்க்கோடு, வெட்டும் கோடுகள்)*
   
 ## 5.5 கூம்பு வடிவின் துணையலகு வடிவம் (Parametric form of Conics)
   
-![படம் 5.44](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.44](5.1.png)
 *படம் 5.44*
   
-![படம் 5.45](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.45](5.1.png)
 *படம் 5.45*
   
-![படம் 5.46](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.46](5.1.png)
 *படம் 5.46*
   
-![படம் 5.47](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.47](5.1.png)
 *படம் 5.47*
   
 | கூம்பு வளைவு | துணையலகுச் சமன்பாடுகள் | துணையலகு | வீச்சு | புள்ளி |
@@ -607,7 +607,7 @@ $$
   
 ## 5.6 கூம்பு வளைவரையின் தொடுகோடுகள் மற்றும் செங்கோடுகள்
   
-![படம் 5.48](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.48](5.1.png)
 *படம் 5.48*
   
 | வளைவரை | சமன்பாடு | தொடுகோட்டுச் சமன்பாடு | செங்கோட்டுச் சமன்பாடு |
@@ -619,77 +619,77 @@ $$
   
 ## 5.7 அன்றாட வாழ்வில் கூம்பு வளைவுகளின் பயன்பாடுகள்
   
-![படம் 5.49](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.49](5.1.png)
 *படம் 5.49*
   
-![படம் 5.50](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.50](5.1.png)
 *படம் 5.50*
   
-![படம் 5.51: ஹாலே வால்நட்சத்திரத்தின் நீள்வட்டப் பாதை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.51: ஹாலே வால்நட்சத்திரத்தின் நீள்வட்டப் பாதை](5.1.png)
 *படம் 5.51: ஹாலே வால்நட்சத்திரத்தின் நீள்வட்டப் பாதை*
   
-![படம் 5.52](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.52](5.1.png)
 *படம் 5.52*
   
-![படம் 5.53: மும்பை விமான நிலையக் கட்டிடக்கலை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.53: மும்பை விமான நிலையக் கட்டிடக்கலை](5.1.png)
 *படம் 5.53: மும்பை விமான நிலையக் கட்டிடக்கலை*
   
-![படம் 5.54: கப்பல்களின் இருப்பிடம் காணல்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.54: கப்பல்களின் இருப்பிடம் காணல்](5.1.png)
 *படம் 5.54: கப்பல்களின் இருப்பிடம் காணல்*
   
-![படம் 5.55 (எடுத்துக்காட்டு 5.31)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.55 (எடுத்துக்காட்டு 5.31)](5.1.png)
 *படம் 5.55 (எடுத்துக்காட்டு 5.31)*
   
-![படம் 5.56 (எடுத்துக்காட்டு 5.32)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.56 (எடுத்துக்காட்டு 5.32)](5.1.png)
 *படம் 5.56 (எடுத்துக்காட்டு 5.32)*
   
-![படம் 5.57 (எடுத்துக்காட்டு 5.33)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.57 (எடுத்துக்காட்டு 5.33)](5.1.png)
 *படம் 5.57 (எடுத்துக்காட்டு 5.33)*
   
-![படம் 5.58 (எடுத்துக்காட்டு 5.34)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.58 (எடுத்துக்காட்டு 5.34)](5.1.png)
 *படம் 5.58 (எடுத்துக்காட்டு 5.34)*
   
-![படம் 5.59 (எடுத்துக்காட்டு 5.35)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.59 (எடுத்துக்காட்டு 5.35)](5.1.png)
 *படம் 5.59 (எடுத்துக்காட்டு 5.35)*
   
-![படம் 5.60 (எடுத்துக்காட்டு 5.36)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.60 (எடுத்துக்காட்டு 5.36)](5.1.png)
 *படம் 5.60 (எடுத்துக்காட்டு 5.36)*
   
-![படம் 5.61 (எடுத்துக்காட்டு 5.37)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.61 (எடுத்துக்காட்டு 5.37)](5.1.png)
 *படம் 5.61 (எடுத்துக்காட்டு 5.37)*
   
-![படம் 5.62: நீள்வட்டத்தின் பிரதிபலிப்பு பண்பு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.62: நீள்வட்டத்தின் பிரதிபலிப்பு பண்பு](5.1.png)
 *படம் 5.62: நீள்வட்டத்தின் பிரதிபலிப்பு பண்பு*
   
-![படம் 5.63: லித்தோரிப்டர்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.63: லித்தோரிப்டர்](5.1.png)
 *படம் 5.63: லித்தோரிப்டர்*
   
-![படம் 5.64 (எடுத்துக்காட்டு 5.38)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.64 (எடுத்துக்காட்டு 5.38)](5.1.png)
 *படம் 5.64 (எடுத்துக்காட்டு 5.38)*
   
-![படம் 5.65 (எடுத்துக்காட்டு 5.39)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.65 (எடுத்துக்காட்டு 5.39)](5.1.png)
 *படம் 5.65 (எடுத்துக்காட்டு 5.39)*
   
-![படம் 5.66: அதிபரவளையத்தின் பிரதிபலிப்பு பண்பு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.66: அதிபரவளையத்தின் பிரதிபலிப்பு பண்பு](5.1.png)
 *படம் 5.66: அதிபரவளையத்தின் பிரதிபலிப்பு பண்பு*
   
-![படம் 5.67 (எடுத்துக்காட்டு 5.40)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.67 (எடுத்துக்காட்டு 5.40)](5.1.png)
 *படம் 5.67 (எடுத்துக்காட்டு 5.40)*
   
-![படம் 5.68 (எடுத்துக்காட்டு 5.41)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.68 (எடுத்துக்காட்டு 5.41)](5.1.png)
 *படம் 5.68 (எடுத்துக்காட்டு 5.41)*
   
 ### பயிற்சி 5.5
   
-![படம் 5.69 (கேள்வி 5)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.69 (கேள்வி 5)](5.1.png)
 *படம் 5.69 (கேள்வி 5)*
   
-![படம் 5.70 (கேள்வி 6)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 5.70 (கேள்வி 6)](5.1.png)
 *படம் 5.70 (கேள்வி 6)*
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![QR Code: U4VBC](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: U4VBC](5.1.png)
 *QR Code: U4VBC*
   
 இணைய உலாவியை திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/vchq92pg` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra-வின் **"12th Standard Mathematics"** பக்கத்தில் **"Two Dimensional Analytical Geometry-II"** எனும் அத்தியாயத்தைத் தேர்வு செய்து **"Conic Tracing"** பயிற்சித்தாளைப் பார்க்கவும்.

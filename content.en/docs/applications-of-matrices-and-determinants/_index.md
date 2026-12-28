@@ -149,11 +149,11 @@ references:
 ---
 # Chapter 1: Applications of Matrices and Determinants
   
-  ![QR](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+  ![QR](fig_1.1.png)
   
 > "The greatest mathematicians, as Archimedes, Newton, and Gauss, always united theory and applications in equal measure." — **Felix Klein**
 
-![Carl Friedrich Gauss (1777–1855)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Carl Friedrich Gauss (1777–1855)](fig_1.1.png)
   
   
 *Carl Friedrich Gauss (1777–1855) — German mathematician and physicist*

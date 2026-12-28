@@ -85,9 +85,9 @@ references:
   
 > "Probability theory is nothing but common sense reduced to calculation" — **Laplace**
   
-![QR Code VSJPTE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code VSJPTE](fig_11.1.png)
   
-![Laplace (1749–1827)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Laplace (1749–1827)](fig_11.1.png)
 *Laplace (1749–1827)*
   
 The history of random variables and how they evolved into mapping from sample space to real numbers was a subject of interest. In 1812, Laplace published his book *Théorie analytique des probabilités* in which he laid down many fundamental results in statistics.
@@ -115,7 +115,7 @@ A **random variable** $X$ is a function defined on a sample space $S$ into the r
   
 If $S = \{\omega_1, \omega_2, \omega_3, \dots\}$ is the sample space, then $X : S \to \mathbb{R}$, and the range set is $R_x = \{X(\omega) / \omega \in S\}$.
   
-![Fig. 11.1: Mapping from sample space S to real numbers line R](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.1: Mapping from sample space S to real numbers line R](fig_11.1.png)
 *Fig. 11.1: A mapping $X(\cdot)$ from Sample space $S$ to Real numbers line $\mathbb{R}$*
   
 #### Illustration 11.1
@@ -131,7 +131,7 @@ Two coins are tossed once. If $X$ denotes the number of tails:
 (i) $S = \{TT, TH, HT, HH\}$.
 (ii) $X^{-1}(\{1\}) = \{TH, HT\}$.
   
-![Fig. 11.2: A mapping X(.) from S to R for two coins](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.2: A mapping X(.) from S to R for two coins](fig_11.1.png)
 *Fig. 11.2: A mapping $X(\cdot)$ from $S$ to $\mathbb{R}$*
   
 | Values of the Random Variable | $0$ | $1$ | $2$ | Total |
@@ -152,7 +152,7 @@ A pair of unbiased dice is rolled once. $X(\alpha, \beta) = \alpha + \beta$.
   
 An urn contains $2$ white and $3$ red balls. A sample of $3$ balls is chosen at random. $X$ denotes the number of red balls chosen.
   
-![Fig. 11.3: A mapping X(.) from S to real numbers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.3: A mapping X(.) from S to real numbers](fig_11.1.png)
 *Fig. 11.3: A mapping $X(\cdot)$ from $S$ to real numbers*
   
 | Values of $X$ | $1$ | $2$ | $3$ | Total |
@@ -192,10 +192,10 @@ If $X$ is a discrete random variable with values $x_1, x_2, \dots, x_n, \dots$, 
   
 $f(x)$ is a pmf iff: (i) $f(x_k) \ge 0$ for all $k$, and (ii) $\sum_k f(x_k) = 1$.
   
-![Fig. 11.4: Probability mass function f(x) for two coins](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.4: Probability mass function f(x) for two coins](fig_11.1.png)
 *Fig. 11.4: Probability mass function of $f(x)$ (Example 11.5)*
   
-![Fig. 11.5: Probability mass function f(x) for number of fours](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.5: Probability mass function f(x) for number of fours](fig_11.1.png)
 *Fig. 11.5: Probability mass function of $f(x)$ (Example 11.6)*
   
 ### 11.3.3 Cumulative Distribution Function (cdf)
@@ -207,16 +207,16 @@ $$
 F(x) = P(X \le x) = \sum_{x_i \le x} f(x_i), \qquad x \in \mathbb{R}
 $$
   
-![Fig. 11.6: Cumulative distribution function F(x)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.6: Cumulative distribution function F(x)](fig_11.1.png)
 *Fig. 11.6: Cumulative distribution function $F(x)$ (Example 11.7)*
   
-![Fig. 11.7: Six-sided die marked 1, 2, 3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.7: Six-sided die marked 1, 2, 3](fig_11.1.png)
 *Fig. 11.7: Die marked '1' on one face, '2' on two faces, '3' on three faces (Example 11.8)*
   
-![Fig. 11.8: Probability mass function](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.8: Probability mass function](fig_11.1.png)
 *Fig. 11.8: Probability mass function (Example 11.8)*
   
-![Fig. 11.9: Cumulative distribution function](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.9: Cumulative distribution function](fig_11.1.png)
 *Fig. 11.9: Cumulative distribution function (Example 11.8)*
   
 ### 11.3.5 Probability Mass Function from Cumulative Distribution Function
@@ -225,7 +225,7 @@ $$
 f(x_i) = F(x_i) - F(x_{i-1}), \qquad i = 1, 2, 3, \dots
 $$
   
-![Fig. 11.10: Distribution function F(x), pmf f(x), and jumps](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.10: Distribution function F(x), pmf f(x), and jumps](fig_11.1.png)
 *Fig. 11.10: Distribution function $F(x)$, probability mass function $f(x)$, and jumps at each $x_i$ (Example 11.9)*
   
 ### EXERCISE 11.2
@@ -257,7 +257,7 @@ $$
 P(a \le X \le b) = \int_a^b f(x)\,dx
 $$
   
-![Fig. 11.11: Area under pdf curve](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.11: Area under pdf curve](fig_11.1.png)
 *Fig. 11.11: $P(a \le X \le b)$ as the area under $f(x)$*
   
 #### Theorem 11.2
@@ -270,27 +270,27 @@ $$
 F(x) = P(X \le x) = \int_{-\infty}^x f(u)\,du, \qquad f(x) = \frac{dF(x)}{dx} = F'(x)
 $$
   
-![Fig. 11.12: Area = 1 under f(x) = x^2/21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.12: Area = 1 under f(x) = x^2/21](fig_11.1.png)
 *Fig. 11.12: Probability density function $f(x) = \frac{1}{21}x^2$ (Example 11.11)*
   
-![Fig. 11.13: P(1.5 < X < 3.5)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.13: P(1.5 < X < 3.5)](fig_11.1.png)
 *Fig. 11.13: $P(1.5 < X < 3.5) = \frac{79}{126}$*
   
-![Fig. 11.14: P(X <= 2)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.14: P(X <= 2)](fig_11.1.png)
 *Fig. 11.14: $P(X \le 2) = \frac{7}{63}$*
   
-![Fig. 11.15: P(3 < X)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.15: P(3 < X)](fig_11.1.png)
 *Fig. 11.15: $P(3 < X) = \frac{37}{63}$*
   
-![QR Code HDV57](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code HDV57](fig_11.1.png)
   
-![Fig. 11.16: Triangular pdf](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.16: Triangular pdf](fig_11.1.png)
 *Fig. 11.16: Probability density function (Example 11.12)*
   
-![Fig. 11.17: Distribution function F(x)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.17: Distribution function F(x)](fig_11.1.png)
 *Fig. 11.17: Distribution function $F(x)$ (Example 11.12)*
   
-![QR Code TO5DI](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code TO5DI](fig_11.1.png)
   
 ### EXERCISE 11.3
   
@@ -320,7 +320,7 @@ $$
 * $E(aX + b) = aE(X) + b$
 * $\operatorname{Var}(aX + b) = a^2\operatorname{Var}(X)$
   
-![Fig. 11.18: Different variance with same mean](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 11.18: Different variance with same mean](fig_11.1.png)
 *Fig. 11.18: Different variance with same mean*
   
 ### EXERCISE 11.4
@@ -346,7 +346,7 @@ $$
   f(x) = p^x(1-p)^{1-x}, \quad x=0,1; \qquad \mu = p, \quad \sigma^2 = pq
   $$
   
-![Jacob Bernoulli (1654–1705)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Jacob Bernoulli (1654–1705)](fig_11.1.png)
 *Jacob Bernoulli (1654–1705)*
   
 * **Binomial distribution** $X \sim B(n, p)$:
@@ -354,7 +354,7 @@ $$
   f(x) = \binom{n}{x}p^x(1-p)^{n-x}, \quad x=0,1,\dots,n; \qquad \mu = np, \quad \sigma^2 = npq
   $$
   
-![QR Code 01656](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code 01656](fig_11.1.png)
   
 ### EXERCISE 11.5
   
@@ -370,7 +370,7 @@ $$
   
 ## EXERCISE 11.6 (Multiple Choice Questions)
   
-![QR Code WLIQ7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code WLIQ7](fig_11.1.png)
   
 1. For $f(x) = \frac{2}{x^3}$ ($x\ge 1$): (1) both mean and variance exist (2) mean exists, variance does not (3) neither exists (4) variance exists, mean does not.
 2. Rod of length $2l$ broken at random; $f(x) = \frac{1}{l}$ ($0<x<l$). Mean and variance: (1) $\frac{l}{2}, \frac{l^2}{3}$ (2) $\frac{l}{2}, \frac{l^2}{6}$ (3) $l, \frac{l^2}{12}$ (4) $\frac{l}{2}, \frac{l^2}{12}$.
@@ -395,6 +395,6 @@ $$
   
 ## ICT Corner
   
-![QR Code N6CFW](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code N6CFW](fig_11.1.png)
   
 Open the browser, type the URL `https://ggbm.at/dy9kwgbt` (or scan the QR code). GeoGebra workbook named **"12th Standard Mathematics Vol-2"** will open. Click on **"Probability Distributions"** and explore all worksheets.

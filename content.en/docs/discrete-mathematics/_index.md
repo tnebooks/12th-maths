@@ -76,7 +76,7 @@ references:
   
 ## 12.1 Introduction
   
-![John von Neumann (1903–1957)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![John von Neumann (1903–1957)](fig_12.1.png)
 *John von Neumann (1903–1957)*
   
 Mathematics can be broadly classified into two categories:
@@ -123,7 +123,7 @@ $$*: S \times S \to S; \qquad *(a, b) = a * b \in S$$
   
 Any non-empty set on which one or more binary operations are defined is called an **algebraic structure**.
   
-![Fig. 12.1: Binary operation mapping (a, b) to a*b in S](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 12.1: Binary operation mapping (a, b) to a*b in S](fig_12.1.png)
 *Fig. 12.1: Binary operation $*$ on set $S$*
   
 | Operation \ Number System | $\mathbb{N}$ | $\mathbb{Z}$ | $\mathbb{Q}$ | $\mathbb{R}$ | $\mathbb{C}$ | $\mathbb{Q}\setminus\{0\}$ | $\mathbb{R}\setminus\{0\}$ | $\mathbb{C}\setminus\{0\}$ |
@@ -166,7 +166,7 @@ $$A \wedge B = [a_{ij} \wedge b_{ij}], \qquad a_{ij} \wedge b_{ij} = \min\{a_{ij
   
 ### 12.2.4 Modular Arithmetic
   
-![QR Code - UMQL5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - UMQL5](fig_12.1.png)
 *QR Code: UMQL5*
   
 For a positive integer $n > 1$ (modulus), $a \equiv b \pmod n$ means $a - b = nk$ for some $k \in \mathbb{Z}$.
@@ -240,12 +240,12 @@ Is it commutative and associative?
   
 ## 12.3 Mathematical Logic
   
-![George Boole (1815–1864)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![George Boole (1815–1864)](fig_12.1.png)
 *George Boole (1815–1864)*
   
 ### 12.3.1 Statement and its Truth Value
   
-![QR Code - PY1CA](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - PY1CA](fig_12.1.png)
 *QR Code: PY1CA*
   
 #### Definition 12.7
@@ -264,7 +264,7 @@ Any declarative sentence is called a **statement** or **proposition** if it is e
 * **Bi-conditional** ($p \leftrightarrow q$): True iff $p$ and $q$ have the same truth value.
 * **Exclusive OR** ($p \bar{\vee} q$): True iff either $p$ or $q$ is True, but not both.
   
-![QR Code - 890T43](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - 890T43](fig_12.1.png)
 *QR Code: 890T43*
   
 | $p$ | $q$ | $\neg p$ | $p \wedge q$ | $p \vee q$ | $p \to q$ | $p \leftrightarrow q$ | $p \bar{\vee} q$ |
@@ -368,7 +368,7 @@ The **dual** of a statement formula is obtained by replacing $\vee$ with $\wedge
   
 ## ICT Corner
   
-![ICT Corner QR Code - Q3P86](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code - Q3P86](fig_12.1.png)
 *ICT Corner QR Code: Q3P86*
   
 Open the browser, type the URL `https://ggbm.at/dy9kwgbt` (or scan the QR code). GeoGebra workbook named **"12th Standard Mathematics Vol-2"** will open. Click on **"Discrete Mathematics"** and explore all worksheets.

@@ -81,19 +81,19 @@ references:
 ---
 # அத்தியாயம் 9: தொகை நுண்கணிதத்தின் பயன்பாடுகள் (Applications of Integration)
   
-![QR Code: M5JDN](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: M5JDN](1.png)
 *QR Code: M5JDN*
   
 > *"நிற்பதற்கு ஓர் இடம் தந்தால் பூமியைக் கூட என்னால் நகர்த்த இயலும்"* — **ஆர்க்கிமெடிஸ்**
   
 ## 9.1 அறிமுகம் (Introduction)
   
-![சிராகுஸைச் சார்ந்த ஆர்க்கிமெடிஸ் (288 கிமு - 212 கிமு)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![சிராகுஸைச் சார்ந்த ஆர்க்கிமெடிஸ் (288 கிமு - 212 கிமு)](1.png)
 *சிராகுஸைச் சார்ந்த ஆர்க்கிமெடிஸ் (288 கிமு (பொ.ஆ.மு) - 212 கிமு (பொ.ஆ.மு))*
   
 ஒரு கிரேக்க கணிதவியலாளர், இயற்பியலாளர், பொறியியலாளர், கண்டுபிடிப்பாளர். வடிவியல் பொருட்களின் பரப்பளவையையும், கன அளவையையும் கணிக்க வியத்தகு முறைகளில் கண்டுபிடிப்புகளைத் அளித்த முன்னோடி கணிதவியலாளர்களில் ஆர்க்கிமிடிஸ் ஒருவர் ஆவார். ஒரு பரவளையம் மற்றும் ஒரு நேர்க்கோட்டால் சூழப்பட்ட பரப்பு உள்வரையப்பட்ட முக்கோணத்தின் பரப்பைப் போல் $\frac{4}{3}$ மடங்கு ஆகும் என்பதை நிரூபித்தார். (படம் 9.1 ஐ காண்க).
   
-![படம் 9.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.1](1.png)
 *படம் 9.1*
   
 அவர் பரப்பை எண்ணற்ற பல கூறுகளாகப் பிரித்து அதன் தொகையைக் கணிப்பது மூலம் பரப்பளவையை கணித்தார். இத்தகு எல்லைநிலைக் கோட்பாடு நாம் உருவாக்கப்போகும் வரையறுத்த தொகையின் வரையறையில் உள்ளடங்கி உள்ளது. மேலும் அதன் மூலம் சில வடிவியல் பொருட்களின் பரப்பளவையையும் கன அளவையையும் கண்டறிவோம்.
@@ -150,7 +150,7 @@ $$
   
 $[a,b], \; a<b$ எனும் மூடிய வரம்புக்குட்பட்ட இடைவெளியில் வரையறுக்கப்படும் ஒரு மெய் மதிப்புடைய சார்பு $f(x)$ என்க.
   
-![படம் 9.2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.2](1.png)
 *படம் 9.2*
   
 $$
@@ -181,13 +181,13 @@ $$
 \int_a^b f(x)\,dx = \lim_{n\to\infty, \; \max(x_i-x_{i-1})\to 0} \sum_{i=1}^n f\left(\frac{x_{i-1}+x_i}{2}\right)(x_i - x_{i-1}) \qquad (4)
 $$
   
-![படம் 9.3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.3](1.png)
 *படம் 9.3*
   
-![படம் 9.4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.4](1.png)
 *படம் 9.4*
   
-![படம் 9.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.5](1.png)
 *படம் 9.5*
   
 #### எடுத்துக்காட்டு 9.1
@@ -228,7 +228,7 @@ $\int_1^4 (2x^2 + 3)\,dx = 51$
   
 ## 9.3 தொகை நுண்கணித அடிப்படைத் தேற்றங்கள் மற்றும் அவற்றின் பயன்பாடுகள்
   
-![QR Code: J2CILP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: J2CILP](1.png)
 *QR Code: J2CILP*
   
 #### தேற்றம் 9.1 (முதல் தொகை நுண்கணித அடிப்படைத் தேற்றம்)
@@ -256,10 +256,10 @@ $$
 * பண்பு 11 ($f(2a-x) = -f(x)$): $\int_0^{2a} f(x)\,dx = 0$
 * பண்பு 12 ($f(a-x) = f(x)$): $\int_0^a x f(x)\,dx = \frac{a}{2}\int_0^a f(x)\,dx$
   
-![படம் 9.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.6](1.png)
 *படம் 9.6*
   
-![படம் 9.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.7](1.png)
 *படம் 9.7*
   
 ### எடுத்துக்காட்டுகள் 9.5 – 9.30 மற்றும் பயிற்சி 9.3
@@ -310,121 +310,121 @@ $$
   
 ## 9.8 வரம்பிற்குட்பட்ட தளத்தின் பரப்பை தொகையிடல் மூலம் காணல்
   
-![QR Code: B7RW9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: B7RW9](1.png)
 *QR Code: B7RW9*
   
 ### 9.8.1 கோடுகள் $x=a$, $x=b$ மற்றும் $x$-அச்சு ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பு
   
-![படம் 9.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.8](1.png)
 *படம் 9.8*
   
-![படம் 9.9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.9](1.png)
 *படம் 9.9*
   
-![படம் 9.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.10](1.png)
 *படம் 9.10*
   
 ### 9.8.2 ஒரு வளைவரை, $y$-அச்சு மற்றும் கோடுகள் $y=c$, $y=d$ ஆகியவற்றால் அடைபடும் அரங்கத்தின் பரப்பு
   
-![படம் 9.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.11](1.png)
 *படம் 9.11*
   
-![படம் 9.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.12](1.png)
 *படம் 9.12*
   
-![படம் 9.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.13](1.png)
 *படம் 9.13*
   
 #### எடுத்துக்காட்டு 9.47
   
-![படம் 9.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.14](1.png)
 *படம் 9.14*
   
 #### எடுத்துக்காட்டு 9.48
   
-![படம் 9.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.15](1.png)
 *படம் 9.15*
   
 #### எடுத்துக்காட்டு 9.49
   
-![படம் 9.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.16](1.png)
 *படம் 9.16*
   
-![படம் 9.17](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.17](1.png)
 *படம் 9.17*
   
 #### எடுத்துக்காட்டு 9.50
   
-![படம் 9.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.18](1.png)
 *படம் 9.18*
   
-![படம் 9.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.19](1.png)
 *படம் 9.19*
   
 #### எடுத்துக்காட்டு 9.51
   
-![படம் 9.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.20](1.png)
 *படம் 9.20*
   
 #### எடுத்துக்காட்டு 9.52
   
-![படம் 9.21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.21](1.png)
 *படம் 9.21*
   
 #### எடுத்துக்காட்டு 9.53
   
-![படம் 9.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.22](1.png)
 *படம் 9.22*
   
 ### 9.8.3 இரு வளைவரைகளால் அடைபடும் அரங்கத்தின் பரப்பு
   
-![படம் 9.23](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.23](1.png)
 *படம் 9.23*
   
-![படம் 9.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.24](1.png)
 *படம் 9.24*
   
 #### எடுத்துக்காட்டு 9.54
   
-![படம் 9.25](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.25](1.png)
 *படம் 9.25*
   
-![படம் 9.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.26](1.png)
 *படம் 9.26*
   
 #### எடுத்துக்காட்டு 9.55
   
-![படம் 9.27](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.27](1.png)
 *படம் 9.27*
   
 #### எடுத்துக்காட்டு 9.56
   
-![படம் 9.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.28](1.png)
 *படம் 9.28*
   
 #### எடுத்துக்காட்டு 9.57
   
-![படம் 9.29](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.29](1.png)
 *படம் 9.29*
   
 #### எடுத்துக்காட்டு 9.58
   
-![படம் 9.30](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.30](1.png)
 *படம் 9.30*
   
 #### எடுத்துக்காட்டு 9.59
   
-![படம் 9.31](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.31](1.png)
 *படம் 9.31*
   
 #### எடுத்துக்காட்டு 9.60
   
-![படம் 9.32](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.32](1.png)
 *படம் 9.32*
   
 #### எடுத்துக்காட்டு 9.61
   
-![படம் 9.33](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.33](1.png)
 *படம் 9.33*
   
 ### பயிற்சி 9.8
@@ -433,16 +433,16 @@ $$
   
 ## 9.9 ஓர் அச்சைப் பொருத்து பரப்பை சுழற்றுவதால் அடைய பெறும் திடப்பொருளின் கனஅளவு
   
-![படம் 9.34](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.34](1.png)
 *படம் 9.34*
   
-![படம் 9.35](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.35](1.png)
 *படம் 9.35*
   
-![படம் 9.36](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.36](1.png)
 *படம் 9.36*
   
-![படம் 9.37](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.37](1.png)
 *படம் 9.37*
   
 * $x$-அச்சைப் பொருத்து: $V = \pi \int_a^b y^2\,dx$
@@ -450,62 +450,62 @@ $$
   
 #### எடுத்துக்காட்டு 9.62 (ஆரம் $a$ உடைய கோளத்தின் கன அளவு)
   
-![படம் 9.38](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.38](1.png)
 *படம் 9.38*
   
 #### எடுத்துக்காட்டு 9.63 (நேர்வட்டக் கூம்பின் கன அளவு)
   
-![படம் 9.39](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.39](1.png)
 *படம் 9.39*
   
 #### எடுத்துக்காட்டு 9.64 (கோள வடிவத் தொப்பியின் கன அளவு)
   
-![படம் 9.40](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.40](1.png)
 *படம் 9.40*
   
 #### எடுத்துக்காட்டு 9.65 ($y=x^2$, $x=0$, $x=1$)
   
-![படம் 9.41](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.41](1.png)
 *படம் 9.41*
   
 #### எடுத்துக்காட்டு 9.66 (நீள்வட்டத் திண்மம்)
   
-![படம் 9.42](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.42](1.png)
 *படம் 9.42*
   
 #### எடுத்துக்காட்டு 9.67 ($x=y^2+1$, $y=-1$, $y=1$)
   
-![படம் 9.43](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.43](1.png)
 *படம் 9.43*
   
 #### எடுத்துக்காட்டு 9.68 ($y = \frac{3}{4}\sqrt{x^2-16}$)
   
-![படம் 9.44](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.44](1.png)
 *படம் 9.44*
   
 #### எடுத்துக்காட்டு 9.69 ($y = \log x$)
   
-![படம் 9.45](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.45](1.png)
 *படம் 9.45*
   
 ### பயிற்சி 9.9
   
-![படம் 9.46](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 9.46](1.png)
 *படம் 9.46*
   
 ## பயிற்சி 9.10 (பலவுள் தெரிவு வினாக்கள்)
   
-![QR Code: U4A9I](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: U4A9I](1.png)
 *QR Code: U4A9I*
   
 (வினாக்கள் 1 முதல் 20 வரை)
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![Scan the QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Scan the QR Code](1.png)
 *Scan the QR Code (`https://ggbm.at/dy9kwgbt`)*
   
-![QR Code: Z5FKH](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: Z5FKH](1.png)
 *QR Code: Z5FKH*
   
 இணைய உலாவியை திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி/விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra-வின் **"12th Standard Mathematics Vol-2"** பக்கத்தில் **"Applications of Integration"** எனும் அத்தியாயத்தைத் தேர்வு செய்து அனைத்துப் பணித்தாள்களையும் செய்து பார்க்கவும்.

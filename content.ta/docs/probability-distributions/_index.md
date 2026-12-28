@@ -83,11 +83,11 @@ references:
 ---
 # அத்தியாயம் 11: நிகழ்தகவு பரவல்கள் (Probability Distributions)
   
-![லேப்லஸ் (1749-1827)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![லேப்லஸ் (1749-1827)](1.png)
   
 > "நிகழ்தகவுக் கோட்பாடு என்பது கணிப்புக்கு உட்படுத்தப்பட்ட பொது அறிவு தவிர வேறில்லை" — லேப்லஸ்
   
-![QR Code - Q29KL](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - Q29KL](1.png)
   
 ## கற்றலின் நோக்கங்கள்
   
@@ -116,7 +116,7 @@ $\mathbb{R}$-இல் உள்ள இடைவெளி அல்லது உ
 * வீச்சகம்: $R_X = \{ X(\omega) \mid \omega \in S \}$
 * நேர்மாறு பிம்பம்: $X^{-1}(x) = \{ \omega \in S \mid X(\omega) = x \}$
   
-![படம் 11.1 - கூறுவெளி S இலிருந்து மெய்யெண் கோடு R-க்கு கோர்ப்பு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.1 - கூறுவெளி S இலிருந்து மெய்யெண் கோடு R-க்கு கோர்ப்பு](1.png)
   
 ### விளக்க எடுத்துக்காட்டு 11.1
 ஒரு நாணயம் ஒரு முறை சுண்டப்படுகிறது என்க. கூறுவெளி $S = \{T, H\}$. $X : S \to \mathbb{R}$ என்பது தலைகளின் எண்ணிக்கை என்க.
@@ -127,7 +127,7 @@ $$X(\omega) = \begin{cases} 0 & \omega = T \\ 1 & \omega = H \end{cases}$$
 (i) கூறுவெளி $S = \{TT, TH, HT, HH\}$
 (ii) $X(\omega) = \begin{cases} 2, & \omega = TT \\ 1, & \omega = HT, TH \\ 0, & \omega = HH \end{cases}$. $1$-இன் நேர்மாறு பிம்பம் $X^{-1}(\{1\}) = \{TH, HT\}$.
   
-![படம் 11.2 - கோர்ப்பு X(·)-இன் படி S -> R](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.2 - கோர்ப்பு X(·)-இன் படி S -> R](1.png)
   
 | சமவாய்ப்பு மாறியின் மதிப்புகள் | 0 | 1 | 2 | மொத்தம் |
 | :--- | :---: | :---: | :---: | :---: |
@@ -146,7 +146,7 @@ $$X(\omega) = \begin{cases} 0 & \omega = T \\ 1 & \omega = H \end{cases}$$
 ### எடுத்துக்காட்டு 11.3
 ஒரு ஜாடியில் $2$ வெள்ளை மற்றும் $3$ சிவப்பு பந்துகள் உள்ளன. சமவாய்ப்பு முறையில் $3$ பந்துகள் தேர்ந்தெடுக்கப்படுகின்றன. $X$ என்பது சிவப்பு பந்துகளின் எண்ணிக்கை எனில், கூறுவெளியில் $\binom{5}{3} = 10$ கூறுகள் உள்ளன. $X$ எடுக்கும் மதிப்புகள் $1, 2, 3$.
   
-![படம் 11.3 - கோர்ப்பு X(·)-இன் படி S -> R](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.3 - கோர்ப்பு X(·)-இன் படி S -> R](1.png)
   
 | சமவாய்ப்பு மாறி $X$-இன் மதிப்புகள் | 1 | 2 | 3 | மொத்தம் |
 | :--- | :---: | :---: | :---: | :---: |
@@ -182,9 +182,9 @@ $6$ வெள்ளை மற்றும் $4$ கருப்பு பந்
 1. $f(x_k) \ge 0$ for all $k$.
 2. $\sum_k f(x_k) = 1$.
   
-![படம் 11.4 - f(x)-இன் நிகழ்தகவு நிறைச் சார்பு (எடுத்துக்காட்டு 11.5)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.4 - f(x)-இன் நிகழ்தகவு நிறைச் சார்பு (எடுத்துக்காட்டு 11.5)](1.png)
   
-![படம் 11.5 - f(x)-இன் நிகழ்தகவு நிறைச் சார்பு (எடுத்துக்காட்டு 11.6)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.5 - f(x)-இன் நிகழ்தகவு நிறைச் சார்பு (எடுத்துக்காட்டு 11.6)](1.png)
   
 ### 11.3.3 குவிவுப் பரவல் சார்பு (Cumulative Distribution Function - cdf)
 **வரையறை 11.4:**
@@ -199,15 +199,15 @@ $$F(x) = P(X \le x) = \sum_{x_i \le x} f(x_i), \quad x \in \mathbb{R}$$
 6. $P(X > x) = 1 - F(x)$
 7. $P(X = x_k) = F(x_k) - F(x_k^-)$
   
-![படம் 11.6 - F(x)-இன் குவிவு பரவல் சார்பு (எடுத்துக்காட்டு 11.7)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.6 - F(x)-இன் குவிவு பரவல் சார்பு (எடுத்துக்காட்டு 11.7)](1.png)
   
-![படம் 11.7 - ஆறு பக்க பகடை (எடுத்துக்காட்டு 11.8)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.7 - ஆறு பக்க பகடை (எடுத்துக்காட்டு 11.8)](1.png)
   
-![படம் 11.8 - நிகழ்தகவு நிறைச்சார்பு (எடுத்துக்காட்டு 11.8)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.8 - நிகழ்தகவு நிறைச்சார்பு (எடுத்துக்காட்டு 11.8)](1.png)
   
-![படம் 11.9 - குவிவு பரவல் சார்பு (எடுத்துக்காட்டு 11.8)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.9 - குவிவு பரவல் சார்பு (எடுத்துக்காட்டு 11.8)](1.png)
   
-![படம் 11.10 - F(x)-ன் பரவல் சார்பு மற்றும் அதன் துள்ளல்கள் (எடுத்துக்காட்டு 11.9)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.10 - F(x)-ன் பரவல் சார்பு மற்றும் அதன் துள்ளல்கள் (எடுத்துக்காட்டு 11.9)](1.png)
   
 ---
   
@@ -220,7 +220,7 @@ $$F(x) = P(X \le x) = \sum_{x_i \le x} f(x_i), \quad x \in \mathbb{R}$$
 **வரையறை 11.6:**
 $$P(a \le X \le b) = \int_a^b f(x) \, dx$$
   
-![படம் 11.11 - நிகழ்தகவு அடர்த்தி சார்பு பரப்பளவு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.11 - நிகழ்தகவு அடர்த்தி சார்பு பரப்பளவு](1.png)
   
 **தேற்றம் 11.2:**
 1. $f(x) \ge 0$ for all $x$.
@@ -231,17 +231,17 @@ $$F(x) = P(X \le x) = \int_{-\infty}^x f(u) \, du$$
 மற்றும் வகையிடக்கூடிய இடங்களில்:
 $$f(x) = \frac{dF(x)}{dx} = F'(x)$$
   
-![படம் 11.12 - f(x)-இன் நிகழ்தகவு அடர்த்தி சார்பு (எடுத்துக்காட்டு 11.11)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.12 - f(x)-இன் நிகழ்தகவு அடர்த்தி சார்பு (எடுத்துக்காட்டு 11.11)](1.png)
   
-![படம் 11.13 - P(1.5 < X < 3.5) பரப்பளவு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.13 - P(1.5 < X < 3.5) பரப்பளவு](1.png)
   
-![படம் 11.14 - P(X <= 2) பரப்பளவு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.14 - P(X <= 2) பரப்பளவு](1.png)
   
-![படம் 11.15 - P(3 < X) பரப்பளவு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.15 - P(3 < X) பரப்பளவு](1.png)
   
-![படம் 11.16 - நிகழ்தகவு அடர்த்தி சார்பு (எடுத்துக்காட்டு 11.12)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.16 - நிகழ்தகவு அடர்த்தி சார்பு (எடுத்துக்காட்டு 11.12)](1.png)
   
-![படம் 11.17 - பரவல் சார்பு F(x) (எடுத்துக்காட்டு 11.12)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.17 - பரவல் சார்பு F(x) (எடுத்துக்காட்டு 11.12)](1.png)
   
 ---
   
@@ -259,7 +259,7 @@ $$V(X) = \sigma^2 = E(X - \mu)^2 = E(X^2) - (E(X))^2$$
 2. $\text{Var}(X) = E(X^2) - (E(X))^2$
 3. $\text{Var}(aX + b) = a^2 \text{Var}(X)$
   
-![படம் 11.18 - ஒரே சராசரியிலிருந்து வெவ்வேறு பரவற்படிகள்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 11.18 - ஒரே சராசரியிலிருந்து வெவ்வேறு பரவற்படிகள்](1.png)
   
 ---
   
@@ -277,7 +277,7 @@ $f(x) = \begin{cases} p, & x = x_1 \\ q = 1-p, & x = x_2 \end{cases}$
   
 ### 11.6.3 பெர்னோலி பரவல் (Bernoulli Distribution)
   
-![ஜேக்ஸ் பெர்னோலி (1654 - 1705)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ஜேக்ஸ் பெர்னோலி (1654 - 1705)](1.png)
   
 $X \sim \text{Ber}(p)$ எனில்,
 $$f(x) = p^x (1-p)^{1-x}, \quad x = 0, 1$$
@@ -294,7 +294,7 @@ $$f(x) = \binom{n}{x} p^x (1-p)^{n-x}, \quad x = 0, 1, 2, \dots, n$$
   
 ## பயிற்சி 11.6 (பலவுள் தெரிவு வினாக்கள்)
   
-![QR Code - SF9YW](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - SF9YW](1.png)
   
 1. $f(x) = \begin{cases} \frac{2}{x^3} & x \ge 1 \\ 0 & x < 1 \end{cases}$ எனில் சரியான கூற்று:
    (1) சராசரி மற்றும் பரவற்படி உள்ளது (2) சராசரி உள்ளது ஆனால் பரவற்படி இல்லை (3) இரண்டும் இல்லை (4) பரவற்படி உள்ளது ஆனால் சராசரி இல்லை
@@ -308,6 +308,6 @@ $$f(x) = \binom{n}{x} p^x (1-p)^{n-x}, \quad x = 0, 1, 2, \dots, n$$
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code](1.png)
   
 இணைய உலாவியைத் திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/dy9kwgbt` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra - "12th Standard Mathematics Vol-2" பக்கம் தோன்றும். அவற்றில் "Probability Distributions" எனும் அத்தியாயத்தைத் தேர்வு செய்க.

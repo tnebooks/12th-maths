@@ -104,7 +104,7 @@ references:
 ---
 # அத்தியாயம் 6: வெக்டர் இயற்கணிதத்தின் பயன்பாடுகள் (Applications of Vector Algebra)
   
-![QR Code: 1ZXAQ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: 1ZXAQ](1.png)
 *QR Code: 1ZXAQ*
   
 > "அளவுகளின் இணைப்பே கணிதமாகும். எதனையும் சமமாகவோ சமமற்றதாகவோ ஒப்பிடுவது அளவாகும். வலியுறுத்தும் எக்கருத்தையும் மற்றொரு கருத்தாக மாற்ற இயலுமெனில் அவை சமம்." — **ஹெர்மன் குன்தர் கிராஸ்மன்**
@@ -113,7 +113,7 @@ references:
   
 ## 6.1 அறிமுகம் (Introduction)
   
-![ஜோசையா வில்லியர்டு கிப்ஸ் (1839-1903)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ஜோசையா வில்லியர்டு கிப்ஸ் (1839-1903)](1.png)
 *ஜோசையா வில்லியர்டு கிப்ஸ் (1839–1903)*
   
 வெக்டர்கள் மற்றும் வெக்டர்களின் மீதான செயல்பாடுகள் பற்றிய கருத்தாக்கத்தை முந்தைய வகுப்புகளில் கற்றுள்ளோம். புகழ்பெற்ற கணிதவியலாளர்கள் கிராஸ்மன், ஹாமில்டன், கிளிஃபர்ட் மற்றும் கிப்ஸ் ஆகியோர் புள்ளிப் பெருக்கல் மற்றும் வெக்டர் பெருக்கல் ஆகியவற்றை அறிமுகப்படுத்திய முன்னோடிகள் ஆவர்.
@@ -134,17 +134,17 @@ references:
   
 முப்பரிமாண வெளி $\mathbb{R}^3$-ல் $\vec{v}$ என்ற வெக்டர், $A = (a_1, a_2, a_3)$ என்ற தொடக்கப் புள்ளியையும் $B = (b_1, b_2, b_3)$ என்ற முடிவுப் புள்ளியையும் கொண்ட திசையிடப்பட்ட கோட்டுத்துண்டால் குறிப்பிடப்படுகிறது ($\vec{AB}$).
   
-![படம் 6.1: வெக்டரின் நகர்வு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.1: வெக்டரின் நகர்வு](1.png)
 *படம் 6.1: $\vec{AB} = \vec{CD} = \vec{UV} = \vec{OP}$*
   
 * $\vec{AB}$ வெக்டரின் நீளம்: $|\vec{AB}| = \sqrt{(b_1 - a_1)^2 + (b_2 - a_2)^2 + (b_3 - a_3)^2}$
 * வெக்டர்களின் கூட்டல்: $\vec{a} + \vec{b} = (a_1 + b_1)\hat{i} + (a_2 + b_2)\hat{j} + (a_3 + b_3)\hat{k}$
 * திசையிலிப் பெருக்கல்: $\alpha \vec{a} = (\alpha a_1)\hat{i} + (\alpha a_2)\hat{j} + (\alpha a_3)\hat{k}$
   
-![படம் 6.2: வெக்டர்களின் கூட்டல்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.2: வெக்டர்களின் கூட்டல்](1.png)
 *படம் 6.2: $\vec{a} + \vec{b}$ வடிவக்கணித விளக்கம்*
   
-![படம் 6.3: திசையிலிப் பெருக்கல்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.3: திசையிலிப் பெருக்கல்](1.png)
 *படம் 6.3: $2\vec{a}, -\vec{a}, -2\vec{a}$ வெக்டர்கள்*
   
 ---
@@ -158,38 +158,38 @@ $\vec{a} = a_1\hat{i} + a_2\hat{j} + a_3\hat{k}$, $\vec{b} = b_1\hat{i} + b_2\ha
   
 ### 6.3.1 வடிவக்கணித விளக்கம் (Geometrical interpretation)
   
-![படம் 6.4: மிகை புள்ளிப் பெருக்கல்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.4: மிகை புள்ளிப் பெருக்கல்](1.png)
 *படம் 6.4: மிகை புள்ளிப் பெருக்கல் ($\theta$ குறுங்கோணம்)*
   
-![படம் 6.5: குறை புள்ளிப் பெருக்கல்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.5: குறை புள்ளிப் பெருக்கல்](1.png)
 *படம் 6.5: குறை புள்ளிப் பெருக்கல் ($\theta$ விரிகோணம்)*
   
 ### 6.3.2 முக்கோணவியலில் புள்ளி மற்றும் குறுக்குப் பெருக்கல்களின் பயன்பாடு
   
-![படம் 6.6: கொசைன் சூத்திரம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.6: கொசைன் சூத்திரம்](1.png)
 *படம் 6.6: எடுத்துக்காட்டு 6.1 (கொசைன் சூத்திரம்)*
   
-![படம் 6.7: வீழல் சூத்திரம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.7: வீழல் சூத்திரம்](1.png)
 *படம் 6.7: எடுத்துக்காட்டு 6.2 ($a = b\cos C + c\cos B$)*
   
-![படம் 6.8: cos(alpha + beta)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.8: cos(alpha + beta)](1.png)
 *படம் 6.8: எடுத்துக்காட்டு 6.3 ($\cos(\alpha+\beta)$)*
   
-![படம் 6.9: சைன் சூத்திரம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.9: சைன் சூத்திரம்](1.png)
 *படம் 6.9: எடுத்துக்காட்டு 6.4 (சைன் சூத்திரம்)*
   
-![படம் 6.10: sin(alpha - beta)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.10: sin(alpha - beta)](1.png)
 *படம் 6.10: எடுத்துக்காட்டு 6.5 ($\sin(\alpha-\beta)$)*
   
 ### 6.3.3 வடிவக் கணிதத்தில் புள்ளி மற்றும் குறுக்குப் பெருக்கல்களின் பயன்பாடு
   
-![படம் 6.11: அபோலோனியஸ் தேற்றம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.11: அபோலோனியஸ் தேற்றம்](1.png)
 *படம் 6.11: எடுத்துக்காட்டு 6.6 (அபோலோனியஸ் தேற்றம்)*
   
-![படம் 6.12: முக்கோணத்தின் குத்துக்கோடுகள்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.12: முக்கோணத்தின் குத்துக்கோடுகள்](1.png)
 *படம் 6.12: எடுத்துக்காட்டு 6.7 (குத்துக்கோடுகள் ஒரு புள்ளி வழிச் செல்லும்)*
   
-![படம் 6.13: நடுப்புள்ளிகள் முக்கோணம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.13: நடுப்புள்ளிகள் முக்கோணம்](1.png)
 *படம் 6.13: எடுத்துக்காட்டு 6.8 ($\Delta DEF = \frac{1}{4}\Delta ABC$)*
   
 ### 6.3.4 இயற்பியலில் புள்ளி மற்றும் குறுக்குப் பெருக்கல்களின் பயன்பாடு
@@ -197,13 +197,13 @@ $\vec{a} = a_1\hat{i} + a_2\hat{j} + a_3\hat{k}$, $\vec{b} = b_1\hat{i} + b_2\ha
 * **வேலை:** $W = \vec{F} \cdot \vec{d}$
 * **திருப்புத்திறன் (Torque):** $\vec{t} = \vec{r} \times \vec{F}$
   
-![படம் 6.14: விசை செய்த வேலை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.14: விசை செய்த வேலை](1.png)
 *படம் 6.14: மிகை, பூச்சியம் மற்றும் குறை வேலை*
   
-![படம் 6.15: குடை இராட்டினம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.15: குடை இராட்டினம்](1.png)
 *படம் 6.15: குடை இராட்டினம் ($\vec{t} = \vec{r} \times \vec{F}$)*
   
-![படம் 6.16: திருப்புவிசை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.16: திருப்புவிசை](1.png)
 *படம் 6.16: எடுத்துக்காட்டு 6.11*
   
 ### பயிற்சி 6.1
@@ -229,7 +229,7 @@ $\vec{a} = a_1\hat{i} + a_2\hat{j} + a_3\hat{k}$, $\vec{b} = b_1\hat{i} + b_2\ha
   
 $$[\vec{a}, \vec{b}, \vec{c}] = (\vec{a} \times \vec{b}) \cdot \vec{c} = \begin{vmatrix} a_1 & a_2 & a_3 \\ b_1 & b_2 & b_3 \\ c_1 & c_2 & c_3 \end{vmatrix}$$
   
-![படம் 6.17: இணைகரத் திண்மம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.17: இணைகரத் திண்மம்](1.png)
 *படம் 6.17: இணைகரத் திண்மத்தின் கன அளவு $|(\vec{a} \times \vec{b}) \cdot \vec{c}|$*
   
 ### பயிற்சி 6.2
@@ -271,13 +271,13 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
   
 ## 6.7 முப்பரிமாண வடிவக் கணிதத்தில் வெக்டர்களின் பயன்பாடு
   
-![படம் 6.18: ஒரு புள்ளி மற்றும் திசை கொண்ட நேர்க்கோடு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.18: ஒரு புள்ளி மற்றும் திசை கொண்ட நேர்க்கோடு](1.png)
 *படம் 6.18: $\vec{r} = \vec{a} + t\vec{b}$*
   
-![படம் 6.19: இரு புள்ளிகள் வழிச் செல்லும் நேர்க்கோடு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.19: இரு புள்ளிகள் வழிச் செல்லும் நேர்க்கோடு](1.png)
 *படம் 6.19: $\vec{r} = \vec{a} + t(\vec{b} - \vec{a})$*
   
-![QR Code: ML80Q](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: ML80Q](1.png)
 *QR Code: ML80Q*
   
 * **இரு நேர்க்கோடுகளுக்கு இடைப்பட்ட கோணம்:** $\theta = \cos^{-1}\left(\frac{|\vec{b} \cdot \vec{d}|}{|\vec{b}||\vec{d}|}\right)$
@@ -299,16 +299,16 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
   
 ### 6.7.6 இரு நேர்க்கோடுகளுக்கு இடைப்பட்ட மீச்சிறு தூரம்
   
-![படம் 6.20: ஒரு தளம் அமையாக் கோடுகள்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.20: ஒரு தளம் அமையாக் கோடுகள்](1.png)
 *படம் 6.20: ஒரு தளம் அமையாக் கோடுகள்*
   
-![படம் 6.21: இணைக் கோடுகளுக்கு இடைப்பட்ட தூரம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.21: இணைக் கோடுகளுக்கு இடைப்பட்ட தூரம்](1.png)
 *படம் 6.21: $d = \frac{|(\vec{c}-\vec{a})\times\vec{b}|}{|\vec{b}|}$*
   
-![படம் 6.22: ஒரு தளம் அமையாக் கோடுகளுக்கு இடைப்பட்ட தூரம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.22: ஒரு தளம் அமையாக் கோடுகளுக்கு இடைப்பட்ட தூரம்](1.png)
 *படம் 6.22: $\delta = \frac{|(\vec{c}-\vec{a})\cdot(\vec{b}\times\vec{d})|}{|\vec{b}\times\vec{d}|}$*
   
-![படம் 6.23: புள்ளியிலிருந்து கோட்டிற்கு செங்குத்தின் அடி](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.23: புள்ளியிலிருந்து கோட்டிற்கு செங்குத்தின் அடி](1.png)
 *படம் 6.23: எடுத்துக்காட்டு 6.37*
   
 ### பயிற்சி 6.5
@@ -325,13 +325,13 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
   
 ## 6.8 ஒரு தளத்தின் பல்வேறு வகைச் சமன்பாடுகள்
   
-![படம் 6.24: தளத்தின் செங்கோட்டு வடிவம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.24: தளத்தின் செங்கோட்டு வடிவம்](1.png)
 *படம் 6.24: $\vec{r} \cdot \hat{d} = p$*
   
-![படம் 6.25: ஒரு புள்ளி மற்றும் செங்கோடு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.25: ஒரு புள்ளி மற்றும் செங்கோடு](1.png)
 *படம் 6.25: $(\vec{r} - \vec{a}) \cdot \vec{n} = 0$*
   
-![படம் 6.26: வெட்டுத்துண்டு வடிவம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.26: வெட்டுத்துண்டு வடிவம்](1.png)
 *படம் 6.26: $\frac{x}{a} + \frac{y}{b} + \frac{z}{c} = 1$*
   
 ### பயிற்சி 6.6
@@ -343,10 +343,10 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
 5. $\vec{r}\cdot(6\hat{i}+4\hat{j}-3\hat{k})=12$ ஆய அச்சுகளுடன் ஏற்படுத்தும் வெட்டுத்துண்டுகள் காண்க.
 6. முக்கோணம் $ABC$-ன் மையக்கோட்டுச் சந்தி $(u,v,w)$ எனில் தளத்தின் சமன்பாடு காண்க.
   
-![படம் 6.27: மூன்று புள்ளிகள் வழிச் செல்லும் தளம் (துணை அலகு)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.27: மூன்று புள்ளிகள் வழிச் செல்லும் தளம் (துணை அலகு)](1.png)
 *படம் 6.27: $\vec{r} = \vec{a} + s(\vec{b}-\vec{a}) + t(\vec{c}-\vec{a})$*
   
-![படம் 6.28: மூன்று புள்ளிகள் வழிச் செல்லும் தளம் (துணை அலகு அல்லாத)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.28: மூன்று புள்ளிகள் வழிச் செல்லும் தளம் (துணை அலகு அல்லாத)](1.png)
 *படம் 6.28: $[\vec{r}-\vec{a}, \vec{b}-\vec{a}, \vec{c}-\vec{a}] = 0$*
   
 ### பயிற்சி 6.7
@@ -359,41 +359,41 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
 6. $(3,6,-2), (-1,-2,6), (6,4,-2)$ வழிச் செல்லும் தளத்தின் சமன்பாடுகள் காண்க.
 7. $\vec{r}=(6\hat{i}-\hat{j}+\hat{k})+s(-\hat{i}+2\hat{j}+\hat{k})+t(-5\hat{i}-4\hat{j}-5\hat{k})$ தளத்தின் துணை அலகு அல்லாத மற்றும் கார்டீசியன் சமன்பாடுகள் காண்க.
   
-![படம் 6.29: இரு கோடுகள் ஒரே தளத்தில் அமைதல்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.29: இரு கோடுகள் ஒரே தளத்தில் அமைதல்](1.png)
 *படம் 6.29: $(\vec{c}-\vec{a})\cdot(\vec{b}\times\vec{d}) = 0$*
   
 ### பயிற்சி 6.8
   
 1–4. கொடுக்கப்பட்ட இரு கோடுகள் ஒரே தளத்தில் அமையும் எனக் காட்டி, தளத்தின் சமன்பாடு மற்றும் $m, \lambda$ மதிப்புகளைக் காண்க.
   
-![படம் 6.30: இரு தளங்களுக்கு இடைப்பட்ட கோணம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.30: இரு தளங்களுக்கு இடைப்பட்ட கோணம்](1.png)
 *படம் 6.30: இரு தளங்களுக்கு இடைப்பட்ட கோணம்*
   
-![படம் 6.31: கோட்டிற்கும் தளத்திற்கும் இடைப்பட்ட கோணம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.31: கோட்டிற்கும் தளத்திற்கும் இடைப்பட்ட கோணம்](1.png)
 *படம் 6.31: கோடு மற்றும் தளம் இடைப்பட்ட கோணம்*
   
-![படம் 6.32: புள்ளியிலிருந்து தளத்திற்குள்ள தொலைவு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.32: புள்ளியிலிருந்து தளத்திற்குள்ள தொலைவு](1.png)
 *படம் 6.32: $\delta = \frac{|\vec{u}\cdot\vec{n}-p|}{|\vec{n}|}$*
   
-![QR Code: 4A18P](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: 4A18P](1.png)
 *QR Code: 4A18P*
   
-![படம் 6.33: இரு தளங்களின் வெட்டுக்கோடு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.33: இரு தளங்களின் வெட்டுக்கோடு](1.png)
 *படம் 6.33: வெட்டுக்கோட்டின் திசை $\vec{n} \times \vec{m}$*
   
-![படம் 6.34: இரு தளங்களின் வெட்டுக்கோடு வழிச் செல்லும் தளம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.34: இரு தளங்களின் வெட்டுக்கோடு வழிச் செல்லும் தளம்](1.png)
 *படம் 6.34: $(\vec{r}\cdot\vec{n}_1 - d_1) + \lambda(\vec{r}\cdot\vec{n}_2 - d_2) = 0$*
   
 ---
   
 ## 6.9 தளத்தில் ஒரு புள்ளியின் பிம்பம் (Image of a Point in a Plane)
   
-![படம் 6.35: தளத்தில் ஒரு புள்ளியின் பிம்பம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.35: தளத்தில் ஒரு புள்ளியின் பிம்பம்](1.png)
 *படம் 6.35: $\vec{v} = \vec{u} + \frac{2[p-(\vec{u}\cdot\vec{n})]}{|\vec{n}|^2}\vec{n}$*
   
 ## 6.10 ஒரு கோடும் ஒரு தளமும் சந்திக்கும் புள்ளி
   
-![படம் 6.36: கோடும் தளமும் சந்திக்கும் புள்ளி](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 6.36: கோடும் தளமும் சந்திக்கும் புள்ளி](1.png)
 *படம் 6.36: $\vec{u} = \vec{a} + \left(\frac{p-(\vec{a}\cdot\vec{n})}{\vec{b}\cdot\vec{n}}\right)\vec{b}$*
   
 ### பயிற்சி 6.9
@@ -411,7 +411,7 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
   
 ## பயிற்சி 6.10 (ஒரு மதிப்பெண் வினாக்கள்)
   
-![QR Code: V12HP](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: V12HP](1.png)
 *QR Code: V12HP*
   
 1. $\vec{a}, \vec{b}$ இணை எனில் $[\vec{a},\vec{c},\vec{b}]$: (1) $2$ (2) $-1$ (3) $1$ (4) $0$.
@@ -429,7 +429,7 @@ $$\vec{a} \times (\vec{b} \times \vec{c}) = (\vec{a} \cdot \vec{c})\vec{b} - (\v
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![QR Code: D4HY3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: D4HY3](1.png)
 *QR Code: D4HY3*
   
 `https://ggbm.at/vchq92pg` என்ற உரலி அல்லது QR குறியீட்டைப் பயன்படுத்தி GeoGebra-வின் **"12th Standard Mathematics"** பணித்தாளில் **"Applications of Vector Algebra"** அத்தியாயத்தைப் பார்வையிடவும்.

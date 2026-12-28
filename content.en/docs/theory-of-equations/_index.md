@@ -81,11 +81,11 @@ references:
   
 > "It seems that if one is working from the point of view of getting beauty in one's equation, and if one has really a sound insight, one is on a sure line of progress." — **Paul Dirac**
   
-![QR Code ADFU5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code ADFU5](co.png)
   
 ## 3.1 Introduction
   
-![Niels Henrik Abel (1802–1829)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Niels Henrik Abel (1802–1829)](co.png)
 *Niels Henrik Abel (1802–1829)*
   
 One of the oldest problems in mathematics is solving algebraic equations, in particular, finding the roots of polynomial equations. Starting from Sumerian and Babylonians around 2000 BC (BCE), mathematicians and philosophers of Egypt, Greece, India, Arabia, China, and almost all parts of the world attempted to solve polynomial equations.
@@ -129,7 +129,7 @@ $$
   
 ## 3.3 Vieta's Formulae and Formation of Polynomial Equations
   
-![QR Code HQF8L](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code HQF8L](co.png)
   
 ### 3.3.1 Vieta's Formula for Quadratic Equations
   
@@ -196,7 +196,7 @@ Let $p, q \in \mathbb{Q}$ such that $\sqrt{p}$ and $\sqrt{q}$ are irrational and
   
 ## 3.5 Applications of Polynomial Equations in Geometry
   
-![QR Code 1QN29](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code 1QN29](co.png)
   
 #### Example 3.14
   
@@ -212,7 +212,7 @@ Prove that a line cannot intersect a circle at more than two points. Substitutin
   
 ## 3.6–3.7 Solving Higher Degree Polynomials with Additional Information
   
-![QR Code EPBK6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code EPBK6](co.png)
   
 * **Imaginary/Surd roots:** Pair conjugates to form real/rational quadratic factors and divide.
 * **Even powers only:** Substitute $y = x^2$.
@@ -240,7 +240,7 @@ Prove that a line cannot intersect a circle at more than two points. Substitutin
   
 ## 3.8 Polynomial Equations with No Additional Information
   
-![QR Code E5WUH](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code E5WUH](co.png)
   
 ### 3.8.1 Rational Root Theorem
   
@@ -285,7 +285,7 @@ Similarly, the number of negative zeros is bounded by the number of sign changes
 1. Discuss the maximum possible number of positive and negative roots of $9x^9 - 4x^8 + 4x^7 - 3x^6 + 2x^5 + x^3 + 7x^2 + 7x + 2 = 0$.
 2. Discuss the maximum possible number of positive and negative zeros of $x^2 - 5x + 6$ and $x^2 - 5x + 16$. Also draw rough sketch of the graphs.
   
-![Rough sketch of the graphs of x^2 - 5x + 6 and x^2 - 5x + 16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Rough sketch of the graphs of x^2 - 5x + 6 and x^2 - 5x + 16](co.png)
   
 3. Show that $x^9 - 5x^5 + 4x^4 + 2x^2 + 1 = 0$ has at least $6$ imaginary solutions.
 4. Determine the number of positive and negative roots of $x^9 - 5x^8 - 14x^7 = 0$.
@@ -293,7 +293,7 @@ Similarly, the number of negative zeros is bounded by the number of sign changes
   
 ## EXERCISE 3.7 (Multiple Choice Questions)
   
-![QR Code FWDV8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code FWDV8](co.png)
   
 1. A zero of $x^3 + 64$ is: (1) $0$ (2) $4$ (3) $4i$ (4) $-4$.
 2. If $f, g$ have degrees $m, n$ and $h(x) = (f \circ g)(x)$, degree of $h$ is: (1) $mn$ (2) $m+n$ (3) $m^n$ (4) $nm$.
@@ -308,6 +308,6 @@ Similarly, the number of negative zeros is bounded by the number of sign changes
   
 ## ICT Corner
   
-![ICT Corner QR Code FCVU6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code FCVU6](co.png)
   
 Open the browser, type the URL `https://ggbm.at/vchq92pg` (or scan the QR code). GeoGebra workbook named **"12th Standard Mathematics"** will open. Click on **"Theory of Equations"** and select the worksheet **"Relation between roots and co-efficients"**.

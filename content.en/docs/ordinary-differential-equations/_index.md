@@ -80,7 +80,7 @@ references:
 ---
 # Chapter 10: Ordinary Differential Equations
   
-![QR Code - SIUBT](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - SIUBT](fig_10.1.png)
   
 > "Mathematics is the most beautiful and most powerful creation of the human spirit"
   
@@ -88,7 +88,7 @@ references:
   
 ### Motivation and Early Developments
   
-![Stefan Banach](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Stefan Banach](fig_10.1.png)
 *Stefan Banach*
   
 Consider real-life situations where:
@@ -108,7 +108,7 @@ are to be determined. The mathematical formulations of such problems emerge as d
 * (d) Directly proportional to $y^2$ and inversely proportional to $\sqrt{x}$:
   $$\frac{dy}{dx} = k\frac{y^2}{\sqrt{x}}$$
   
-![Johann Bernoulli (1667–1748)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Johann Bernoulli (1667–1748)](fig_10.1.png)
 *Johann Bernoulli (1667–1748)*
   
 ### Learning Objectives
@@ -156,7 +156,7 @@ If a differential equation is expressible in a polynomial form in its derivative
   $$a_n(x)y^{(n)} + a_{n-1}(x)y^{(n-1)} + \cdots + a_1(x)y' + a_0(x)y = g(x)$$
   If $g(x) = 0$, it is **homogeneous**; otherwise, **non-homogeneous**.
   
-![QR Code - GHF1VIS](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - GHF1VIS](fig_10.1.png)
   
 ## 10.4 Formation of Differential Equations
   
@@ -177,7 +177,7 @@ If a differential equation is expressible in a polynomial form in its derivative
   
 ### 10.4.2 From Geometrical Problems
   
-![Fig. 10.1: Family of straight lines passing through the origin](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 10.1: Family of straight lines passing through the origin](fig_10.1.png)
 *Fig. 10.1: Family of straight lines $y = mx$ passing through the origin*
   
 To eliminate $n$ arbitrary constants from a family of curves, differentiate $n$ times and eliminate the constants using the resulting $n+1$ equations.
@@ -216,7 +216,7 @@ To eliminate $n$ arbitrary constants from a family of curves, differentiate $n$ 
 Rewrite $f_1(x)g_1(y)\,dx + f_2(x)g_2(y)\,dy = 0$ as:
 $$\int \frac{f_1(x)}{f_2(x)}\,dx = -\int \frac{g_2(y)}{g_1(y)}\,dy + C$$
   
-![QR Code - U30S8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - U30S8](fig_10.1.png)
   
 ### 10.6.2 Substitution Method
   
@@ -257,7 +257,7 @@ Solve:
   
 ## 10.7 First Order Linear Differential Equations
   
-![QR Code - FXUJV](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - FXUJV](fig_10.1.png)
   
 For $\frac{dy}{dx} + Py = Q$ (where $P, Q$ are functions of $x$ only):
 $$\text{I.F.} = e^{\int P\,dx}, \qquad y\cdot(\text{I.F.}) = \int Q\cdot(\text{I.F.})\,dx + C$$
@@ -291,7 +291,7 @@ Solve:
 * **Newton's Law of Cooling/Warming:** $\frac{dT}{dt} = k(T - T_m)$ ($k < 0$)
 * **Mixture Problems:** $\frac{dx}{dt} = \text{IN} - \text{OUT}$
   
-![Fig. 10.2: Single tank mixture problem](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 10.2: Single tank mixture problem](fig_10.1.png)
 *Fig. 10.2: Single tank mixture model (input / output)*
   
 ### EXERCISE 10.8
@@ -309,7 +309,7 @@ Solve:
   
 ## EXERCISE 10.9 (Multiple Choice Questions)
   
-![QR Code - FL6EV](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - FL6EV](fig_10.1.png)
   
 1. Order and degree of $\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^{1/3} + x^{1/4} = 0$: (1) 2, 3 (2) 3, 3 (3) 2, 6 (4) 2, 4
 2. DE of $y = A\cos(x + B)$: (1) $y'' - y = 0$ (2) $y'' + y = 0$ (3) $y'' = 0$ (4) $x'' = 0$
@@ -339,6 +339,6 @@ Solve:
   
 ## ICT Corner
   
-![QR Code - Z3459](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - Z3459](fig_10.1.png)
   
 Open the browser, type the URL `https://ggbm.at/dy9kwgbt` (or scan the QR code). GeoGebra workbook named **"12th Standard Mathematics Vol-2"** will open. Click on **"Ordinary Differential Equations"** and explore all worksheets.

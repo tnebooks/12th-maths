@@ -79,11 +79,11 @@ references:
 ---
 # அத்தியாயம் 3: சமன்பாட்டியல் (Theory of Equations)
   
-![Paul Dirac](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Paul Dirac](apple.png)
   
 > "சமன்பாட்டின் அழகை இரசிக்க முற்படும் ஒருவர் உண்மையிலேயே நுண்ணறிவோடு இரசிக்க முற்பட்டால் மிகவும் சரியான கோணத்தில்தான் இரசிக்கிறார் எனலாம்." — பால் டிராக்
   
-![Chapter 3 QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Chapter 3 QR Code](apple.png)
   
 ## 3.1 அறிமுகம் (Introduction)
   
@@ -91,7 +91,7 @@ references:
   
 பண்டைய காலத்தில் கணிதவியலாளர்கள் கணக்குகளையும் அதன் தீர்வு முறைகளையும் முழுவதும் வார்த்தைகளால் வடித்தனர். பொது வழிமுறைகளைத் தவிர்த்து குறிப்பிட்ட தீர்வு அமையும் கணக்குகளில் ஆர்வம் செலுத்தினர். குறை எண்களைக் கொண்டுள்ள இருபடிச் சமன்பாடுகளுக்கானத் தீர்வினை பிரம்மகுப்தர்தான் முதல்முறையாகக் கண்டறிந்தார். பல்லுறுப்புக் கோவைகளை ஆராய்ந்த கணிதவியலாளர்களில் சிலர் யூக்லிட், டையோபான்டஸ், பிரம்மகுப்தர், உமர்கய்யாம், ஃபிபனோசி, டெஸ்கார்ட்டே மற்றும் ரூபினி ஆகியோராவர். ஐந்தாம் படி சமன்பாடுகளின் தீர்வு காண இயற்கணித முறையில் சூத்திரமுறை ஏதுமில்லை என்பதை நிரூபிக்க ரூபினி மிக நீண்ட வாதங்களை முன்வைத்தார். இறுதியாக 1823-ஆம் ஆண்டில் நார்வேஜியன் கணிதவியலாளரான **ஏபெல் (1802-1829)** அதனை எளிய முறையில் நிரூபித்தார்.
   
-![Niels Henrik Abel](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Niels Henrik Abel](apple.png)
   
 ஒரு உற்பத்தி நிறுவனம் தன் தயாரிப்புகளை செவ்வக வடிவான பெட்டிகளில் அடைக்க விரும்புகின்றது. அடிமானத்தின் அகலம் $x$, நீளம் $x+6$ மற்றும் உயரம் $x+3$ எனக் கொண்டால் பெட்டியின் கன அளவு $x(x+3)(x+6)$ ஆகும். கன அளவு $2618$ க.அடியாகக் கொண்டால்:
   
@@ -101,11 +101,11 @@ $$
   
 இச்சமன்பாட்டினைத் தீர்க்கும் வகையில் $x$-ன் மதிப்பு அமைந்தால் தேவையான அளவுகளுடன் பெட்டி அமையும்.
   
-![Rectangular Box Diagram](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Rectangular Box Diagram](apple.png)
   
 அதேபோல், $xy$-தளத்தில் ஆதிப்புள்ளியை மையமாகவும் $r$-ஐ ஆரமாகவும் கொண்ட வட்டத்தின் சமன்பாடு $x^2 + y^2 = r^2$ மற்றும் ஒரு நேர்க்கோட்டின் சமன்பாடு $ax + by + c = 0$. இவ்விரண்டின் உடன்நிகழ் சமன்பாடுகளின் தீர்வுகளே அவை வெட்டிக்கொள்ளும் புள்ளிகளைத் தரும்.
   
-![Circle and Line Intersection](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Circle and Line Intersection](apple.png)
   
 பண்டைய காலத்தில் கவராயம் மற்றும் வரைகோல் மட்டும் பயன்படுத்தி உருவாக்க இயலாத மூன்று பிரபலமான கணக்குகள்:
   
@@ -113,11 +113,11 @@ $$
 2. வட்டத்தை சதுரமாக்கல் (கணிதமேதை இராமாநுஜன் இதற்குத் தோராயத் தீர்வு கொடுத்துள்ளார்)
 3. கன சதுரத்தை இரட்டிப்பாக்கல்
   
-![Ancient Geometric Constructions](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Ancient Geometric Constructions](apple.png)
   
 ### கற்றலின் நோக்கங்கள்
   
-![Learning Objectives Icon](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Learning Objectives Icon](apple.png)
   
 இப்பாடப்பகுதி நிறைவுறும்போது மாணவர்கள் அறிந்திருக்க வேண்டியவை:
   
@@ -164,7 +164,7 @@ $a, b, c \in \mathbb{R}$ எனில்:
   
 ## 3.3 வியட்டாவின் சூத்திரங்கள் மற்றும் பல்லுறுப்புக் கோவைச் சமன்பாடுகளை உருவாக்குதல் (Vieta's Formulae and Formation of Polynomial Equations)
   
-![Section 3.3 QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Section 3.3 QR Code](apple.png)
   
 ### 3.3.1 இருபடிச் சமன்பாட்டிற்கான வியட்டாவின் சூத்திரங்கள்
   
@@ -356,7 +356,7 @@ $$
   
 ஒரு வட்டத்தை ஒரு கோடு இரு புள்ளிகளுக்கு மேல் வெட்டாது என நிறுவுக.
   
-![Line Intersecting a Circle](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Line Intersecting a Circle](apple.png)
   
 **தீர்வு:**
 $x^2 + y^2 = r^2$ மற்றும் $y = mx + c$-ஐத் தீர்க்க:
@@ -377,9 +377,9 @@ $$
   
 ## 3.6 & 3.7 கூடுதல் விவரங்களுடன் கூடிய உயர்படி பல்லுறுப்புக்கோவைகள்
   
-![Polynomial Graph Illustration](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Polynomial Graph Illustration](apple.png)
   
-![Section 3.6 QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Section 3.6 QR Code](apple.png)
   
 1. **கற்பனை/முருடு மூலங்கள்:** $x^6 - 13x^5 + 62x^4 - 126x^3 + 65x^2 + 127x - 140 = 0$ (எ.கா 3.15). மூலங்கள் $2 \pm i, 3 \pm \sqrt{2}, 4, -1$.
 2. **இரட்டைப்படை அடுக்குகள் மட்டும் கொண்ட சமன்பாடுகள்:** $x^2 = y$ எனப் பிரதியிடுக. (எ.கா 3.16: $x^4 - 9x^2 + 20 = 0 \implies x = \pm 2, \pm \sqrt{5}$).
@@ -407,7 +407,7 @@ $$
   
 ## 3.8 விகிதமுறு மூலத் தேற்றம் & தலைகீழ் சமன்பாடுகள்
   
-![Section 3.8 QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Section 3.8 QR Code](apple.png)
   
 ### தேற்றம் 3.5: விகிதமுறு மூலத் தேற்றம் (Rational Root Theorem)
   
@@ -447,7 +447,7 @@ $$
   
 ## பயிற்சி 3.7 (பலவுள் தெரிவு வினாக்கள்)
   
-![Exercise 3.7 QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Exercise 3.7 QR Code](apple.png)
   
 1. $x^3 + 64$-ன் ஒரு பூச்சியமாக்கி: (1) $0$ (2) $4$ (3) $4i$ (4) $-4$
 2. $f, g$ என்பன $m, n$ படியுள்ள பல்லுறுப்புக்கோவைகள் மற்றும் $h(x) = (f \circ g)(x)$ எனில் $h$-ன் படி: (1) $mn$ (2) $m+n$ (3) $m^n$ (4) $n^m$
@@ -462,6 +462,6 @@ $$
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code](apple.png)
   
 இணைய உலாவியை திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/vchq92pg` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra-வின் "12th Standard Mathematics" பக்கம் தோன்றும். அவற்றில் "Theory of Equations" எனும் அத்தியாயத்தைத் தேர்வு செய்க.

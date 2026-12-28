@@ -87,9 +87,9 @@ references:
   
 One of the earliest mathematicians who made wonderful discoveries to compute the areas and volumes of geometrical objects was Archimedes of Syracuse ($288\text{ BC} - 212\text{ BC}$). Archimedes proved that the area enclosed by a parabola and a straight line is $\frac{4}{3}$ times the area of an inscribed triangle (see Fig. 9.1).
   
-![Archimedes of Syracuse](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Archimedes of Syracuse](fig_9.1.png)
   
-![Fig. 9.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.1](fig_9.1.png)
 *Fig. 9.1*
   
 He obtained the area by segmenting it into infinitely many elementary areas and then finding their sum. This limiting concept is inbuilt in the definition of the definite integral, which we develop here and apply to finding areas and volumes of certain geometrical shapes.
@@ -144,7 +144,7 @@ Consider a real-valued, bounded function $f(x)$ defined on the closed and bounde
   
 $$a = x_0 < x_1 < x_2 < \dots < x_{n-1} < x_n = b$$
   
-![Fig. 9.2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.2](fig_9.1.png)
 *Fig. 9.2*
   
 In each subinterval $[x_{i-1}, x_i]$, $i = 1, 2, \dots, n$, choose a real number $\xi_i$ arbitrarily such that $x_{i-1} \le \xi_i \le x_i$. Consider the sum:
@@ -165,17 +165,17 @@ $$\int_a^b f(x)\,dx = \lim_{n \to \infty \text{ and } \max(x_i - x_{i-1}) \to 0}
 **Remarks:**
 1. If $f(x) \ge 0$ for all $x \in [a, b]$, then $\int_a^b f(x)\,dx$ equals the geometric area bounded by $y = f(x)$, the $x$-axis, $x = a$, and $x = b$. See Fig. 9.3.
   
-![Fig. 9.3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.3](fig_9.1.png)
 *Fig. 9.3*
   
 2. If $f(x) \le 0$ for all $x \in [a, b]$, then $\int_a^b f(x)\,dx$ equals the negative of the geometric area. The geometric area is $\left\vert{}\int_a^b f(x)\,dx\right\vert{}$. See Fig. 9.4.
   
-![Fig. 9.4](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.4](fig_9.1.png)
 *Fig. 9.4*
   
 3. If $f(x)$ takes both positive and negative values on $[a, b]$, divide $[a, b]$ into subintervals where $f(x)$ keeps constant sign. The geometric area is $\left\vert{}\int_a^{c_1} f(x)\,dx\right\vert{} + \left\vert{}\int_{c_1}^{c_2} f(x)\,dx\right\vert{} + \dots + \left\vert{}\int_{c_k}^b f(x)\,dx\right\vert{}$. See Fig. 9.5.
   
-![Fig. 9.5](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.5](fig_9.1.png)
 *Fig. 9.5*
   
 #### Example 9.1
@@ -244,7 +244,7 @@ If $f(x)$ is a continuous function defined on a closed interval $[a, b]$ and $F(
 #### Example 9.14
 Evaluate $\int_0^{1.5} [x^2]\,dx$, where $[x]$ is the greatest integer function.
   
-![Fig. 9.6](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.6](fig_9.1.png)
 *Fig. 9.6*
   
 **Solution:**
@@ -253,7 +253,7 @@ $$\int_0^{1.5} [x^2]\,dx = \int_0^1 0\,dx + \int_1^{\sqrt{2}} 1\,dx + \int_{\sqr
 #### Example 9.15
 Evaluate $\int_{-4}^4 \vert{}x+3\vert{}\,dx$.
   
-![Fig. 9.7](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.7](fig_9.1.png)
 *Fig. 9.7*
   
 **Solution:**
@@ -318,107 +318,107 @@ $$\Gamma(n) = \int_0^\infty e^{-x} x^{n-1}\,dx = (n-1)!, \quad \int_0^\infty e^{
   
 ### 9.8.1 Area bounded by a curve, $x$-axis, and $x = a, x = b$
   
-![Fig. 9.8](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.8](fig_9.1.png)
 *Fig. 9.8: Curve above the $x$-axis ($A = \int_a^b y\,dx$)*
   
-![Fig. 9.9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.9](fig_9.1.png)
 *Fig. 9.9: Curve below the $x$-axis ($A = -\int_a^b y\,dx = \left\vert{}\int_a^b y\,dx\right\vert{}$)*
   
-![Fig. 9.10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.10](fig_9.1.png)
 *Fig. 9.10: Curve both above and below the $x$-axis*
   
 ### 9.8.2 Area bounded by a curve, $y$-axis, and $y = c, y = d$
   
-![Fig. 9.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.11](fig_9.1.png)
 *Fig. 9.11: Curve right of the $y$-axis ($A = \int_c^d x\,dy$)*
   
-![Fig. 9.12](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.12](fig_9.1.png)
 *Fig. 9.12: Curve left of the $y$-axis ($A = -\int_c^d x\,dy = \left\vert{}\int_c^d x\,dy\right\vert{}$)*
   
-![Fig. 9.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.13](fig_9.1.png)
 *Fig. 9.13: Curve on both sides of the $y$-axis*
   
 #### Example 9.47
 Find the area bounded by $6x + 5y = 30$, $x$-axis, $x = -1$, and $x = 3$.
   
-![Fig. 9.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.14](fig_9.1.png)
 *Fig. 9.14*
   
 #### Example 9.48
 Find the area bounded by $7x - 5y = 35$, $x$-axis, $x = -2$, and $x = 3$.
   
-![Fig. 9.15](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.15](fig_9.1.png)
 *Fig. 9.15*
   
 #### Example 9.49
 Find the area of the ellipse $\frac{x^2}{a^2} + \frac{y^2}{b^2} = 1$.
   
-![Fig. 9.16](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.16](fig_9.1.png)
 *Fig. 9.16*
   
-![Fig. 9.17](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.17](fig_9.1.png)
 *Fig. 9.17*
   
 #### Example 9.50
 Find the area bounded between the parabola $y^2 = 4ax$ and its latus rectum.
   
-![Fig. 9.18](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.18](fig_9.1.png)
 *Fig. 9.18*
   
-![Fig. 9.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.19](fig_9.1.png)
 *Fig. 9.19*
   
 #### Example 9.51
 Find the area bounded by the $y$-axis and the parabola $x = 5 - 4y - y^2$.
   
-![Fig. 9.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.20](fig_9.1.png)
 *Fig. 9.20*
   
 #### Example 9.52
 Find the area bounded by $x$-axis, $y = \sin x$, $x = 0$, and $x = 2\pi$.
   
-![Fig. 9.21](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.21](fig_9.1.png)
 *Fig. 9.21*
   
 #### Example 9.53
 Find the area bounded by $x$-axis, $y = \vert{}\cos x\vert{}$, $x = 0$, and $x = \pi$.
   
-![Fig. 9.22](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.22](fig_9.1.png)
 *Fig. 9.22*
   
 ### 9.8.3 Area bounded between two curves
   
-![Fig. 9.23](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.23](fig_9.1.png)
 *Fig. 9.23: $A = \int_a^b [y_U - y_L]\,dx$*
   
-![Fig. 9.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.24](fig_9.1.png)
 *Fig. 9.24: $A = \int_c^d [x_R - x_L]\,dy$*
   
-![Fig. 9.25](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.25](fig_9.1.png)
 *Fig. 9.25*
   
-![Fig. 9.26](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.26](fig_9.1.png)
 *Fig. 9.26*
   
-![Fig. 9.27](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.27](fig_9.1.png)
 *Fig. 9.27*
   
-![Fig. 9.28](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.28](fig_9.1.png)
 *Fig. 9.28*
   
-![Fig. 9.29](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.29](fig_9.1.png)
 *Fig. 9.29*
   
-![Fig. 9.30](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.30](fig_9.1.png)
 *Fig. 9.30*
   
-![Fig. 9.31](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.31](fig_9.1.png)
 *Fig. 9.31*
   
-![Fig. 9.32](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.32](fig_9.1.png)
 *Fig. 9.32*
   
-![Fig. 9.33](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.33](fig_9.1.png)
 *Fig. 9.33*
   
 ### EXERCISE 9.8
@@ -436,40 +436,40 @@ Find the area bounded by $x$-axis, $y = \vert{}\cos x\vert{}$, $x = 0$, and $x =
   
 ## 9.9 Volume of a Solid Obtained by Revolving Area About an Axis
   
-![Fig. 9.34](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.34](fig_9.1.png)
 *Fig. 9.34*
   
-![Fig. 9.35](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.35](fig_9.1.png)
 *Fig. 9.35*
   
-![Fig. 9.36](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.36](fig_9.1.png)
 *Fig. 9.36: Solid of revolution about the $x$-axis ($V = \pi \int_a^b y^2\,dx$)*
   
-![Fig. 9.37](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.37](fig_9.1.png)
 *Fig. 9.37: Solid of revolution about the $y$-axis ($V = \pi \int_c^d x^2\,dy$)*
   
-![Fig. 9.38](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.38](fig_9.1.png)
 *Fig. 9.38*
   
-![Fig. 9.39](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.39](fig_9.1.png)
 *Fig. 9.39*
   
-![Fig. 9.40](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.40](fig_9.1.png)
 *Fig. 9.40*
   
-![Fig. 9.41](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.41](fig_9.1.png)
 *Fig. 9.41*
   
-![Fig. 9.42](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.42](fig_9.1.png)
 *Fig. 9.42*
   
-![Fig. 9.43](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.43](fig_9.1.png)
 *Fig. 9.43*
   
-![Fig. 9.44](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.44](fig_9.1.png)
 *Fig. 9.44*
   
-![Fig. 9.45](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.45](fig_9.1.png)
 *Fig. 9.45*
   
 ### EXERCISE 9.9
@@ -480,7 +480,7 @@ Find the area bounded by $x$-axis, $y = \vert{}\cos x\vert{}$, $x = 0$, and $x =
 4. Volume generated when the region between $y = x$ and $y = x^2$ is rotated $360^\circ$ about the $x$-axis.
 5. Volume of a right circular conical frustum (see Fig. 9.46).
   
-![Fig. 9.46](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 9.46](fig_9.1.png)
 *Fig. 9.46*
   
 6. Volume of an ellipsoid obtained by revolving an ellipse with major axis $20\text{ cm}$ and minor axis $10\text{ cm}$ about its major axis.

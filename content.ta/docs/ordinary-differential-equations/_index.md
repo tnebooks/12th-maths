@@ -80,7 +80,7 @@ references:
 ---
 # அத்தியாயம் 10: சாதாரண வகைக்கெழுச் சமன்பாடுகள் (Ordinary Differential Equations)
   
-![QR Code - CZBFIE](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - CZBFIE](1.png)
   
 > "கணிதவியலானது மனித உணர்வின் மிகவும் அழகான மற்றும் சக்திவாய்ந்த படைப்பாகும்" — ஸ்டீபன் பானாக்
   
@@ -99,7 +99,7 @@ references:
 * (c) $x$-ஐப் பொருத்து $y$-இன் மாறுவீதம் $y$-க்கு எதிர் விகிதத்தில் உள்ளது: $\frac{dy}{dx} = \frac{k}{y}$
 * (d) $x$-ஐப் பொருத்து $y$-இன் மாறுவீதம் $y^2$-க்கு நேர்விகிதத்திலும் மற்றும் $\sqrt{x}$-க்கு எதிர்விகிதத்திலும் உள்ளது: $\frac{dy}{dx} = k\frac{y^2}{\sqrt{x}}$
   
-![ஜோஹன் பெர்னோலி (1667-1748)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ஜோஹன் பெர்னோலி (1667-1748)](1.png)
   
 ### கற்றலின் நோக்கங்கள்
 * வகைக்கெழுச் சமன்பாடுகளை வகைப்படுத்துதல்.
@@ -145,7 +145,7 @@ $$a_n(x)y^{(n)} + a_{n-1}(x)y^{(n-1)} + \cdots + a_1(x)y' + a_0(x)y = g(x)$$
 ### 10.4.2 வடிவக் கணிதத்திலிருந்து உருவாக்குதல்
 $n$ மாறிலிகளைக் கொண்ட ஒரு வளைவரைக் குடும்பத்தின் சமன்பாட்டிலிருந்து அம்மாறிலிகளை நீக்க, சமன்பாட்டைத் தொடர்ந்து $n$ முறை வகையிட்டு கிடைக்கும் $(n+1)$ சமன்பாடுகளைப் பயன்படுத்தி $n$-ஆம் வரிசை வகைக்கெழுச் சமன்பாட்டைப் பெறலாம்.
   
-![படம் 10.1 - ஆதி வழியாகச் செல்லும் நேர்க்கோடுகளின் தொகுதி](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 10.1 - ஆதி வழியாகச் செல்லும் நேர்க்கோடுகளின் தொகுதி](1.png)
   
 ---
   
@@ -193,13 +193,13 @@ $\frac{dy}{dx} = f(ax + by + c)$ எனும் வடிவில் உள்
 4. **கலவை கணக்குகள் (Mixture Problems):**
    $$\frac{dx}{dt} = \text{உள்ளீடு} - \text{வெளியீடு}$$
   
-![படம் 10.2 - கலவை கணக்குகள் கொள்கலன் மாதிரி](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 10.2 - கலவை கணக்குகள் கொள்கலன் மாதிரி](1.png)
   
 ---
   
 ## பயிற்சி 10.9 (பலவுள் தெரிவு வினாக்கள்)
   
-![QR Code - CA9U1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - CA9U1](1.png)
   
 1. $\frac{d^2y}{dx^2} + \left(\frac{dy}{dx}\right)^{1/3} + x^{1/4} = 0$ எனும் வகைக்கெழுச் சமன்பாட்டின் வரிசை மற்றும் படி முறையே:
    (1) $2, 3$ (2) $3, 3$ (3) $2, 6$ (4) $2, 4$
@@ -216,6 +216,6 @@ $\frac{dy}{dx} = f(ax + by + c)$ எனும் வடிவில் உள்
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner QR Code - RY1AX](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code - RY1AX](1.png)
   
 இணைய உலாவியைத் திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/dy9kwgbt` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra - "12th Standard Mathematics Vol-2" பக்கம் தோன்றும். அவற்றில் "Ordinary Differential Equations" எனும் அத்தியாயத்தைத் தேர்வு செய்க.

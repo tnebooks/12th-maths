@@ -118,7 +118,7 @@ references:
   
 > "Imaginary numbers are a fine and wonderful refuge of the divine spirit almost an amphibian between being and non-being." — **Gottfried Leibniz**
 
-![*Rafael Bombelli (1526–1572)*](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![*Rafael Bombelli (1526–1572)*](fig_2.1.png)
   
 *Rafael Bombelli (1526–1572)*
   
@@ -148,10 +148,10 @@ Consider the two equations:
 | $x = \pm\sqrt{1}$ | $x = \pm\sqrt{-1}$ |
 | $x = \pm 1$ | $x = \pm ?$ |
   
-![Fig. 2.1: f(x) = x^2 - 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.1: f(x) = x^2 - 1](fig_2.1.png)
 *Fig. 2.1:* $f(x) = x^2 - 1$
   
-![Fig. 2.2: f(x) = x^2 + 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.2: f(x) = x^2 + 1](fig_2.1.png)
 *Fig. 2.2:* $f(x) = x^2 + 1$
   
 Equation 1 has two real solutions, $x = -1$ and $x = 1$. Equation 2 has no real solutions since the graph of $f(x) = x^2 + 1$ does not cross the $x$-axis. If equation 2 has solutions, we must create an imaginary unit $i = \sqrt{-1}$, so that $i^2 = -1$.
@@ -218,47 +218,47 @@ Two complex numbers $z_1 = x_1 + iy_1$ and $z_2 = x_2 + iy_2$ are equal if and o
   
 ### 2.2.2 Argand Plane
   
-![Fig. 2.3: Complex number as a point](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.3: Complex number as a point](fig_2.1.png)
 *Fig. 2.3: Complex number as a point*
   
-![Fig. 2.4: Complex number by a position vector](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.4: Complex number by a position vector](fig_2.1.png)
 *Fig. 2.4: Complex number by a position vector*
   
-![Fig. 2.5: Complex number as a vector](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.5: Complex number as a vector](fig_2.1.png)
 *Fig. 2.5: Complex number as a vector*
   
-![Fig. 2.6: Complex numbers as points](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.6: Complex numbers as points](fig_2.1.png)
 *Fig. 2.6: Complex numbers as points*
   
-![Fig. 2.7: Complex numbers as position vectors](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.7: Complex numbers as position vectors](fig_2.1.png)
 *Fig. 2.7: Complex numbers as position vectors*
   
 ### 2.2.3 Algebraic Operations on Complex Numbers
   
 * **Scalar multiplication:** If $z = x + iy$ and $k \in \mathbb{R}$, then $kz = (kx) + (ky)i$.
   
-![Fig. 2.8: k = 2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.8: k = 2](fig_2.1.png)
 *Fig. 2.8:* $k = 2$
   
-![Fig. 2.9: k = 1/2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.9: k = 1/2](fig_2.1.png)
 *Fig. 2.9:* $k = \frac{1}{2}$
   
-![Fig. 2.10: k = -1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.10: k = -1](fig_2.1.png)
 *Fig. 2.10:* $k = -1$
   
 * **Addition:** $z_1 + z_2 = (x_1 + x_2) + i(y_1 + y_2)$.
   
-![Fig. 2.11: Addition of complex numbers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.11: Addition of complex numbers](fig_2.1.png)
 *Fig. 2.11*
   
 * **Subtraction:** $z_1 - z_2 = (x_1 - x_2) + i(y_1 - y_2)$.
   
-![Fig. 2.12: Subtraction of complex numbers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.12: Subtraction of complex numbers](fig_2.1.png)
 *Fig. 2.12*
   
 * **Multiplication:** $z_1 z_2 = (x_1 x_2 - y_1 y_2) + i(x_1 y_2 + x_2 y_1)$.
   
-![Fig. 2.13: Rotation by i](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.13: Rotation by i](fig_2.1.png)
 *Fig. 2.13: Multiplication by $i$ rotates $z$ by $90^\circ$ ($\frac{\pi}{2}$ radians) counter-clockwise about the origin.*
   
 ### EXERCISE 2.2
@@ -297,10 +297,10 @@ Two complex numbers $z_1 = x_1 + iy_1$ and $z_2 = x_2 + iy_2$ are equal if and o
   
 The conjugate of $z = x + iy$ is $\overline{z} = x - iy$. Geometrically, it is the reflection of $z$ across the real axis.
   
-![Fig. 2.14: Conjugate of a complex number](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.14: Conjugate of a complex number](fig_2.1.png)
 *Fig. 2.14*
   
-![Fig. 2.15: Conjugate of a complex number](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.15: Conjugate of a complex number](fig_2.1.png)
 *Fig. 2.15*
   
 ### 2.4.2 Properties of Complex Conjugates
@@ -328,7 +328,7 @@ The conjugate of $z = x + iy$ is $\overline{z} = x - iy$. Geometrically, it is t
   
 ## 2.5 Modulus of a Complex Number
   
-![Fig. 2.16: Modulus of a complex number](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.16: Modulus of a complex number](fig_2.1.png)
 *Fig. 2.16*
   
 #### Definition 2.4
@@ -349,19 +349,19 @@ $$
 6. $|z^n| = |z|^n$, $n \in \mathbb{Z}$
 7. $\operatorname{Re}(z) \le |z|$ and $\operatorname{Im}(z) \le |z|$
   
-![Fig. 2.17: Triangle inequality](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.17: Triangle inequality](fig_2.1.png)
 *Fig. 2.17: Triangle Inequality*
   
-![Fig. 2.18: Distance between two complex numbers](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.18: Distance between two complex numbers](fig_2.1.png)
 *Fig. 2.18*
   
-![Fig. 2.19: Example 2.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.19: Example 2.11](fig_2.1.png)
 *Fig. 2.19*
   
-![Fig. 2.20: Example 2.13](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.20: Example 2.13](fig_2.1.png)
 *Fig. 2.20*
   
-![Fig. 2.21: Example 2.14](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.21: Example 2.14](fig_2.1.png)
 *Fig. 2.21*
   
 ### 2.5.2 Square Roots of a Complex Number
@@ -387,20 +387,20 @@ $$
   
 ## 2.6 Geometry and Locus of Complex Numbers
   
-![Fig. 2.22: Isosceles right triangle](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.22: Isosceles right triangle](fig_2.1.png)
 *Fig. 2.22*
   
 **Equation of a Circle:** $|z - z_0| = r$ represents a circle with centre $z_0$ and radius $r$.
 * $|z - z_0| < r$: interior of the circle.
 * $|z - z_0| > r$: exterior of the circle.
   
-![Fig. 2.23: Circle](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.23: Circle](fig_2.1.png)
 *Fig. 2.23*
   
-![Fig. 2.24: Example 2.19](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.24: Example 2.19](fig_2.1.png)
 *Fig. 2.24*
   
-![Fig. 2.25: Example 2.20](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.25: Example 2.20](fig_2.1.png)
 *Fig. 2.25*
   
 ### EXERCISE 2.6
@@ -415,13 +415,13 @@ $$
   
 ### 2.7.1 Polar Form
   
-![Fig. 2.26: Rectangular coordinates](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.26: Rectangular coordinates](fig_2.1.png)
 *Fig. 2.26: Rectangular coordinates*
   
-![Fig. 2.27: Polar coordinates](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.27: Polar coordinates](fig_2.1.png)
 *Fig. 2.27: Polar coordinates*
   
-![Fig. 2.28: Superimpose polar coordinates](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.28: Superimpose polar coordinates](fig_2.1.png)
 *Fig. 2.28: Superimposing polar and rectangular coordinates*
   
 $$
@@ -430,19 +430,19 @@ $$
   
 where $r = |z| = \sqrt{x^2 + y^2}$ and $\theta = \arg(z)$. The **principal argument** satisfies $-\pi < \operatorname{Arg}(z) \le \pi$.
   
-![Fig. 2.29: Principal argument](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.29: Principal argument](fig_2.1.png)
 *Fig. 2.29*
   
-![Fig. 2.30: I-Quadrant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.30: I-Quadrant](fig_2.1.png)
 *Fig. 2.30: I-Quadrant ($\theta = \alpha$)*
   
-![Fig. 2.31: II-Quadrant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.31: II-Quadrant](fig_2.1.png)
 *Fig. 2.31: II-Quadrant ($\theta = \pi - \alpha$)*
   
-![Fig. 2.32: III-Quadrant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.32: III-Quadrant](fig_2.1.png)
 *Fig. 2.32: III-Quadrant ($\theta = \alpha - \pi$)*
   
-![Fig. 2.33: IV-Quadrant](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.33: IV-Quadrant](fig_2.1.png)
 *Fig. 2.33: IV-Quadrant ($\theta = -\alpha$)*
   
 ### 2.7.2 Euler's Form
@@ -456,34 +456,34 @@ $$
 * $z_1 z_2 = r_1 r_2[\cos(\theta_1 + \theta_2) + i\sin(\theta_1 + \theta_2)]$
 * $\frac{z_1}{z_2} = \frac{r_1}{r_2}[\cos(\theta_1 - \theta_2) + i\sin(\theta_1 - \theta_2)]$
   
-![Fig. 2.34: Arguments of 1, i, -1, -i](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.34: Arguments of 1, i, -1, -i](fig_2.1.png)
 *Fig. 2.34*
   
-![Fig. 2.35: Illustration](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.35: Illustration](fig_2.1.png)
 *Fig. 2.35*
   
-![Fig. 2.36: Example 2.22(i)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.36: Example 2.22(i)](fig_2.1.png)
 *Fig. 2.36*
   
-![Fig. 2.37: Example 2.22(ii)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.37: Example 2.22(ii)](fig_2.1.png)
 *Fig. 2.37*
   
-![Fig. 2.38: Example 2.22(iii)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.38: Example 2.22(iii)](fig_2.1.png)
 *Fig. 2.38*
   
-![Fig. 2.39: Example 2.22(iv)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.39: Example 2.22(iv)](fig_2.1.png)
 *Fig. 2.39*
   
-![Fig. 2.40: Example 2.24](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.40: Example 2.24](fig_2.1.png)
 *Fig. 2.40*
   
-![Fig. 2.41: Inverse in polar form](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.41: Inverse in polar form](fig_2.1.png)
 *Fig. 2.41*
   
-![Fig. 2.42: Product in polar form](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.42: Product in polar form](fig_2.1.png)
 *Fig. 2.42*
   
-![Fig. 2.43: Quotient in polar form](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.43: Quotient in polar form](fig_2.1.png)
 *Fig. 2.43*
   
 ### EXERCISE 2.7
@@ -515,7 +515,7 @@ $$
 z^{1/n} = r^{1/n}\left[\cos\left(\frac{\theta + 2k\pi}{n}\right) + i\sin\left(\frac{\theta + 2k\pi}{n}\right)\right], \quad k = 0, 1, \dots, n - 1
 $$
   
-![Fig. 2.44: nth root of a complex number](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.44: nth root of a complex number](fig_2.1.png)
 *Fig. 2.44:* $n^{\text{th}}$ *roots of a complex number*
   
 ### 2.8.3 The $n^{\text{th}}$ Roots of Unity
@@ -524,16 +524,16 @@ The solutions to $z^n = 1$ are $1, \omega, \omega^2, \dots, \omega^{n-1}$ where 
 * Sum of roots: $1 + \omega + \omega^2 + \dots + \omega^{n-1} = 0$.
 * Product of roots: $1 \cdot \omega \cdot \omega^2 \cdots \omega^{n-1} = (-1)^{n-1}$.
   
-![Fig. 2.45: nth roots of unity](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.45: nth roots of unity](fig_2.1.png)
 *Fig. 2.45:* $n^{\text{th}}$ *roots of unity*
   
-![Fig. 2.46: Cube roots of unity](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.46: Cube roots of unity](fig_2.1.png)
 *Fig. 2.46: Cube roots of unity*
   
-![Fig. 2.47: Fourth roots of unity](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.47: Fourth roots of unity](fig_2.1.png)
 *Fig. 2.47: Fourth roots of unity*
   
-![Fig. 2.48: Equilateral triangle inscribed in circle](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Fig. 2.48: Equilateral triangle inscribed in circle](fig_2.1.png)
 *Fig. 2.48*
   
 ### EXERCISE 2.8

@@ -55,11 +55,11 @@ references:
 ---
 # அத்தியாயம் 4: நேர்மாறு முக்கோணவியல் சார்புகள் (Inverse Trigonometric Functions)
   
-![QR Code - VESDM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - VESDM](fig_4.1.png)
   
 > *"பெரும்பாலும் ஒன்றை மற்றொன்றாக மாற்றுவதும் வடிவியலை மொழியில் மாற்றுவதும் கணிதத்தின் ஆற்றலாகும்"* — **மார்கஸ் டு சாடோய்**
   
-![Portrait of Marcus du Sautoy / Chapter Illustration](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Portrait of Marcus du Sautoy / Chapter Illustration](fig_4.1.png)
   
 ---
   
@@ -67,7 +67,7 @@ references:
   
 நம் அன்றாட வாழ்க்கையில் அளவீட்டுக் கருவிகளைக் கொண்டு அளவிட முடியாத கணக்குகளுக்கு மறைமுக அளவீடுகளால் தீர்வு காணப்படுகிறது. மலைகள் மற்றும் உயரமான கட்டிடங்களின் உயரங்களை அளவீட்டுக் கருவிகளைக் கொண்டு கண்டறிய இயலாதபோது அவைகளைக் கண்டறிய முக்கோணவியல் நமக்கு உதவுகிறது. பொறியியல் மற்றும் இயற்பியல் உள்ளிட்ட இதர அறிவியல் பிரிவுகளில் முக்கோணவியல் சார்புகளும் மற்றும் அவற்றின் நேர்மாறு முக்கோணவியல் சார்புகளும் பரவலாகப் பயன்படுத்தப்படுகிறது.
   
-![Portrait of John F.W. Herschel (1792-1871)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Portrait of John F.W. Herschel (1792-1871)](fig_4.1.png)
 *ஜான் F.W. ஹெர்சே (1792-1871)*
   
 மேலும் இச்சார்புகள், ஒரு செங்கோண முக்கோணத்தில் இரு பக்கங்களின் நீளங்களை மட்டுமே அறிந்து அம்முக்கோணத்திற்கு தீர்வு காணும் கணக்குகளில் மட்டுமல்லாமல்,
@@ -80,7 +80,7 @@ $$
   
 மின்சாதன அலைவு காட்டி (Oscilloscope) எனும் கருவி சைன் சார்பின் வளைவரைகளைப் போன்று மின்சமிக்கைகளை வரைபடங்களாக மாற்றுகிறது. கட்டுப்பாட்டுக்கருவிகளைக் கொண்டு சைன் வளைவரையின் வீச்சு, காலஅளவு மற்றும் நிலை மாற்றத்தை மாற்றலாம். மனித உடலின் இதயத்துடிப்புகளை அளவிடுதல் போன்று பல்வேறு பயன்பாடுகளில் அலைவுக்காட்டிக்கருவி பயன்படுத்தப்படுகிறது. அத்தகைய பயன்பாடுகளில் முக்கோணவியல் சார்புகள் முக்கிய பங்கு வகிக்கிறது.
   
-![Oscilloscope Illustration](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![Oscilloscope Illustration](fig_4.1.png)
   
 நேர்மாறு முக்கோணவியல் சார்புகளை சில எளிய எடுத்துக்காட்டுகளின் மூலம் விளக்குவோம்.
   
@@ -94,7 +94,7 @@ $$
   
 எனக் கணக்கிடப்படுகிறது. படத்திலுள்ள செங்கோண முக்கோணத்திலிருந்து, $\tan\theta = \frac{\Delta y}{\Delta x}$. எனவே, $\tan\theta = m$. இங்கு $\theta$-வின் மதிப்பைக் கண்டறிய முக்கோணவியல் சார்பின் நேர்மாறு தேவைப்படுகிறது. இதனை "நேர்மாறு தொடுகோட்டுச் சார்பு (inverse tangent function)" என்போம்.
   
-![படம் 4.1: சாய்வு கணக்கு - நேர்க்கோடு y = mx + b மற்றும் சாய்வு m = Δy/Δx = tan θ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.1: சாய்வு கணக்கு - நேர்க்கோடு y = mx + b மற்றும் சாய்வு m = Δy/Δx = tan θ](fig_4.1.png)
 *படம் 4.1*
   
 ### விளக்க எடுத்துக்காட்டு - 2 (திரைப்பட அரங்கின் திரைகள்)
@@ -107,17 +107,17 @@ $$
   
 பார்வைக் கோணம் $\theta$ என்பது $x$-ன் சார்பு என்பதை கவனிக்க.
   
-![படம் 4.2: திரைப்பட அரங்கின் திரை மற்றும் பார்வைக் கோணம் θ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.2: திரைப்பட அரங்கின் திரை மற்றும் பார்வைக் கோணம் θ](fig_4.1.png)
 *படம் 4.2*
   
 ### விளக்க எடுத்துக்காட்டு - 3 (இழுப்புப்பாலம்)
   
 படத்தில் காண்பது போன்ற இரட்டைமடிப் பலகு இழுப்புப்பாலம் ஒன்றினைக் கருதுவோம். ஒவ்வொரு மடிப்பலகும் $40$ மீட்டர் நீளம் கொண்டது. $33$ மீட்டர் அகலமுடைய கப்பலொன்று பாலத்தைக் கடக்க வேண்டும். பாலத்தைக் கப்பல் கடக்க, ஒவ்வொரு மடிப்பலகும் திறப்பதற்கு ஏற்படுத்தும் மீச்சிறுகோணம் $\theta$-ஐக் கண்டறிய நேர்மாறு முக்கோணவியல் சார்பு பயன்படுகிறது.
   
-![படம் 4.3: இரட்டைமடிப் பலகு இழுப்புப்பாலம் (QR Code: HP6STM)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.3: இரட்டைமடிப் பலகு இழுப்புப்பாலம் (QR Code: HP6STM)](fig_4.1.png)
 *படம் 4.3*
   
-![QR Code - HP6STM](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - HP6STM](fig_4.1.png)
   
 அலகு வட்டத்தினைப் பயன்படுத்தி, மெய்யெண்களின் முக்கோணவியல் சார்புகள் (இங்கு ஆரையனில் கோணங்கள் மதிப்பிடப்படுகின்றன) குறித்து பதினொன்றாம் வகுப்பில் படித்தோம். இப்பாடப்பகுதியில், நேர்மாறு முக்கோணவியல் சார்புகள், அதன் வரைபடங்கள் மற்றும் பண்புகளைப் பற்றி கற்றறிவோம்.
   
@@ -190,10 +190,10 @@ $\mathbb{R}$-ஐ சார்பகமாகவும் மற்றும் $
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | $y = \sin x$ | $0$ | $\frac{1}{2}$ | $\frac{1}{\sqrt{2}}$ | $\frac{\sqrt{3}}{2}$ | $1$ | $0$ | $-1$ | $0$ |
   
-![படம் 4.4: y = sin x, 0 ≤ x ≤ 2π வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.4: y = sin x, 0 ≤ x ≤ 2π வரைபடம்](fig_4.1.png)
 *படம் 4.4: $[0, 2\pi]$-ல் $y = \sin x$*
   
-![படம் 4.5: y = sin x, x ∈ R முழு வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.5: y = sin x, x ∈ R முழு வரைபடம்](fig_4.1.png)
 *படம் 4.5: $y = \sin x, x \in \mathbb{R}$*
   
 > **குறிப்பு:** $0 \le x \le \pi$-ல் $\sin x \ge 0$ ஆகும். $\pi < x < 2\pi$-ல் $\sin x < 0$ ஆகும்.
@@ -225,16 +225,16 @@ $$
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | $y = \sin^{-1}x$ | $-\frac{\pi}{2}$ | $-\frac{\pi}{4}$ | $0$ | $\frac{\pi}{4}$ | $\frac{\pi}{2}$ |
   
-![படம் 4.6: y = sin⁻¹ x வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.6: y = sin⁻¹ x வரைபடம்](fig_4.1.png)
 *படம் 4.6: $y = \sin^{-1}x$*
   
-![படம் 4.7: [-π/2, π/2]-ல் y = sin x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.7: [-π/2, π/2]-ல் y = sin x](fig_4.1.png)
 *படம் 4.7: $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$-ல் $y = \sin x$*
   
-![படம் 4.8: y = sin⁻¹ x, -1 ≤ x ≤ 1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.8: y = sin⁻¹ x, -1 ≤ x ≤ 1](fig_4.1.png)
 *படம் 4.8: $y = \sin^{-1}x$*
   
-![படம் 4.9: y = x கோட்டின் ஊடாக y = sin x மற்றும் y = sin⁻¹ x வரைபடங்களின் பிரதிபலிப்பு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.9: y = x கோட்டின் ஊடாக y = sin x மற்றும் y = sin⁻¹ x வரைபடங்களின் பிரதிபலிப்பு](fig_4.1.png)
 *படம் 4.9*
   
 ### எடுத்துக்காட்டுகள் 4.1 – 4.4
@@ -264,10 +264,10 @@ $$
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | $y = \cos x$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{1}{\sqrt{2}}$ | $\frac{1}{2}$ | $0$ | $-1$ | $0$ | $1$ |
   
-![படம் 4.10: [0, 2π]-ல் y = cos x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.10: [0, 2π]-ல் y = cos x](fig_4.1.png)
 *படம் 4.10*
   
-![படம் 4.11: y = cos x, x ∈ R முழு வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.11: y = cos x, x ∈ R முழு வரைபடம்](fig_4.1.png)
 *படம் 4.11*
   
 ### 4.4.2 கொசைன் சார்பின் பண்புகள்
@@ -276,7 +276,7 @@ $$
 (ii) $y$-அச்சைப் பொறுத்து சமச்சீராக இருப்பதால் இரட்டைச் சார்பாகும் ($\cos(-x) = \cos x$).
 (iii) $-1 \le \cos x \le 1, \forall x \in \mathbb{R}$.
   
-![QR Code - IWCMX](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - IWCMX](fig_4.1.png)
 *பயன்பாடுகள் (QR Code: IWCMX)*
   
 #### மாதிரி-1 (கடல் அலைகள்)
@@ -291,7 +291,7 @@ $$
   
 #### மாதிரி-2 (வட்ட இயக்கம்)
   
-![படம் 4.12: y = 4 sin θ வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.12: y = 4 sin θ வரைபடம்](fig_4.1.png)
 *படம் 4.12: $y = 4\sin\theta$*
   
 ### 4.4.3 நேர்மாறு கொசைன் சார்பு மற்றும் அதன் பண்புகள்
@@ -306,14 +306,14 @@ $$
   
 ### 4.4.4 நேர்மாறு கொசைன் சார்பின் வரைபடம்
   
-![படம் 4.13: [0, π]-ல் y = cos x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.13: [0, π]-ல் y = cos x](fig_4.1.png)
 *படம் 4.13*
   
 | $x$ | $-1$ | $-\frac{\sqrt{2}}{2}$ | $0$ | $\frac{\sqrt{2}}{2}$ | $1$ |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | $y = \cos^{-1}x$ | $\pi$ | $\frac{3\pi}{4}$ | $\frac{\pi}{2}$ | $\frac{\pi}{4}$ | $0$ |
   
-![படம் 4.14: y = cos⁻¹ x வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.14: y = cos⁻¹ x வரைபடம்](fig_4.1.png)
 *படம் 4.14: $y = \cos^{-1}x$*
   
 ### எடுத்துக்காட்டுகள் 4.5 – 4.7
@@ -343,10 +343,10 @@ $$
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | $y = \tan x$ | $-\sqrt{3}$ | $-1$ | $-\frac{\sqrt{3}}{3}$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ |
   
-![படம் 4.15: (-π/2, π/2)-ல் y = tan x மற்றும் தொலைத் தொடுகோடுகள்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.15: (-π/2, π/2)-ல் y = tan x மற்றும் தொலைத் தொடுகோடுகள்](fig_4.1.png)
 *படம் 4.15*
   
-![படம் 4.16: y = tan x முழு வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.16: y = tan x முழு வரைபடம்](fig_4.1.png)
 *படம் 4.16*
   
 ### 4.5.3 நேர்மாறு தொடுகோட்டுச் சார்பு (வரையறை 4.5)
@@ -357,14 +357,14 @@ $$
   
 ### 4.5.4 நேர்மாறு தொடுகோட்டுச் சார்பின் வரைபடம்
   
-![படம் 4.17: (-π/2, π/2)-ல் y = tan x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.17: (-π/2, π/2)-ல் y = tan x](fig_4.1.png)
 *படம் 4.17*
   
 | $x$ | $-1$ | $-\frac{\sqrt{3}}{3}$ | $0$ | $1$ |
 | :--- | :---: | :---: | :---: | :---: |
 | $y = \tan^{-1}x$ | $-\frac{\pi}{4}$ | $-\frac{\pi}{6}$ | $0$ | $\frac{\pi}{4}$ |
   
-![படம் 4.18: y = tan⁻¹ x வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.18: y = tan⁻¹ x வரைபடம்](fig_4.1.png)
 *படம் 4.18*
   
 ### எடுத்துக்காட்டுகள் 4.8 – 4.11
@@ -374,7 +374,7 @@ $$
 * **எடுத்துக்காட்டு 4.10:** $\tan^{-1}(-1) + \cos^{-1}\left(\frac{1}{2}\right) + \sin^{-1}\left(-\frac{1}{2}\right) = -\frac{\pi}{4} + \frac{\pi}{3} - \frac{\pi}{6} = -\frac{\pi}{12}$.
 * **எடுத்துக்காட்டு 4.11:** $\tan(\sin^{-1}x) = \frac{x}{\sqrt{1 - x^2}}, \; -1 < x < 1$ என நிரூபித்தல்.
   
-![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.11](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.11](fig_4.1.png)
   
 ### பயிற்சி 4.3
   
@@ -387,10 +387,10 @@ $$
   
 ## 4.6 கொசீகண்ட் சார்பு மற்றும் நேர்மாறு கொசீகண்ட் சார்பு
   
-![படம் 4.19: (0, 2π)-ல் y = cosec x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.19: (0, 2π)-ல் y = cosec x](fig_4.1.png)
 *படம் 4.19*
   
-![படம் 4.20: y = cosec x முழு வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.20: y = cosec x முழு வரைபடம்](fig_4.1.png)
 *படம் 4.20*
   
 #### வரையறை 4.6
@@ -399,20 +399,20 @@ $$
 \operatorname{cosec}^{-1} : (-\infty, -1] \cup [1, \infty) \to \left[-\frac{\pi}{2}, 0\right) \cup \left(0, \frac{\pi}{2}\right]
 $$
   
-![படம் 4.21: முதன்மை சார்பகத்தில் y = cosec x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.21: முதன்மை சார்பகத்தில் y = cosec x](fig_4.1.png)
 *படம் 4.21*
   
-![படம் 4.22: y = cosec⁻¹ x வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.22: y = cosec⁻¹ x வரைபடம்](fig_4.1.png)
 *படம் 4.22*
   
 ---
   
 ## 4.7 சீகண்ட் சார்பு மற்றும் நேர்மாறு சீகண்ட் சார்பு
   
-![படம் 4.23: [0, 2π]-ல் y = sec x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.23: [0, 2π]-ல் y = sec x](fig_4.1.png)
 *படம் 4.23*
   
-![படம் 4.24: y = sec x முழு வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.24: y = sec x முழு வரைபடம்](fig_4.1.png)
 *படம் 4.24*
   
 #### வரையறை 4.7
@@ -421,20 +421,20 @@ $$
 \sec^{-1} : \mathbb{R}\setminus(-1, 1) \to [0, \pi]\setminus\left\{\frac{\pi}{2}\right\}
 $$
   
-![படம் 4.25: [0, π] \ {π/2}-ல் y = sec x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.25: [0, π] \ {π/2}-ல் y = sec x](fig_4.1.png)
 *படம் 4.25*
   
-![படம் 4.26: y = sec⁻¹ x வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.26: y = sec⁻¹ x வரைபடம்](fig_4.1.png)
 *படம் 4.26*
   
 ---
   
 ## 4.8 கோடான்ஜெண்ட் சார்பு மற்றும் நேர்மாறு கோடான்ஜெண்ட் சார்பு
   
-![படம் 4.27: (0, 2π) \ {π}-ல் y = cot x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.27: (0, 2π) \ {π}-ல் y = cot x](fig_4.1.png)
 *படம் 4.27*
   
-![படம் 4.28: y = cot x முழு வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.28: y = cot x முழு வரைபடம்](fig_4.1.png)
 *படம் 4.28*
   
 #### வரையறை 4.8
@@ -443,10 +443,10 @@ $$
 \cot^{-1} : (-\infty, \infty) \to (0, \pi), \quad \cot^{-1}(x) = y \iff \cot y = x, \; y \in (0, \pi)
 $$
   
-![படம் 4.29: (0, π)-ல் y = cot x](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.29: (0, π)-ல் y = cot x](fig_4.1.png)
 *படம் 4.29*
   
-![படம் 4.30: y = cot⁻¹ x வரைபடம்](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 4.30: y = cot⁻¹ x வரைபடம்](fig_4.1.png)
 *படம் 4.30*
   
 ---
@@ -468,11 +468,11 @@ $$
 * **எடுத்துக்காட்டு 4.13:** $\sec^{-1}\left(-\frac{2\sqrt{3}}{3}\right) = \frac{5\pi}{6}$.
 * **எடுத்துக்காட்டு 4.14:** $\cot^{-1}\left(\frac{1}{7}\right) = \theta$ எனில் $\cos\theta = \frac{1}{5\sqrt{2}}$.
   
-![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.14 (பக்கங்கள் 1, 7, 5√2)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.14 (பக்கங்கள் 1, 7, 5√2)](fig_4.1.png)
   
 * **எடுத்துக்காட்டு 4.15:** $\cot^{-1}\left(\frac{1}{\sqrt{x^2 - 1}}\right) = \sec^{-1}x, \; |x| > 1$.
   
-![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.15 (பக்கங்கள் 1, √(x²-1), x)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.15 (பக்கங்கள் 1, √(x²-1), x)](fig_4.1.png)
   
 ### பயிற்சி 4.4
   
@@ -497,13 +497,13 @@ $$
 * **பண்பு-IX:** சார்பு மாற்ற சூத்திரங்கள்.
 * **பண்பு-X:** $3\sin^{-1}x = \sin^{-1}(3x - 4x^3)$, $3\cos^{-1}x = \cos^{-1}(4x^3 - 3x)$.
   
-![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.29 (பக்கங்கள் 3, 4, 5)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![செங்கோண முக்கோணம் - எடுத்துக்காட்டு 4.29 (பக்கங்கள் 3, 4, 5)](fig_4.1.png)
   
 ---
   
 ## பயிற்சி 4.6 (பலவுள் தெரிவு வினாக்கள்)
   
-![QR Code - NQVLJ](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code - NQVLJ](fig_4.1.png)
 *பயிற்சி 4.6 (QR Code: NQVLJ)*
   
 1. $\sin^{-1}(\cos x), \; 0 \le x \le \pi$-ன் மதிப்பு: (1) $\pi - x$ (2) $x - \frac{\pi}{2}$ (3) $\frac{\pi}{2} - x$ (4) $x - \pi$
@@ -516,6 +516,6 @@ $$
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner - Scan the QR Code (https://ggbm.at/vchq92pg)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner - Scan the QR Code (https://ggbm.at/vchq92pg)](fig_4.1.png)
   
 இணைய உலாவியை திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி `https://ggbm.at/vchq92pg` / விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra-வின் **"12th Standard Mathematics"** பக்கம் தோன்றும். அவற்றில் **"Inverse Trigonometric Functions"** எனும் அத்தியாயத்தைத் தேர்வு செய்க. இப்பொழுது இப்பாடம் தொடர்பான பல பணித்தாள்களை இப்பக்கத்தில் காண்பீர்கள். **"Graph of Inverse Trigonometric Functions"** பயிற்சித்தாளை தேர்வு செய்க.

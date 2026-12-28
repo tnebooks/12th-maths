@@ -68,12 +68,12 @@ references:
 ---
 # அத்தியாயம் 8: வகையீடுகள் மற்றும் பகுதி வகைக்கெழுக்கள் (Differentials and Partial Derivatives)
   
-![QR Code: T4GQ9](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: T4GQ9](1.png)
 *QR Code: T4GQ9*
   
 > *"கசப்பைச் சுவைக்காதவர்கள் இனிப்பைப் பெறுவதில்லை"* — **காட்ஃபிரைடு வில்ஹெம் லிபினிட்ஸ்**
   
-![காட்ஃபிரைடு வில்ஹெம் லிபினிட்ஸ் (1646-1716)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![காட்ஃபிரைடு வில்ஹெம் லிபினிட்ஸ் (1646-1716)](1.png)
 *காட்ஃபிரைடு வில்ஹெம் லிபினிட்ஸ் (1646-1716)*
   
 ## 8.1 அறிமுகம் (Introduction)
@@ -94,10 +94,10 @@ references:
   
 உதாரணமாக, $f(x) = \sqrt{x+1}$, $g(x) = 2x - 7$ என்ற இரு சார்புகளை எடுத்துக்கொண்டு, $x = 3.25$ இல் இவற்றின் மதிப்புகளைக் கணக்கிட வேண்டுமானால் எது நமக்கு எளிதாக இருக்கும்? $f(3.25)$-ன் மதிப்பைக் கணக்கிடுவதைவிட $g(3.25)$-ன் மதிப்பைக் கணக்கிடுவது எளிதாக இருக்கும். $f(3.25)$-ன் மதிப்பை கணக்கிடுவதில் சிறு பிழையை நாம் அனுமதிப்போமானால், $x = 3$-க்கு அருகில் $f$-ன் தோராய மதிப்புக் காண்பதற்கான நேரியல் சார்பை நாம் காண இயலும். மேலும் அந்த நேரியல் சார்பினை $f(3.25)$-ன் தோராய மதிப்பை காண பயன்படுத்தலாம். ஒரு சார்பின் வரைபடம் செங்குத்தாக இல்லாமல் இருக்க வேண்டுமானால் அது நேரியல் சார்பாக இருக்க வேண்டும். மேலும் இதன் மறுதலையும் உண்மை என்பது நமக்குத் தெரியும். ஒரு சார்பின் வரைபடத்தில் கொடுக்கப்பட்ட ஒரு புள்ளி வழியாக எண்ணிலடங்கா நேர்கோடுகள் இருப்பினும் அவற்றில் தொடுகோடு மட்டுமே அந்த சார்பின் சரியான தோராய மதிப்பை அளிக்க இயலும். ஏன் எனில் அப்புள்ளி $(3,2)$-ன் அருகில் $f$-ன் வரைபடம் ஒரு நேர்கோடு போல் தோற்றமளிக்கும்.
   
-![படம் 8.1](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.1](1.png)
 *படம் 8.1*
   
-![படம் 8.2: தொடுகோடு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.2: தொடுகோடு](1.png)
 *படம் 8.2 தொடுகோடு*
   
 மேற்கண்ட படங்களிலிருந்து, அவற்றில் உள்ள கோடுகளில் $x=3$ என்ற புள்ளியில் $f(x)$-ன் வரைபடத்துக்கான தொடுகோடு மட்டுமே $x=3$-க்கான $f$-ன் தோராய மதிப்பைத் தர இயலும் என்பது தெளிவாகின்றது. அடிப்படையில் கொடுக்கப்பட்ட சார்பை $x=3$-ல் நேர்க்கோட்டுச் சார்பாக மாற்றுகின்றோம். இந்தக் கருத்து தேர்ந்தெடுக்கப்பட்ட புள்ளி $(3,2)$ இன் அருகில், உள்ளீட்டின் மாறுதலுக்கு ஏற்ப சார்பின் மதிப்பில் ஏற்படும் மாறுதலைக் கணக்கிட உதவுகின்றது.
@@ -117,7 +117,7 @@ references:
   
 ## 8.2 நேரியல் தோராய மதிப்பு மற்றும் வகையீடுகள் (Linear Approximation and Differentials)
   
-![QR Code: UXJ4P](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![QR Code: UXJ4P](1.png)
 *QR Code: UXJ4P*
   
 ### 8.2.1 நேரியல் தோராய மதிப்பு (Linear Approximation)
@@ -150,7 +150,7 @@ $$
 L(x) = f(x_0) + f'(x_0)(x - x_0), \quad \forall x \in (a, b) \qquad (4)
 $$
   
-![படம் 8.3: தொடுகோட்டின் வழி நேரியல் தோராய மதிப்பு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.3: தொடுகோட்டின் வழி நேரியல் தோராய மதிப்பு](1.png)
 *படம் 8.3 தொடுகோட்டின் வழி நேரியல் தோராய மதிப்பு*
   
 #### எடுத்துக்காட்டு 8.1
@@ -212,7 +212,7 @@ $S(r) = 4\pi r^2$.
 $f:(a,b) \to \mathbb{R}$ ஒரு வகையிடத்தக்க சார்பு எனில், $f$-ன் வகையீடு:
 $$df = f'(x)\,dx \qquad (8)$$
   
-![படம் 8.4: வகையீடு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.4: வகையீடு](1.png)
 *படம் 8.4*
   
 | வ.எண் | சார்பு | வகைக்கெழு | வகையீடு |
@@ -232,34 +232,34 @@ $$df = f'(x)\,dx \qquad (8)$$
   
 எடுத்துக்காட்டாக, $g(x,y) = 30 - x^2 - y^2$ என்பது ஒரு பரவளையத் திண்மம் (paraboloid) ஆகும்.
   
-![படம் 8.5: z = 30 - x^2 - y^2 மற்றும் y = 3](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.5: z = 30 - x^2 - y^2 மற்றும் y = 3](1.png)
 *படம் 8.5*
   
-![படம் 8.6: z = 30 - x^2 - y^2 மற்றும் x = 2](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.6: z = 30 - x^2 - y^2 மற்றும் x = 2](1.png)
 *படம் 8.6*
   
 ### 8.3.1 ஒரு மாறியில் அமைந்த சார்புகளின் எல்லை மற்றும் தொடர்ச்சித் தன்மை மீள்பார்வை
   
-![படம் 8.7: f(x) = (x^2-9)/(x-3)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.7: f(x) = (x^2-9)/(x-3)](1.png)
 *படம் 8.7*
   
-![படம் 8.8: f(x) = (x^3-8)/(x-2)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.8: f(x) = (x^3-8)/(x-2)](1.png)
 *படம் 8.8*
   
 ## 8.4 இரு மாறிகள் உடைய சார்புகளின் எல்லை மற்றும் தொடர்ச்சித் தன்மை
   
-![படம் 8.9: சார்பின் எல்லை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.9: சார்பின் எல்லை](1.png)
 *படம் 8.9 சார்பின் எல்லை*
   
-![படம் 8.10: சார்பின் தொடர்ச்சித்தன்மை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.10: சார்பின் தொடர்ச்சித்தன்மை](1.png)
 *படம் 8.10 சார்பின் தொடர்ச்சித்தன்மை*
   
 ## 8.5 பகுதி வகைக்கெழுக்கள் (Partial Derivatives)
   
-![படம் 8.11: x = x_0 என்ற தளத்தில் உள்ள வளைவரை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.11: x = x_0 என்ற தளத்தில் உள்ள வளைவரை](1.png)
 *படம் 8.11*
   
-![படம் 8.12: y = y_0 என்ற தளத்தில் உள்ள வளைவரை](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.12: y = y_0 என்ற தளத்தில் உள்ள வளைவரை](1.png)
 *படம் 8.12*
   
 #### வரையறை 8.8
@@ -277,7 +277,7 @@ $$\frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0.$$
 $$L(x,y) = F(x_0,y_0) + \frac{\partial F}{\partial x}\bigg|_{(x_0,y_0)}(x-x_0) + \frac{\partial F}{\partial y}\bigg|_{(x_0,y_0)}(y-y_0)$$
 $$dF = \frac{\partial F}{\partial x}\,dx + \frac{\partial F}{\partial y}\,dy.$$
   
-![படம் 8.13: தொடு தளம் மூலம் நேரியல் தோராய மதிப்பு](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.13: தொடு தளம் மூலம் நேரியல் தோராய மதிப்பு](1.png)
 *படம் 8.13 தொடு தளம் மூலம் நேரியல் தோராய மதிப்பு*
   
 ### 8.6.1 சார்பினது சார்பு விதி (Function of Function Rule)
@@ -285,13 +285,13 @@ $$dF = \frac{\partial F}{\partial x}\,dx + \frac{\partial F}{\partial y}\,dy.$$
 #### தேற்றம் 8.2
 $$\frac{dW}{dt} = \frac{\partial W}{\partial x}\frac{dx}{dt} + \frac{\partial W}{\partial y}\frac{dy}{dt} \qquad (16)$$
   
-![படம் 8.14: சங்கிலி விதி கிளை வரைபடம் (ஒரு மாறி t)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.14: சங்கிலி விதி கிளை வரைபடம் (ஒரு மாறி t)](1.png)
 *படம் 8.14*
   
 #### தேற்றம் 8.3
 $$\frac{\partial W}{\partial s} = \frac{\partial W}{\partial x}\frac{\partial x}{\partial s} + \frac{\partial W}{\partial y}\frac{\partial y}{\partial s}, \quad \frac{\partial W}{\partial t} = \frac{\partial W}{\partial x}\frac{\partial x}{\partial t} + \frac{\partial W}{\partial y}\frac{\partial y}{\partial t}.$$
   
-![படம் 8.15: சங்கிலி விதி கிளை வரைபடம் (இரு மாறிகள் s, t)](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![படம் 8.15: சங்கிலி விதி கிளை வரைபடம் (இரு மாறிகள் s, t)](1.png)
 *படம் 8.15*
   
 ### 8.6.2 சமபடித்தான சார்புகள் மற்றும் ஆய்லரின் தேற்றம் (Homogeneous Functions and Euler's Theorem)
@@ -305,7 +305,7 @@ $$x\frac{\partial F}{\partial x} + y\frac{\partial F}{\partial y} = pF.$$
   
 ## இணையச் செயல்பாடு (ICT CORNER)
   
-![ICT Corner QR Code](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6M_ZwIaKaLZSSeW6YqavyD24A_Y41mUR5Vdzjbqr4lg&s)
+![ICT Corner QR Code](1.png)
 *Scan the QR Code: `https://ggbm.at/dy9kwgbt`*
   
 இணைய உலாவியை திறக்கவும், கொடுக்கப்பட்டுள்ள உரலி/விரைவுக் குறியீட்டைப் பயன்படுத்தி GeoGebra-வின் **"12th Standard Mathematics Vol-2"** பக்கத்தில் **"Differential and Partial Derivatives"** எனும் அத்தியாயத்தைத் தேர்வு செய்து அனைத்துப் பணித்தாள்களையும் செய்து பார்க்கவும்.
